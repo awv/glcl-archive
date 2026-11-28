@@ -10,6 +10,7 @@ on:
       - 'assets/data/athlete_photos.json'
       - 'assets/data/athlete_headers.json'
       - 'assets/data/athlete_featured_photos.json'
+      - 'assets/data/fixture_photo_albums.json'
       - 'assets/images/athletes/**'
   workflow_dispatch:
 
@@ -48,6 +49,12 @@ jobs:
 
       - name: 3. Generate social share stubs
         run: python3 backend_tools/generate_share_stubs.py
+
+      - name: 4. Generate race results cards
+        run: python3 backend_tools/generate_race_cards.py
+
+      - name: 5. Generate race share stubs
+        run: python3 backend_tools/generate_race_stubs.py
 
       - name: Commit and push updated cards
         run: |

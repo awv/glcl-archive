@@ -47,7 +47,12 @@
             <span id="fixture-meta" class="text-[10px] font-mono font-bold text-brand-500 uppercase tracking-widest block">Fixture Overview</span>
             <h1 id="fixture-title" class="text-3xl font-black text-slate-100 tracking-tight uppercase mt-0.5">Loading Results...</h1>
             <p id="fixture-sub" class="text-xs font-medium text-slate-500 mt-1 uppercase tracking-wider">Calculating database field index...</p>
-            <div id="fixture-photo-header-btn" class="mt-3"></div>
+            <div class="mt-4 flex flex-wrap items-center gap-2.5">
+                <div id="fixture-photo-header-btn"></div>
+                <button id="share-fixture-btn" onclick="openRaceShareModal()" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-bold font-mono uppercase bg-slate-900 hover:bg-slate-800 text-sky-400 hover:text-white border border-slate-800 hover:border-sky-500/40 transition-all shadow-sm cursor-pointer" title="Share official fixture results card">
+                    <span>📤 Share Results</span>
+                </button>
+            </div>
         </div>
         <div class="flex gap-4 font-mono text-center">
             <div class="bg-slate-950 border border-slate-900 p-3 rounded-xl min-w-[90px]">
@@ -971,6 +976,72 @@
                 }
             });
         });
+
+        // RACE SHARE MODAL & SOCIAL CARD LOGIC
+        let activeFixtureSlug = "";
+        let activeFixtureTitle = "";
+
+        function openRaceShareModal() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const rawSeason = urlParams.get('season') || '2025_2026';
+            const selectedSeason = rawSeason.replace('_', '/');
+            const discipline = (urlParams.get('discipline') || 'xc').toLowerCase();
+            const raceNum = parseInt(urlParams.get('race'), 10) || 1;
+
+            const seasonSlug = selectedSeason.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            activeFixtureSlug = `${discipline}-${seasonSlug}-${raceNum}`;
+
+            const titleEl = document.getElementById('fixture-title');
+            activeFixtureTitle = (titleEl ? titleEl.textContent : 'Race Results') + ` (${selectedSeason} Fixture ${raceNum})`;
+
+            const modal = document.getElementById('race-share-modal');
+            const modalImg = document.getElementById('race-share-card-img');
+            const modalTitle = document.getElementById('modal-fixture-title');
+            const dlBtn = document.getElementById('download-race-card-btn');
+
+            const cardUrl = `assets/cards/races/${activeFixtureSlug}.jpg`;
+            if (modalImg) modalImg.src = cardUrl;
+            if (modalTitle) modalTitle.textContent = activeFixtureTitle;
+            if (dlBtn) {
+                dlBtn.href = cardUrl;
+                dlBtn.download = `${activeFixtureSlug}.jpg`;
+            }
+
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeRaceShareModal() {
+            const modal = document.getElementById('race-share-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        function shareRaceFacebook() {
+            if (!activeFixtureSlug) return;
+            const stubUrl = `https://glcl.uk/share/results/${activeFixtureSlug}.html`;
+            const fbUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(stubUrl)}`;
+            window.open(fbUrl, '_blank', 'width=640,height=580');
+        }
+
+        function copyRaceShareLink() {
+            if (!activeFixtureSlug) return;
+            const stubUrl = `https://glcl.uk/share/results/${activeFixtureSlug}.html`;
+            navigator.clipboard.writeText(stubUrl).then(() => {
+                const btnText = document.getElementById('copy-race-btn-text');
+                if (btnText) {
+                    const original = btnText.textContent;
+                    btnText.textContent = "✓ Copied Link!";
+                    setTimeout(() => { btnText.textContent = original; }, 2500);
+                }
+            }).catch(() => {
+                prompt("Copy this link to share results card:", stubUrl);
+            });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeRaceShareModal();
+            }
+        });
     </script>
 
     <!-- UNIFIED RUNNER PHOTO LIGHTBOX & FILMSTRIP VIEWER -->
@@ -1062,6 +1133,41 @@
                 </a>
             </div>
         </footer>
+    </div>
+
+    <!-- RACE SHARE MODAL -->
+    <div id="race-share-modal" onclick="closeRaceShareModal()" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md hidden select-none" role="dialog" aria-modal="true" aria-label="Share Race Results">
+        <div class="relative w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-7 shadow-2xl space-y-5 text-white max-h-[92vh] overflow-y-auto" onclick="event.stopPropagation()">
+            <!-- Close Button -->
+            <button onclick="closeRaceShareModal()" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-white transition cursor-pointer" aria-label="Close modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <!-- Modal Header -->
+            <div class="space-y-1 pr-8">
+                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest block">Official Fixture Bulletin</span>
+                <h3 id="modal-fixture-title" class="text-xl sm:text-2xl font-black uppercase tracking-tight text-white">Share Race Results</h3>
+                <p class="text-xs text-slate-400">Share this fixture's official card graphic with turnout, male/female champions, and results link.</p>
+            </div>
+
+            <!-- Card Graphic Preview (1200x630 Aspect) -->
+            <div class="relative rounded-xl overflow-hidden border border-slate-800 bg-slate-950 aspect-[1200/630] shadow-xl">
+                <img id="race-share-card-img" src="assets/images/hero_placeholder.jpg" class="w-full h-full object-cover" alt="Race Results Share Card" onerror="this.src='assets/images/hero_placeholder.jpg'">
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+                <a id="download-race-card-btn" href="#" download="race_card.jpg" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-slate-950 font-black text-xs font-mono uppercase tracking-wider shadow-lg transition cursor-pointer">
+                    <span>⬇️ Download HD Card</span>
+                </a>
+                <button onclick="shareRaceFacebook()" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs font-mono uppercase tracking-wider shadow-lg transition cursor-pointer">
+                    <span>Share to Facebook</span>
+                </button>
+                <button onclick="copyRaceShareLink()" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs font-mono uppercase tracking-wider transition cursor-pointer">
+                    <span id="copy-race-btn-text">Copy Link</span>
+                </button>
+            </div>
+        </div>
     </div>
 
     <div id="global-footer"></div>
