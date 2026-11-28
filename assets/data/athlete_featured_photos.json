@@ -5133,13 +5133,20 @@
     "updatedAt": "2026-10-25T14:20:00Z"
   },
   "wesley harris": {
-    "photoId": "52197847594",
-    "url": "https://live.staticflickr.com/65535/52197847594_cc9309d58f_b.jpg",
-    "bib": "1019",
+    "photoId": "53769803692",
+    "url": "https://live.staticflickr.com/65535/53769803692_f5bf7e21c1_b.jpg",
+    "bib": "120",
     "club": "Caerleon RC",
     "curation": {
-      "source": "sharpness_heuristic",
-      "sharpness": 2538.6
+      "source": "gemini_vision",
+      "ai_scores": {
+        "is_smiling": true,
+        "smile_score": 94,
+        "clarity_score": 95,
+        "framing_score": 92,
+        "overall_score": 94,
+        "tagline": "Radiant smile in golden sunshine"
+      }
     },
     "updatedAt": "2026-10-25T14:20:00Z"
   },
