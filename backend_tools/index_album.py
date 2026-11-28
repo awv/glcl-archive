@@ -121,6 +121,12 @@ def register_album_if_needed(album_id, album_info, override_season=None, overrid
     photos_count = int(album_info.get("photos", 0))
     date_str = album_info.get("date_create", "")
 
+    primary_id = str(album_info.get("primary", "")).strip()
+    server = str(album_info.get("server", "")).strip()
+    secret = str(album_info.get("secret", "")).strip()
+    cover_url = f"https://live.staticflickr.com/{server}/{primary_id}_{secret}_m.jpg" if (primary_id and server and secret) else ""
+    cover_url_large = f"https://live.staticflickr.com/{server}/{primary_id}_{secret}_b.jpg" if (primary_id and server and secret) else ""
+
     inferred = infer_album_details(title)
     final_season = override_season or inferred["season"]
     final_race = override_race or inferred["race_number"]
@@ -136,6 +142,12 @@ def register_album_if_needed(album_id, album_info, override_season=None, overrid
         "venue": inferred["venue"],
         "date": date_str
     }
+    if cover_url_large:
+        entry["cover_url"] = cover_url
+        entry["cover_url_large"] = cover_url_large
+        entry["cover_id"] = primary_id
+        entry["cover_server"] = server
+        entry["cover_secret"] = secret
 
     # Store under album_id as primary key
     fixtures[album_id] = entry

@@ -314,19 +314,54 @@ def extract_fixtures_from_data():
         disc_slug = slugify(d)
         fixture_slug = f"{disc_slug}-{season_slug}-{rn}"
 
-        # Resolve cover image
+        # Resolve cover image priority:
+        # 1. Local file assets/images/races/<fixtureKey>.jpg
+        # 2. Explicit entry in assets/data/race_covers.json
+        # 3. Flickr album cover_url_large / cover_url
+        # 4. Sharpest photo from assets/data/albums/<album_id>.json
+        photo_url = None
+        local_cover = BASE_DIR / "assets" / "images" / "races" / f"{fixture_slug}.jpg"
+        if local_cover.exists():
+            photo_url = str(local_cover.relative_to(BASE_DIR))
+
+        race_covers_path = BASE_DIR / "assets" / "data" / "race_covers.json"
+        if not photo_url and race_covers_path.exists():
+            try:
+                with open(race_covers_path, "r", encoding="utf-8") as rcf:
+                    rc_map = json.load(rcf)
+                if fixture_slug in rc_map and rc_map[fixture_slug]:
+                    photo_url = rc_map[fixture_slug]
+            except Exception:
+                pass
+
         lookup_keys = [
             f"{s.replace('/', '_')}_{d}_{rn}",
             f"{season_slug.replace('-', '_')}_{d}_{rn}",
             fixture_slug
         ]
-        photo_url = None
+        matched_album_id = None
         for lk in lookup_keys:
             if lk in albums_map:
                 album_info = albums_map[lk]
-                photo_url = album_info.get("cover_url_large") or album_info.get("cover_url")
+                matched_album_id = album_info.get("album_id")
+                if not photo_url:
+                    photo_url = album_info.get("cover_url_large") or album_info.get("cover_url")
                 if photo_url:
                     break
+
+        if not photo_url and matched_album_id:
+            alb_json_path = BASE_DIR / "assets" / "data" / "albums" / f"{matched_album_id}.json"
+            if alb_json_path.exists():
+                try:
+                    with open(alb_json_path, "r", encoding="utf-8") as ajf:
+                        alb_photos = list(json.load(ajf).values())
+                    if alb_photos:
+                        alb_photos.sort(key=lambda p: p.get("sharpness", 0), reverse=True)
+                        best_p = alb_photos[0]
+                        if best_p.get("server") and best_p.get("id") and best_p.get("secret"):
+                            photo_url = f"https://live.staticflickr.com/{best_p['server']}/{best_p['id']}_{best_p['secret']}_b.jpg"
+                except Exception:
+                    pass
 
         clean_time_m = winner_m.get("time", "").replace("00:", "", 1) if winner_m.get("time", "").startswith("00:") else winner_m.get("time", "")
         clean_time_f = winner_f.get("time", "").replace("00:", "", 1) if winner_f.get("time", "").startswith("00:") else winner_f.get("time", "")
@@ -381,6 +416,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate 1200x630 share cards for GLCL race fixtures")
     parser.add_argument("--season", help="Filter by season (e.g. 2026/2027 or 2025/2026)")
     parser.add_argument("--fixture", help="Generate single fixture key (e.g. xc-2026-2027-1)")
+    parser.add_argument("--cover", help="Override cover photo URL or local path for --fixture (persists to race_covers.json)")
     args = parser.parse_args()
 
     if args.fixture:
@@ -389,8 +425,25 @@ if __name__ == "__main__":
         if not target:
             print(f"Error: Fixture {args.fixture} not found in database.")
             sys.exit(1)
+        cover_url = target.get("photoUrl")
+        if args.cover:
+            cover_url = args.cover
+            race_covers_path = BASE_DIR / "assets" / "data" / "race_covers.json"
+            rc_map = {}
+            if race_covers_path.exists():
+                try:
+                    with open(race_covers_path, "r", encoding="utf-8") as rcf:
+                        rc_map = json.load(rcf)
+                except Exception:
+                    pass
+            rc_map[args.fixture] = cover_url
+            race_covers_path.parent.mkdir(parents=True, exist_ok=True)
+            with open(race_covers_path, "w", encoding="utf-8") as rcf:
+                json.dump(rc_map, rcf, indent=2)
+            print(f"Saved custom cover for {args.fixture} into assets/data/race_covers.json")
+
         out_path = CARDS_DIR / f"{target['fixtureKey']}.jpg"
-        render_race_card(target, photo_url=target.get("photoUrl"), output_path=out_path)
+        render_race_card(target, photo_url=cover_url, output_path=out_path)
         print(f"Rendered: {out_path}")
     else:
         generate_all_race_cards(season_filter=args.season)
