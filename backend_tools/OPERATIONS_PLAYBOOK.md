@@ -173,6 +173,18 @@ To protect public users from seeing or tampering with editor controls, all editi
      `assets/images/athletes/<Runner_Name>.jpg`
    - The athlete page automatically picks up custom local portraits if no hero banner is explicitly chosen.
 
+6. **AI Photo Curation (Fixing Blurry / Soft Heuristic Banners)**:
+   - Offline sharpness heuristics (Laplacian edge variance) can occasionally be fooled by high-contrast background grass or foliage.
+   - To evaluate facial clarity, smile, and framing with Gemini Vision and upgrade a runner's featured photo in `assets/data/athlete_featured_photos.json`:
+     ```bash
+     # Upgrade a specific runner
+     python3 backend_tools/curate_happy_photos.py --runner "Runner Name" --gemini
+
+     # Or batch-curate the archive
+     python3 backend_tools/curate_happy_photos.py --gemini
+     ```
+   - Commit and push `assets/data/athlete_featured_photos.json` to update both their athlete banner and Strava share card.
+
 ---
 
 ## 🎽 Playbook E: Club Kits, Colors & Branding
@@ -305,4 +317,7 @@ python3 backend_tools/generate_strava_cards.py
 python3 backend_tools/generate_share_stubs.py
 python3 backend_tools/generate_race_cards.py --season 2026/2027
 python3 backend_tools/generate_race_stubs.py
+
+# 8. AI-curate a runner's featured photo (fixes soft/blurry heuristic picks)
+python3 backend_tools/curate_happy_photos.py --runner "Runner Name" --gemini
 ```
