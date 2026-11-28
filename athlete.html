@@ -390,17 +390,20 @@
                 return;
             }
 
-            // Load verified athlete photo index, fixture albums mapping, and custom athlete headers
+            // Load verified athlete photo index, featured photos, fixture albums mapping, and custom athlete headers
             let athletePhotos = {};
+            let athleteFeaturedPhotos = {};
             let fixtureAlbums = {};
             let athleteHeadersFile = {};
             try {
-                const [photoRes, albumRes, hdrRes] = await Promise.all([
-                    fetch('assets/data/athlete_photos.json?v=1795377000000'),
-                    fetch('assets/data/fixture_photo_albums.json?v=1795377000000'),
-                    fetch('assets/data/athlete_headers.json?v=1795377000000')
+                const [photoRes, featuredRes, albumRes, hdrRes] = await Promise.all([
+                    fetch('assets/data/athlete_photos.json?v=1795382000000'),
+                    fetch('assets/data/athlete_featured_photos.json?v=1795382000000'),
+                    fetch('assets/data/fixture_photo_albums.json?v=1795382000000'),
+                    fetch('assets/data/athlete_headers.json?v=1795382000000')
                 ]);
                 if (photoRes.ok) athletePhotos = await photoRes.json();
+                if (featuredRes.ok) athleteFeaturedPhotos = await featuredRes.json();
                 if (albumRes.ok) fixtureAlbums = await albumRes.json();
                 if (hdrRes.ok) athleteHeadersFile = await hdrRes.json();
             } catch (e) {
@@ -446,7 +449,7 @@
             let activeClubHistoryList = targetProfile.clubHistoryList;
 
             let currentActiveHeaderUrl = '';
-            let currentActiveHeaderPos = 'center 25%';
+            let currentActiveHeaderPos = 'center 0%';
             let currentHeaderPhotoId = '';
             let hasCustomPortrait = false;
 
@@ -494,7 +497,7 @@
                 }, 2800);
             };
 
-            const applyHeaderPhoto = (photoUrl, position = 'center 25%') => {
+            const applyHeaderPhoto = (photoUrl, position = 'center 0%') => {
                 if (photoUrl && typeof photoUrl === 'string' && photoUrl.includes('staticflickr.com')) {
                     photoUrl = photoUrl.replace(/_[msqtnzcw]\.jpg$/i, '_b.jpg');
                 }
@@ -694,7 +697,7 @@
             if (initialSavedHeader && initialSavedHeader.url) {
                 hasCustomPortrait = true;
                 currentHeaderPhotoId = initialSavedHeader.photoId || '';
-                currentActiveHeaderPos = initialSavedHeader.position || 'center 25%';
+                currentActiveHeaderPos = initialSavedHeader.position || 'center 0%';
                 applyHeaderPhoto(initialSavedHeader.url, currentActiveHeaderPos);
             } else {
                 loadProfilePhoto(targetAthlete, targetProfile.targetClub || targetClub);
@@ -1337,12 +1340,54 @@
             // Best Shot First: Sort photos by sharpness (crispest action shots first)
             matchedPhotos.sort((a, b) => (b.sharpness || 0) - (a.sharpness || 0));
 
-            // Only apply a header photo if explicitly chosen by the user (or local custom portrait)
+            // Apply hero banner photo:
+            // 1. Explicit user/admin header (athlete_headers.json / localStorage)
+            // 2. Local portrait (handled asynchronously by loadProfilePhoto if present)
+            // 3. Curated featured photo (athlete_featured_photos.json)
+            // 4. Sharpest verified action photo (matchedPhotos[0])
+            // 5. Most recent race album cover or default hero placeholder (so every runner has a banner)
             const savedHeaderCheck = getSavedAthleteHeader();
             if (savedHeaderCheck && savedHeaderCheck.url) {
                 hasCustomPortrait = true;
                 currentHeaderPhotoId = savedHeaderCheck.photoId || '';
-                applyHeaderPhoto(savedHeaderCheck.url, savedHeaderCheck.position || 'center 25%');
+                applyHeaderPhoto(savedHeaderCheck.url, savedHeaderCheck.position || 'center 0%');
+            } else if (!hasCustomPortrait) {
+                const featCandidates = [
+                    activeProfileKey,
+                    finalMasterKey,
+                    targetLower,
+                    targetBaseNameKey
+                ].filter(Boolean);
+                let featuredEntry = null;
+                for (const fc of featCandidates) {
+                    if (athleteFeaturedPhotos[fc] && athleteFeaturedPhotos[fc].url) {
+                        featuredEntry = athleteFeaturedPhotos[fc];
+                        break;
+                    }
+                }
+
+                if (featuredEntry) {
+                    currentHeaderPhotoId = featuredEntry.photoId || '';
+                    applyHeaderPhoto(featuredEntry.url, 'center 0%');
+                } else if (matchedPhotos.length > 0) {
+                    currentHeaderPhotoId = matchedPhotos[0].id || '';
+                    applyHeaderPhoto(matchedPhotos[0].url_large, 'center 0%');
+                } else {
+                    // Fallback to the runner's most recent race album cover or league placeholder
+                    let fallbackBanner = 'assets/images/hero_placeholder.jpg';
+                    for (let i = history.length - 1; i >= 0; i--) {
+                        const hr = history[i];
+                        const disc = (hr.discipline || 'xc').toLowerCase();
+                        const fk1 = `${hr.season}_${disc}_${hr.race_number}`;
+                        const fk2 = `${String(hr.season || '').replace('/', '_')}_${disc}_${hr.race_number}`;
+                        const alb = fixtureAlbums[fk1] || fixtureAlbums[fk2];
+                        if (alb && (alb.cover_url_large || alb.cover_url)) {
+                            fallbackBanner = alb.cover_url_large || alb.cover_url;
+                            break;
+                        }
+                    }
+                    applyHeaderPhoto(fallbackBanner, 'center 25%');
+                }
             }
 
             // 8. RENDER PHOTOS SECTION (MINI GALLERY)
@@ -1841,11 +1886,11 @@
                         const highRes = photo.url_3k || photo.url_k || photo.url_4k || photo.url_h || photo.url_large || photo.url_l || (photo.server && photo.secret ? `https://live.staticflickr.com/${photo.server}/${photo.id}_${photo.secret}_b.jpg` : '');
                         const url = highRes || photo.url_m;
                         currentHeaderPhotoId = photo.id;
-                        applyHeaderPhoto(url, currentActiveHeaderPos || 'center 25%');
+                        applyHeaderPhoto(url, currentActiveHeaderPos || 'center 0%');
                         saveAthleteHeaderConfig({
                             url: url,
                             photoId: photo.id,
-                            position: currentActiveHeaderPos || 'center 25%',
+                            position: currentActiveHeaderPos || 'center 0%',
                             source: 'flickr'
                         });
                         showToast(`✓ Set as header photo for ${targetAthlete}`);
@@ -2051,9 +2096,9 @@
                     saveAthleteHeaderConfig(null);
                     currentHeaderPhotoId = '';
                     currentActiveHeaderUrl = '';
-                    currentActiveHeaderPos = 'center 25%';
-                    if (framingSlider) framingSlider.value = 25;
-                    updateFramingDisplay(25);
+                    currentActiveHeaderPos = 'center 0%';
+                    if (framingSlider) framingSlider.value = 0;
+                    updateFramingDisplay(0);
 
                     // Revert to local portrait, sharpest matched photo, or default mesh
                     const formatSlug = (str) => (str || '')
@@ -2082,7 +2127,7 @@
                                 if (mesh) mesh.style.display = '';
                                 if (glow) glow.style.display = '';
                             }
-                            updatePickerPreview('', 'center 25%');
+                            updatePickerPreview('', 'center 0%');
                             renderPickerPhotosGrid();
                             showToast('Reset to default pattern');
                             return;
@@ -2090,8 +2135,8 @@
                         const img = new Image();
                         img.src = photoSources[idx];
                         img.onload = () => {
-                            applyHeaderPhoto(photoSources[idx], 'center 25%');
-                            updatePickerPreview(photoSources[idx], 'center 25%');
+                            applyHeaderPhoto(photoSources[idx], 'center 0%');
+                            updatePickerPreview(photoSources[idx], 'center 0%');
                             renderPickerPhotosGrid();
                             showToast('Reset to local portrait photo');
                         };
@@ -2250,7 +2295,7 @@
                 <div class="space-y-3 bg-slate-950/70 border border-slate-800 rounded-xl p-4">
                     <div class="flex items-center justify-between">
                         <label class="text-xs font-bold text-slate-200 uppercase tracking-wider">Vertical Framing / Crop</label>
-                        <span id="framing-val-display" class="text-xs font-mono text-brand-400 font-bold">25% (Upper Torso)</span>
+                        <span id="framing-val-display" class="text-xs font-mono text-brand-400 font-bold">0% (Top / Head Safe)</span>
                     </div>
                     <div class="relative w-full h-36 rounded-lg overflow-hidden border border-slate-800 bg-slate-950">
                         <div id="picker-live-preview" class="w-full h-full bg-cover bg-no-repeat transition-all"></div>

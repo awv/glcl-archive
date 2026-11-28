@@ -99,7 +99,7 @@ def render_strava_card(runner_data, photo_url, club_color_rgb=(2, 132, 199), out
     resized = src_img.resize((new_w, new_h), Image.Resampling.LANCZOS)
 
     left = (new_w - target_w) // 2
-    top = int((new_h - target_h) * 0.15) # bias toward face / upper body
+    top = int((new_h - target_h) * 0.05) # bias toward top so heads/faces are never cut off
     card = resized.crop((left, top, left + target_w, top + target_h)).convert("RGBA")
 
     # 2. Draw Strava-style gradients
