@@ -41,6 +41,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install Pillow certifi
 
+      - name: 0. Run pipeline unit tests
+        run: python3 -m unittest backend_tools/test_pipeline.py -v
+
       - name: 1. Export disambiguated runners
         run: node backend_tools/export_disambiguated_runners.js
 
