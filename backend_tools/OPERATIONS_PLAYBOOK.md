@@ -199,9 +199,9 @@ To protect public users from seeing or tampering with editor controls, all editi
 
 ---
 
-## 📲 Playbook F: Social Share Cards & Athlete Career Stories
+## 📲 Playbook F: Social Share Cards, Race Bulletins & Career Stories
 
-The GLCL Archive generates Strava-style 1200×630 share cards featuring athletic milestones, career longevity, and action photos.
+The GLCL Archive generates Strava-style **1200×630** share cards for both **individual athletes** and **official race fixtures** (`results.html`).
 
 ### Automated GitHub Action Workflow
 An automated workflow (`.github/workflows/update_cards.yml`) runs automatically on push to `main` whenever any of the following change:
@@ -209,25 +209,72 @@ An automated workflow (`.github/workflows/update_cards.yml`) runs automatically 
 - `assets/js/corrections.js` (name merges, disambiguation)
 - `assets/data/athlete_photos.json` (photo tags)
 - `assets/data/athlete_headers.json` / `athlete_featured_photos.json`
+- `assets/data/fixture_photo_albums.json` (race cover photos & albums)
 - `assets/images/athletes/**` (custom portraits)
 
 It executes:
 1. `node backend_tools/export_disambiguated_runners.js`
 2. `python3 backend_tools/generate_strava_cards.py`
 3. `python3 backend_tools/generate_share_stubs.py`
-4. Automatically commits updated `.jpg` cards and `/share/` stubs back to GitHub with `[skip ci]`.
+4. `python3 backend_tools/generate_race_cards.py`
+5. `python3 backend_tools/generate_race_stubs.py`
+6. Automatically commits updated `.jpg` cards and `/share/` stubs back to GitHub with `[skip ci]`.
+
+### Race Results Card Cover Selection Priority
+When generating a race card (`assets/cards/races/<discipline>-<season>-<race>.jpg`), the cover photo is chosen in this order:
+1. **Manual Override**: CLI `--cover` flag (saved to `assets/data/race_covers.json`) or a local file at `assets/images/races/<fixture-key>.jpg`.
+2. **Flickr Album Cover (Automatic)**: The album's **Primary** photo on Flickr, automatically captured into `assets/data/fixture_photo_albums.json` by `index_album.py`.
+3. **Sharpest Action Shot**: Highest-sharpness tagged photo from `assets/data/albums/<album_id>.json`.
+4. **Fallback**: `assets/images/hero_placeholder.jpg`.
 
 ### Manual CLI Generation
 ```bash
-# Regenerate cards for all runners with photos (~40s)
+# Regenerate athlete cards for all runners with photos (~40s)
 python3 backend_tools/generate_strava_cards.py
 
 # Regenerate a single runner's card
 python3 backend_tools/generate_strava_cards.py --runner "Martin Thomas"
 
-# Regenerate social share redirect stubs
+# Regenerate athlete social share redirect stubs
 python3 backend_tools/generate_share_stubs.py
+
+# Generate race results cards (for a season or single fixture)
+python3 backend_tools/generate_race_cards.py --season 2026/2027
+python3 backend_tools/generate_race_cards.py --fixture xc-2026-2027-2
+
+# Override a race card cover photo with a specific image URL or local file
+python3 backend_tools/generate_race_cards.py --fixture xc-2026-2027-2 --cover <IMAGE_URL_OR_PATH>
+
+# Regenerate race Open Graph share stubs (share/results/*.html)
+python3 backend_tools/generate_race_stubs.py
 ```
+
+---
+
+## 🏁 Playbook G: Race Weekend Launch Runbook (Private Flickr → Results Release)
+
+Because runners keep the same bib number for the full season and `glcl-tagger` loads `glcl_runner_registry.json`, you can index private photos on race day before results are published.
+
+### 1. Sunday (Race Day & Pre-Indexing)
+1. Upload photos to Flickr as **Private (Only you)** so they remain hidden from public photostreams until launch.
+2. Set your favourite action shot as the album's **Primary Cover** on Flickr (this becomes the Race Results Share Card background).
+3. Run the OAuth-authenticated album indexer on Sunday night:
+   ```bash
+   python3 backend_tools/index_album.py <FLICKR_ALBUM_URL_OR_ID> --race <RACE_NUM>
+   ```
+   *(If OAuth tokens ever need refreshing, run `python3 backend_tools/authenticate_flickr.py`.)*
+
+### 2. Monday (Results Release & Simultaneous Launch)
+1. In Flickr Organise, batch-flip the album permissions from Private to **Public**.
+2. Drop the official results PDF into `backend_tools/2026_Results/pdf_source/`.
+3. Parse, compile, reconcile tags, and push live:
+   ```bash
+   python3 backend_tools/2026_Results/parse_results.py
+   node backend_tools/parse_fixtures.js
+   python3 backend_tools/reconcile_photo_tags.py --apply
+   git add . && git commit -m "Publish Race <N> results and verified photo index" && git push origin main
+   ```
+   *Do **not** run `reconcile_photo_tags.py --apply` before `data.js` contains the race's finishers.*
 
 ---
 
@@ -237,20 +284,25 @@ python3 backend_tools/generate_share_stubs.py
 # 1. Sync Runner Registration from Google Sheets
 python3 backend_tools/update_registry.py
 
-# 2. Parse a newly added PDF into text
+# 2. Index a Flickr album (supports private albums via OAuth)
+python3 backend_tools/index_album.py <ALBUM_URL_OR_ID> --race 2
+
+# 3. Parse a newly added PDF into text
 python3 backend_tools/2026_Results/parse_results.py
 
-# 3. Compile all fixture text files into data.js
+# 4. Compile all fixture text files into data.js
 node backend_tools/parse_fixtures.js
 
-# 4. Check git diff before pushing
+# 5. Reconcile photo tags against confirmed finishers
+python3 backend_tools/reconcile_photo_tags.py --apply
+
+# 6. Check git diff before pushing
 git diff --stat data.js
 
-# 5. Tag photo album using native Swift OCR
-./backend_tools/glcl-tagger /path/to/photos/ --output assets/data/photos/race_1.json
-
-# 6. Update Strava share cards & social stubs
+# 7. Manually update athlete & race share cards + stubs
 node backend_tools/export_disambiguated_runners.js
 python3 backend_tools/generate_strava_cards.py
 python3 backend_tools/generate_share_stubs.py
+python3 backend_tools/generate_race_cards.py --season 2026/2027
+python3 backend_tools/generate_race_stubs.py
 ```
