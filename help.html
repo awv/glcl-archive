@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow">
+    <title>Help — GLCL Archive Operations Runbook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="site-layout.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { 500: '#0066cc', 400: '#3385ff' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #030712; }
+        .panel { background-color: #090d16; }
+        pre { scrollbar-width: thin; scrollbar-color: #334155 transparent; }
+    </style>
+</head>
+<body class="text-slate-300 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- GLOBAL NAVIGATION CONTAINER -->
+    <nav id="global-nav" class="border-b border-slate-900 bg-slate-950/80 backdrop-blur sticky top-0 z-50"></nav>
+    <script>
+        fetch('components/nav.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('global-nav').innerHTML = data;
+                window.dispatchEvent(new Event('navLoaded'));
+            })
+            .catch(err => console.error('Error loading nav:', err));
+    </script>
+
+    <!-- HEADER -->
+    <header class="max-w-6xl w-full mx-auto px-4 pt-10 pb-6 border-b border-slate-900 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+        <div>
+            <span class="inline-flex items-center gap-2 text-[10px] font-mono font-bold text-amber-400 bg-amber-500/10 border border-amber-500/30 px-2.5 py-0.5 rounded uppercase tracking-widest">
+                🔒 Internal Operations Guide (Unlisted / No-Index)
+            </span>
+            <h1 class="text-3xl md:text-4xl font-black text-slate-100 tracking-tight uppercase mt-2">
+                GLCL Operations Runbook
+            </h1>
+            <p class="text-xs md:text-sm text-slate-400 mt-1">
+                Standard operating procedures for race results ingestion, private Flickr indexing, AI photo curation, and social share cards.
+            </p>
+        </div>
+        <div class="text-[11px] font-mono text-slate-500 bg-slate-950 border border-slate-900 px-3 py-2 rounded-xl">
+            Source: <span class="text-sky-400">backend_tools/OPERATIONS_PLAYBOOK.md</span>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl w-full mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 flex-grow">
+
+        <!-- LEFT TOC SIDEBAR -->
+        <aside class="lg:col-span-3">
+            <div class="lg:sticky lg:top-20 panel border border-slate-800/80 rounded-2xl p-4 space-y-2">
+                <span class="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-widest block px-2 pb-1">Playbooks</span>
+                <nav class="space-y-1 text-xs font-medium">
+                    <a href="#cheat-sheet" class="block px-2.5 py-1.5 rounded-lg text-sky-400 bg-sky-500/10 hover:bg-sky-500/20 font-bold">⚡ Quick CLI Cheat Sheet</a>
+                    <a href="#playbook-g" class="block px-2.5 py-1.5 rounded-lg text-emerald-400 hover:bg-slate-900 font-semibold">🏁 G. Race Weekend Runbook</a>
+                    <a href="#playbook-a" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">🏃 A. Results Ingestion</a>
+                    <a href="#playbook-b" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">📋 B. Roster Sync</a>
+                    <a href="#playbook-c" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">📸 C. Photo Indexing &amp; Tagging</a>
+                    <a href="#playbook-d" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">🎨 D. Hero Headers &amp; AI Curation</a>
+                    <a href="#playbook-e" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">🎽 E. Club Kits &amp; Bib Ranges</a>
+                    <a href="#playbook-f" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">📲 F. Share Cards &amp; CI</a>
+                    <a href="#tests" class="block px-2.5 py-1.5 rounded-lg text-slate-300 hover:bg-slate-900">🧪 Unit &amp; Smoke Tests</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- RIGHT CONTENT -->
+        <div class="lg:col-span-9 space-y-10">
+
+            <!-- QUICK CLI CHEAT SHEET -->
+            <section id="cheat-sheet" class="panel border border-sky-500/30 rounded-2xl p-6 space-y-4 shadow-xl">
+                <div class="flex items-center justify-between">
+                    <h2 class="text-lg font-black text-white uppercase tracking-tight">⚡ Quick Reference CLI Cheat Sheet</h2>
+                    <span class="text-[10px] font-mono text-sky-400 uppercase tracking-widest">Copy &amp; Run</span>
+                </div>
+                <div class="relative group">
+                    <button onclick="copyCode(this)" class="absolute top-3 right-3 px-2.5 py-1 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 transition cursor-pointer">Copy</button>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-slate-200 overflow-x-auto leading-relaxed"><code># 1. Sync Runner Registration from Google Sheets
+python3 backend_tools/update_registry.py
+
+# 2. Index a Flickr album (supports private albums via OAuth)
+python3 backend_tools/index_album.py &lt;ALBUM_URL_OR_ID&gt; --race 2
+
+# 3. Parse a newly added PDF into text
+python3 backend_tools/2026_Results/parse_results.py
+
+# 4. Compile all fixture text files into data.js
+node backend_tools/parse_fixtures.js
+
+# 5. Reconcile photo tags against confirmed finishers (ONLY after data.js is compiled!)
+python3 backend_tools/reconcile_photo_tags.py --apply
+
+# 6. Check git diff before pushing
+git diff --stat data.js
+
+# 7. Manually update athlete &amp; race share cards + stubs
+node backend_tools/export_disambiguated_runners.js
+python3 backend_tools/generate_strava_cards.py
+python3 backend_tools/generate_share_stubs.py
+python3 backend_tools/generate_race_cards.py --season 2026/2027
+python3 backend_tools/generate_race_stubs.py
+
+# 8. AI-curate a runner's featured photo (fixes soft/blurry heuristic picks)
+python3 backend_tools/curate_happy_photos.py --runner "Runner Name" --gemini</code></pre>
+                </div>
+            </section>
+
+            <!-- PLAYBOOK G: RACE WEEKEND RUNBOOK -->
+            <section id="playbook-g" class="panel border border-emerald-500/30 rounded-2xl p-6 space-y-5">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-emerald-400 uppercase tracking-widest">Playbook G</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">🏁 Race Weekend Launch Runbook (Private Flickr → Results Release)</h2>
+                    <p class="text-xs text-slate-400 mt-1">
+                        Because runners keep the same bib number for the entire season and <code class="text-sky-300">glcl-tagger</code> loads <code class="text-sky-300">glcl_runner_registry.json</code>, you can index private photos on race day before results are published.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2.5">
+                        <h3 class="text-xs font-mono font-bold text-emerald-400 uppercase">1. Sunday (Race Day &amp; Pre-Indexing)</h3>
+                        <ol class="text-xs text-slate-300 space-y-1.5 list-decimal list-inside">
+                            <li>Upload photos to Flickr as <strong>Private (Only you)</strong> so they stay hidden from public photostreams.</li>
+                            <li>Set your favourite action shot as the album's <strong>Primary Cover</strong> on Flickr (becomes the Race Card background).</li>
+                            <li>Run the OAuth-authenticated album indexer:</li>
+                        </ol>
+                        <div class="relative">
+                            <button onclick="copyCode(this)" class="absolute top-2 right-2 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                            <pre class="bg-slate-900 border border-slate-800 rounded-lg p-3 text-[11px] font-mono text-sky-300 overflow-x-auto"><code>python3 backend_tools/index_album.py &lt;FLICKR_ALBUM_URL_OR_ID&gt; --race 2</code></pre>
+                        </div>
+                        <p class="text-[11px] text-slate-500">If OAuth tokens ever need refreshing, run <code class="text-slate-300">python3 backend_tools/authenticate_flickr.py</code>.</p>
+                    </div>
+
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2.5">
+                        <h3 class="text-xs font-mono font-bold text-sky-400 uppercase">2. Monday (Results Release &amp; Launch)</h3>
+                        <ol class="text-xs text-slate-300 space-y-1.5 list-decimal list-inside">
+                            <li>In Flickr Organise, batch-flip album permissions from Private to <strong>Public</strong>.</li>
+                            <li>Drop the official PDF into <code class="text-slate-200">backend_tools/2026_Results/pdf_source/</code>.</li>
+                            <li>Parse, compile, reconcile tags, and push live:</li>
+                        </ol>
+                        <div class="relative">
+                            <button onclick="copyCode(this)" class="absolute top-2 right-2 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                            <pre class="bg-slate-900 border border-slate-800 rounded-lg p-3 text-[11px] font-mono text-sky-300 overflow-x-auto"><code>python3 backend_tools/2026_Results/parse_results.py
+node backend_tools/parse_fixtures.js
+python3 backend_tools/reconcile_photo_tags.py --apply
+git add . &amp;&amp; git commit -m "Publish Race 2 results and photo index" &amp;&amp; git push origin main</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-amber-500/30 bg-amber-500/5 rounded-xl p-3.5 text-xs text-amber-200">
+                    <strong>⚠️ Timing Rule:</strong> Do <strong>not</strong> run <code class="font-mono text-amber-300">reconcile_photo_tags.py --apply</code> on Sunday before <code class="font-mono">data.js</code> contains the race's finishers, or it will strip tags for that race.
+                </div>
+            </section>
+
+            <!-- PLAYBOOK A: RESULTS INGESTION -->
+            <section id="playbook-a" class="panel border border-slate-800 rounded-2xl p-6 space-y-4">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook A</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">🏃 Race Results Ingestion &amp; Reconciliation</h2>
+                </div>
+                <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                    <p><strong>1. Save Official PDF:</strong> Drop into <code class="font-mono text-sky-300">backend_tools/2026_Results/pdf_source/</code> (e.g., <code class="font-mono">GLCL_2026~27_XC_RACE_2.pdf</code>).</p>
+                    <p><strong>2. Sync Registry (if Barcode/URN-only PDF):</strong> Run <code class="font-mono text-sky-300">python3 backend_tools/update_registry.py</code> so <code class="font-mono">bib = "0"</code> rows resolve automatically via Parkrun Barcode → UKA URN → Name + Club.</p>
+                    <p><strong>3. Extract Text &amp; Verify Headers:</strong> Run <code class="font-mono text-sky-300">python3 backend_tools/2026_Results/parse_results.py</code> and check the generated file in <code class="font-mono">backend_tools/results_source/</code>:</p>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-3 text-[11px] font-mono text-slate-300 overflow-x-auto"><code># VENUE: Rogerstone
+# DATE: 2026-11-29
+# DISTANCE: 4.5 Miles
+# STATUS: Confirmed</code></pre>
+                    <p><strong>4. Compile Database:</strong> Run <code class="font-mono text-sky-300">node backend_tools/parse_fixtures.js</code> and verify <code class="font-mono">git diff --stat data.js</code>.</p>
+                </div>
+            </section>
+
+            <!-- PLAYBOOK B: ROSTER SYNC -->
+            <section id="playbook-b" class="panel border border-slate-800 rounded-2xl p-6 space-y-3">
+                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook B</span>
+                <h2 class="text-xl font-black text-white uppercase tracking-tight">📋 League Registration &amp; Roster Synchronization</h2>
+                <p class="text-xs text-slate-300">
+                    Connects to all 10 published GLCL Google Sheets tabs, cleans blank rows, preserves "Bib Change" notes (e.g. <code class="font-mono">was 8033</code>), and updates <code class="font-mono text-sky-300">backend_tools/glcl_runner_registry.json</code>.
+                </p>
+                <div class="relative">
+                    <button onclick="copyCode(this)" class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 text-xs font-mono text-sky-300"><code>python3 backend_tools/update_registry.py</code></pre>
+                </div>
+            </section>
+
+            <!-- PLAYBOOK C: PHOTOGRAPHY INDEXING -->
+            <section id="playbook-c" class="panel border border-slate-800 rounded-2xl p-6 space-y-4">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook C</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">📸 Race Photography Indexing &amp; Tagging</h2>
+                </div>
+                <div class="relative">
+                    <button onclick="copyCode(this)" class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-slate-200 overflow-x-auto leading-relaxed"><code># Stream &amp; tag Flickr album using Apple Vision Neural Engine + Active Roster
+python3 backend_tools/index_album.py &lt;FLICKR_ALBUM_URL_OR_ID&gt; --race 2
+
+# Local folder dry-run / JSON tagger
+./backend_tools/glcl-tagger /path/to/race_photos/ --season 2026/2027 --race 2
+
+# Manual tag review
+python3 backend_tools/manage_tags.py --review assets/data/photos/xc_2026_race_2.json
+
+# Rebuild per-album files (assets/data/albums/) &amp; athlete_photos.json
+python3 backend_tools/reconcile_photo_tags.py --apply</code></pre>
+                </div>
+                <p class="text-[11px] text-slate-400">
+                    <strong>Zero-False-Data Rule (Historical / Unbibbed):</strong> Never guess based on pack order or finish position. Require direct facial match, distinctive kit/tattoos, or 1–3s burst continuity; leave ambiguous photos unassigned.
+                </p>
+            </section>
+
+            <!-- PLAYBOOK D: HERO HEADERS & AI CURATION -->
+            <section id="playbook-d" class="panel border border-slate-800 rounded-2xl p-6 space-y-4">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook D</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">🎨 Athlete Hero Headers, Admin Mode &amp; AI Curation</h2>
+                </div>
+                <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
+                    <p><strong>Admin Edit Mode (Hidden from public):</strong> Open any athlete page with <code class="font-mono text-sky-300">?admin=1</code> or press <kbd class="px-1.5 py-0.5 bg-slate-800 border border-slate-700 rounded text-[10px]">Cmd + Shift + E</kbd> (<kbd class="px-1.5 py-0.5 bg-slate-800 border border-slate-700 rounded text-[10px]">Ctrl + Shift + E</kbd>). Click <strong>📸 Choose Header</strong>, adjust framing (<code class="font-mono">0%</code> top/head-safe default), then click <strong>⬇ Export athlete_headers.json</strong> and commit.</p>
+                    <p><strong>Custom Local Portraits:</strong> Drop into <code class="font-mono text-sky-300">assets/images/athletes/&lt;runner-slug&gt;.jpg</code>.</p>
+                    <p><strong>AI Photo Curation (Fix blurry heuristic picks):</strong> Offline Laplacian sharpness can be tricked by background foliage. Run Gemini Vision curation to pick the sharpest, clearest smiling shot:</p>
+                </div>
+                <div class="relative">
+                    <button onclick="copyCode(this)" class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 text-xs font-mono text-sky-300 overflow-x-auto"><code>python3 backend_tools/curate_happy_photos.py --runner "Wesley Harris" --gemini</code></pre>
+                </div>
+            </section>
+
+            <!-- PLAYBOOK E: CLUB KITS & BIB RANGES -->
+            <section id="playbook-e" class="panel border border-slate-800 rounded-2xl p-6 space-y-4">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook E</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">🎽 Club Nomenclature &amp; Primary Bib Ranges</h2>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs border-collapse">
+                        <thead>
+                            <tr class="border-b border-slate-800 text-[10px] font-mono uppercase text-slate-400">
+                                <th class="py-2 pr-4">Official Name</th>
+                                <th class="py-2 pr-4">Prohibited Alias</th>
+                                <th class="py-2">Primary Bib Range</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-900 font-mono text-[11px]">
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Caerleon RC</td><td class="py-1.5 pr-4 text-slate-400">Caerleon Running Club</td><td class="py-1.5 text-sky-400">1001 – 1107</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Caldicot Running Club</td><td class="py-1.5 pr-4 text-slate-400">Caldicot RC</td><td class="py-1.5 text-sky-400">1201 – 1225 / 3501+</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Chepstow Harriers</td><td class="py-1.5 pr-4 text-slate-500">—</td><td class="py-1.5 text-sky-400">2001 – 2157</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Fairwater Runners</td><td class="py-1.5 pr-4 text-slate-400">Fairwater Runners Cwmbran</td><td class="py-1.5 text-sky-400">3001 – 3081</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Griffithstown Harriers</td><td class="py-1.5 pr-4 text-slate-500">—</td><td class="py-1.5 text-sky-400">4001 – 4133</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Islwyn RC</td><td class="py-1.5 pr-4 text-slate-400">Islwyn Running Club</td><td class="py-1.5 text-sky-400">5001 – 5211</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Lliswerry Runners</td><td class="py-1.5 pr-4 text-slate-500">—</td><td class="py-1.5 text-sky-400">6001 – 6203</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Spirit of Monmouth RC</td><td class="py-1.5 pr-4 text-rose-400">Monmouth Harriers</td><td class="py-1.5 text-sky-400">7001 – 7060</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Parc Bryn Bach RC</td><td class="py-1.5 pr-4 text-slate-400">PBB</td><td class="py-1.5 text-sky-400">8001 – 8149</td></tr>
+                            <tr><td class="py-1.5 pr-4 font-sans font-bold text-slate-200">Pont-Y-Pwl &amp; District Runners</td><td class="py-1.5 pr-4 text-slate-400">Pontypool</td><td class="py-1.5 text-sky-400">9001 – 9108</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- PLAYBOOK F: SHARE CARDS & CI -->
+            <section id="playbook-f" class="panel border border-slate-800 rounded-2xl p-6 space-y-4">
+                <div>
+                    <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Playbook F</span>
+                    <h2 class="text-xl font-black text-white uppercase tracking-tight mt-0.5">📲 Social Share Cards, Race Bulletins &amp; GitHub Actions</h2>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                    Pushing changes to <code class="font-mono">data.js</code>, <code class="font-mono">corrections.js</code>, <code class="font-mono">athlete_photos.json</code>, <code class="font-mono">athlete_featured_photos.json</code>, or <code class="font-mono">fixture_photo_albums.json</code> automatically triggers <code class="font-mono text-sky-300">.github/workflows/update_cards.yml</code> to run unit tests and regenerate all athlete &amp; race 1200×630 share cards and <code class="font-mono">/share/</code> Open Graph stubs.
+                </p>
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-1.5 text-xs text-slate-300">
+                    <div class="font-bold text-white uppercase text-[11px] font-mono">Race Card Cover Priority:</div>
+                    <ol class="list-decimal list-inside space-y-1 text-slate-400">
+                        <li>Manual override via <code class="text-sky-300">--cover &lt;URL_OR_PATH&gt;</code> (saved to <code class="text-slate-200">race_covers.json</code>) or <code class="text-slate-200">assets/images/races/&lt;key&gt;.jpg</code></li>
+                        <li>Flickr album <strong>Primary</strong> cover photo (<code class="text-slate-200">cover_url_large</code> in <code class="text-slate-200">fixture_photo_albums.json</code>)</li>
+                        <li>Sharpest tagged photo in <code class="text-slate-200">assets/data/albums/&lt;album_id&gt;.json</code></li>
+                        <li>Default league placeholder (<code class="text-slate-200">assets/images/hero_placeholder.jpg</code>)</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- UNIT & SMOKE TESTS -->
+            <section id="tests" class="panel border border-slate-800 rounded-2xl p-6 space-y-3">
+                <span class="text-[10px] font-mono font-bold text-sky-400 uppercase tracking-widest">Verification</span>
+                <h2 class="text-xl font-black text-white uppercase tracking-tight">🧪 Pipeline Unit &amp; Smoke Tests</h2>
+                <p class="text-xs text-slate-300">Validates album inference, registry-to-<code class="font-mono">data.js</code> parity, race card extraction/rendering, OAuth configuration, and the Swift tagger binary in under 1 second.</p>
+                <div class="relative">
+                    <button onclick="copyCode(this)" class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
+                    <pre class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 text-xs font-mono text-sky-300"><code>python3 -m unittest backend_tools/test_pipeline.py -v</code></pre>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <div id="global-footer"></div>
+
+    <script>
+        function copyCode(btn) {
+            const code = btn.parentElement.querySelector('code').innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = '✓ Copied';
+                btn.classList.add('bg-emerald-600');
+                setTimeout(() => {
+                    btn.textContent = orig;
+                    btn.classList.remove('bg-emerald-600');
+                }, 1800);
+            });
+        }
+    </script>
+</body>
+</html>
