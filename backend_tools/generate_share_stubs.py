@@ -11,6 +11,7 @@ import os
 import sys
 import json
 import re
+import hashlib
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -113,9 +114,11 @@ def generate_stubs():
         card_file = CARDS_DIR / f"{name_slug}.jpg"
 
         if card_file_club.exists():
-            share_image_url = f"https://glcl.uk/assets/cards/{name_slug}-{club_slug}.jpg"
+            card_hash = hashlib.md5(card_file_club.read_bytes()).hexdigest()[:8]
+            share_image_url = f"https://glcl.uk/assets/cards/{name_slug}-{club_slug}.jpg?v={card_hash}"
         elif card_file.exists():
-            share_image_url = f"https://glcl.uk/assets/cards/{name_slug}.jpg"
+            card_hash = hashlib.md5(card_file.read_bytes()).hexdigest()[:8]
+            share_image_url = f"https://glcl.uk/assets/cards/{name_slug}.jpg?v={card_hash}"
         else:
             raw_photo = resolve_runner_photo(display_name, primary_club, name_slug, club_slug)
             if raw_photo.startswith("http"):

@@ -156,5 +156,27 @@ class TestLocalToolingReadiness(unittest.TestCase):
             self.assertTrue(cfg.get(key), f"Missing {key} in backend_tools/config.json")
 
 
+class TestCardFontsAndCacheBusting(unittest.TestCase):
+    def test_card_generators_use_scalable_truetype_fonts(self):
+        from PIL import ImageFont
+        from backend_tools import generate_race_cards, generate_strava_cards
+        for mod in (generate_race_cards, generate_strava_cards):
+            for bold in (True, False):
+                font = mod.get_system_font(name_bold=bold, size=48)
+                self.assertIsInstance(
+                    font,
+                    ImageFont.FreeTypeFont,
+                    f"{mod.__name__}.get_system_font(bold={bold}) fell back to bitmap default font!"
+                )
+                self.assertGreaterEqual(getattr(font, "size", 0), 48)
+
+    def test_race_stub_has_cache_buster(self):
+        stub = BASE_DIR / "share" / "results" / "xc-2026-2027-2.html"
+        if not stub.exists():
+            self.skipTest("xc-2026-2027-2.html stub not generated yet")
+        html = stub.read_text(encoding="utf-8")
+        self.assertRegex(html, r'og:image"\s+content="https://glcl\.uk/assets/cards/races/xc-2026-2027-2\.jpg\?v=[0-9a-f]{8}"')
+
+
 if __name__ == "__main__":
     unittest.main()
