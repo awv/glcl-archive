@@ -2,6 +2,7 @@
 # DATE: 2026-11-29
 # DISTANCE: 4.5 Miles
 # STATUS: Confirmed
+# ALBUM: https://www.flickr.com/photos/awv/albums/72177720336970606
 1 5146 Lewis MUNRO 0 M Senior Islwyn Rc 00:30:59 1 1
 2 8031 Huw EVANS 0 M V50 Parc Bryn Bach Rc 00:32:02 2 1
 3 8052 Patrick JARVIS 0 M Senior Parc Bryn Bach Rc 00:32:40 3 2

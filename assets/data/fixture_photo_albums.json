@@ -1753,5 +1753,35 @@
     "cover_id": "33922794838",
     "cover_server": "65535",
     "cover_secret": "8459446634"
+  },
+  "72177720336970606": {
+    "album_id": "72177720336970606",
+    "title": "GLCL XC 26/27 — Rogerstone",
+    "photos": 3252,
+    "season": "2026/2027",
+    "discipline": "xc",
+    "race_number": 2,
+    "venue": "Rogerstone",
+    "date": "2026-11-29"
+  },
+  "2026_2027_xc_2": {
+    "album_id": "72177720336970606",
+    "title": "GLCL XC 26/27 — Rogerstone",
+    "photos": 3252,
+    "season": "2026/2027",
+    "discipline": "xc",
+    "race_number": 2,
+    "venue": "Rogerstone",
+    "date": "2026-11-29"
+  },
+  "2026/2027_xc_2": {
+    "album_id": "72177720336970606",
+    "title": "GLCL XC 26/27 — Rogerstone",
+    "photos": 3252,
+    "season": "2026/2027",
+    "discipline": "xc",
+    "race_number": 2,
+    "venue": "Rogerstone",
+    "date": "2026-11-29"
   }
 }
