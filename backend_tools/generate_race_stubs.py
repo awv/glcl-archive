@@ -11,6 +11,7 @@ import os
 import sys
 import json
 import re
+import hashlib
 import urllib.parse
 from pathlib import Path
 
@@ -60,7 +61,8 @@ def generate_all_race_stubs():
 
         card_path = CARDS_DIR / f"{slug}.jpg"
         if card_path.exists():
-            image_url = f"{BASE_URL}/assets/cards/races/{slug}.jpg"
+            card_hash = hashlib.md5(card_path.read_bytes()).hexdigest()[:8]
+            image_url = f"{BASE_URL}/assets/cards/races/{slug}.jpg?v={card_hash}"
         else:
             image_url = f"{BASE_URL}/assets/images/hero_placeholder.jpg"
 
