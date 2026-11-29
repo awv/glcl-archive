@@ -159,7 +159,7 @@ def extract_album_id(val):
         val = val.split("/")[-1]
     return val
 
-def scan_album(album_id, season="2024/2025", limit=30, index_file=INDEX_FILE, min_sharpness=250, force=False):
+def scan_album(album_id, season="2026/2027", limit=30, index_file=INDEX_FILE, min_sharpness=250, force=False):
     album_id = extract_album_id(album_id)
     if not TAGGER_BIN.exists():
         print("Error: backend_tools/glcl-tagger binary not found. Please compile it first.")

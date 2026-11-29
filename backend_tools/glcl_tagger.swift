@@ -462,7 +462,8 @@ func scanPhoto(
     activeBibMap: [String: RunnerRecord],
     lifetimeBibMap: [String: RunnerRecord],
     minConfidence: Float,
-    requireHead: Bool = true
+    requireHead: Bool = true,
+    allowClubPrefixRecovery: Bool = true
 ) -> MultiMatchResult? {
     guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
           let cgImage = CGImageSourceCreateImageAtIndex(source, 0, nil) else {
@@ -552,7 +553,7 @@ func scanPhoto(
             // that isn't in activeBibMap, check if nearby high-confidence club text (e.g. "LLISWERRY") maps to a
             // CONFIRMED runner in activeBibMap for that club's bib band (e.g. 6xxx for Lliswerry).
             // Never emit speculative/unregistered guesses.
-            if (numStr.count == 3 || numStr.count == 4) && activeBibMap[numStr] == nil {
+            if allowClubPrefixRecovery && (numStr.count == 3 || numStr.count == 4) && activeBibMap[numStr] == nil {
                 if let clubMatch = inferClubPrefixFromNearbyText(bibBox: token.bbox, tokens: detectedTokens) {
                     let suffix = numStr.count == 4 ? String(numStr.dropFirst()) : numStr
                     let candidateBib = clubMatch.prefix + suffix
@@ -740,7 +741,7 @@ func main() {
     }
     
     let targetDir = args[1]
-    var season: String? = nil
+    var season: String? = "2026/2027"
     var raceNumber: Int? = nil
     var discipline: String? = nil
     var dataPath: String? = nil
@@ -856,12 +857,14 @@ func main() {
     for (i, url) in photoURLs.enumerated() {
         let prefix = "[\(i + 1)/\(photoURLs.count)] \(url.lastPathComponent): "
         
+        let allowPrefixRecovery = (season ?? "").contains("2025") || (season ?? "").contains("2026")
         let result = scanPhoto(
             url: url,
             activeBibMap: activeBibMap,
             lifetimeBibMap: lifetimeBibMap,
             minConfidence: minConfidence,
-            requireHead: requireHead
+            requireHead: requireHead,
+            allowClubPrefixRecovery: allowPrefixRecovery
         )
         
         let matches = result?.matches ?? []
