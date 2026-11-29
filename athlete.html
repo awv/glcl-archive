@@ -397,10 +397,10 @@
             let athleteHeadersFile = {};
             try {
                 const [photoRes, featuredRes, albumRes, hdrRes] = await Promise.all([
-                    fetch('assets/data/athlete_photos.json?v=1795983000000'),
-                    fetch('assets/data/athlete_featured_photos.json?v=1795983000000'),
-                    fetch('assets/data/fixture_photo_albums.json?v=1795983000000'),
-                    fetch('assets/data/athlete_headers.json?v=1795983000000')
+                    fetch('assets/data/athlete_photos.json?v=1795985000000'),
+                    fetch('assets/data/athlete_featured_photos.json?v=1795985000000'),
+                    fetch('assets/data/fixture_photo_albums.json?v=1795985000000'),
+                    fetch('assets/data/athlete_headers.json?v=1795985000000')
                 ]);
                 if (photoRes.ok) athletePhotos = await photoRes.json();
                 if (featuredRes.ok) athleteFeaturedPhotos = await featuredRes.json();
@@ -1337,8 +1337,18 @@
                 });
             });
 
-            // Best Shot First: Sort photos by sharpness (crispest action shots first)
-            matchedPhotos.sort((a, b) => (b.sharpness || 0) - (a.sharpness || 0));
+            // Newest Race First, then Sharpest Shot First
+            matchedPhotos.sort((a, b) => {
+                const albA = (a.album_id && (albumById[a.album_id] || fixtureAlbums[a.album_id])) || {};
+                const albB = (b.album_id && (albumById[b.album_id] || fixtureAlbums[b.album_id])) || {};
+                const syA = parseSeasonYear(albA.season || '');
+                const syB = parseSeasonYear(albB.season || '');
+                if (syB !== syA) return syB - syA;
+                const rnA = Number(albA.race_number || 0);
+                const rnB = Number(albB.race_number || 0);
+                if (rnB !== rnA) return rnB - rnA;
+                return (b.sharpness || 0) - (a.sharpness || 0);
+            });
 
             // Apply hero banner photo:
             // 1. Explicit user/admin header (athlete_headers.json / localStorage)

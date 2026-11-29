@@ -581,9 +581,13 @@ func scanPhoto(
             }
 
             // Tier 1: Active Season Runner match (Highest Priority)
+            // Only apply vest-color filtering for short (<=3 digit) or lower-confidence reads;
+            // high-confidence 4-digit active bibs are trusted even if wearing a winter jacket/base layer.
             if let runner = activeBibMap[numStr] {
-                if let (r, g, b) = vestColor, !isColorCompatibleWithClub(r: r, g: g, b: b, club: runner.club) {
-                    continue
+                if numStr.count < 4 || token.conf < 0.80 {
+                    if let (r, g, b) = vestColor, !isColorCompatibleWithClub(r: r, g: g, b: b, club: runner.club) {
+                        continue
+                    }
                 }
                 rawCandidates.append(RunnerMatch(
                     bib: numStr,

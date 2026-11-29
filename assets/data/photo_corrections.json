@@ -8336,5 +8336,20 @@
         "club": "Caerleon RC"
       }
     ]
+  },
+  "55680225848": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680173636": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680341499": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
   }
 }
