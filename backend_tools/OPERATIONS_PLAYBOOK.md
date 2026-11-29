@@ -40,10 +40,12 @@ When the host club publishes a results PDF that includes race bibs (e.g. `BIB` c
    # DISTANCE: 4.5 Miles
    # STATUS: Confirmed
    ```
-4. **Compile Root `data.js`**:
+4. **Compile Root `data.js` & Verify**:
    ```bash
    node backend_tools/parse_fixtures.js
+   python3 -m unittest backend_tools/test_pipeline.py -v
    ```
+   *The homepage fixture board (`index.html`) automatically marks fixtures live once `data.js` contains their finishers. Bump `?v=` cache-buster query strings on `data.js` in `index.html` / `results.html` if returning visitors have stale browser caches.*
 5. **Verify & Push**:
    Inspect `git diff --stat data.js` and push to `main`.
 

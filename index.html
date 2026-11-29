@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GLCL Archive — Home</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="data.js?v=1795381000000"></script>
+    <script src="data.js?v=1795981000000"></script>
     <script src="assets/js/corrections.js?v=1795381000000"></script>
     <script src="site-layout.js?v=1795381000000"></script>
     <script>
@@ -156,7 +156,7 @@
 
         fixtures: [
             { name: "Glebelands",    date: "18 Oct 2026", distance: "4.5 Miles",  discipline: "xc",   live: true,  cancelled: false },
-            { name: "Rogerstone",    date: "29 Nov 2026", distance: "4.5 Miles",  discipline: "xc",   live: false, cancelled: false },
+            { name: "Rogerstone",    date: "29 Nov 2026", distance: "4.5 Miles",  discipline: "xc",   live: true,  cancelled: false },
             { name: "Oldfield Farm", date: "10 Jan 2027", distance: "4.04 Miles", discipline: "xc",   live: false, cancelled: false },
             { name: "Chepstow",      date: "07 Feb 2027", distance: "4.05 Miles", discipline: "xc",   live: false, cancelled: false },
             { name: "Risca",         date: "14 Mar 2027", distance: "4.04 Miles", discipline: "xc",   live: false, cancelled: false },
@@ -286,7 +286,7 @@
                             </div>
                         `;
                     }
-                    else if (fix.live) {
+                    else if (fix.live || rawResults.some(r => (r.season === ARCHIVE_CONFIG.currentSeasonLabel.replace(/\s*\/\s*/, '/') || r.season === ARCHIVE_CONFIG.currentSeasonKey) && (r.discipline || '').toLowerCase() === disciplineName && Number(r.race_number) === disciplineRaceIndex)) {
                         const badgeStyle = isXC 
                             ? "bg-brand-500/10 text-brand-400" 
                             : "bg-amber-500/10 text-amber-400";

@@ -180,7 +180,7 @@ git add . &amp;&amp; git commit -m "Publish Race 2 results and photo index" &amp
 # DATE: 2026-11-29
 # DISTANCE: 4.5 Miles
 # STATUS: Confirmed</code></pre>
-                    <p><strong>4. Compile Database:</strong> Run <code class="font-mono text-sky-300">node backend_tools/parse_fixtures.js</code> and verify <code class="font-mono">git diff --stat data.js</code>.</p>
+                    <p><strong>4. Compile Database &amp; Verify Integrity:</strong> Run <code class="font-mono text-sky-300">node backend_tools/parse_fixtures.js</code> followed by <code class="font-mono text-sky-300">python3 -m unittest backend_tools/test_pipeline.py -v</code> to check for any parsing anomalies. The homepage fixture board (<code class="font-mono">index.html</code>) auto-activates live results cards from <code class="font-mono">data.js</code> (bump <code class="font-mono">data.js?v=...</code> cache busters when publishing).</p>
                 </div>
             </section>
 
