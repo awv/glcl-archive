@@ -7330,9 +7330,14 @@
     "reason": "Bib numbers not found in fixture finisher list"
   },
   "55680431095": {
-    "action": "strip_phantom",
+    "action": "manual_override",
+    "bib": "6197",
     "fixture": "2026/2027 xc R2",
-    "reason": "Bib numbers not found in fixture finisher list"
+    "old_bib": "6197",
+    "old_runner": "Laura CAMERON",
+    "new_runner": "Laura CAMERON",
+    "new_club": "Lliswerry Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2 (co-runner Dan Farmer also in frame)"
   },
   "55679042682": {
     "action": "strip_phantom",
@@ -8391,5 +8396,35 @@
     "action": "strip_phantom",
     "fixture": "2026/2027 xc R2",
     "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680112978": {
+    "action": "manual_override",
+    "bib": "6092",
+    "fixture": "2026/2027 xc R2",
+    "old_bib": "6092",
+    "old_runner": "Martin JOHNS",
+    "new_runner": "Martin JOHNS",
+    "new_club": "Lliswerry Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2"
+  },
+  "55680042946": {
+    "action": "manual_override",
+    "bib": "3033",
+    "fixture": "2026/2027 xc R2",
+    "old_bib": "3033",
+    "old_runner": "Leon GLEED",
+    "new_runner": "Leon GLEED",
+    "new_club": "Fairwater Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2 (co-runner Andrew Catley also in frame)"
+  },
+  "55680425955": {
+    "action": "manual_override",
+    "bib": "2027",
+    "fixture": "2026/2027 xc R2",
+    "old_bib": "2027",
+    "old_runner": "Jonathan CARTER",
+    "new_runner": "Jonathan CARTER",
+    "new_club": "Chepstow Harriers",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2"
   }
 }

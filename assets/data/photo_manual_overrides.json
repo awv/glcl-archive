@@ -448,5 +448,29 @@
     "name": "Harry WOODWARD",
     "club": "Caldicot Running Club",
     "reason": "Wore guest bib #32 on race day; mid-race loop in Parc Bryn Bach 2026"
+  },
+  "55680425955": {
+    "bib": "2027",
+    "name": "Jonathan CARTER",
+    "club": "Chepstow Harriers",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2"
+  },
+  "55680431095": {
+    "bib": "6197",
+    "name": "Laura CAMERON",
+    "club": "Lliswerry Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2 (co-runner Dan Farmer also in frame)"
+  },
+  "55680112978": {
+    "bib": "6092",
+    "name": "Martin JOHNS",
+    "club": "Lliswerry Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2"
+  },
+  "55680042946": {
+    "bib": "3033",
+    "name": "Leon GLEED",
+    "club": "Fairwater Runners",
+    "reason": "Manual override from photographer for Rogerstone XC Race 2 (co-runner Andrew Catley also in frame)"
   }
 }
