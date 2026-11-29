@@ -34,8 +34,7 @@ if cfg.exists():
     except Exception:
         pass
 
-if not FLICKR_API_KEY:
-    raise RuntimeError("FLICKR_API_KEY not set. Please set FLICKR_API_KEY environment variable or populate backend_tools/config.json.")
+# API key is validated when Flickr API calls are made (so offline imports/tests in CI succeed)
 
 INDEX_FILE = Path("assets/data/photo_tags.json")
 TAGGER_BIN = Path("backend_tools/glcl-tagger").resolve() if Path("backend_tools/glcl-tagger").exists() else Path("./glcl-tagger").resolve()
@@ -51,6 +50,8 @@ def call_flickr_api(method, extra_params=None, timeout=15):
     Unified Flickr REST caller supporting both public unauthenticated requests
     and signed OAuth 1.0a requests (for private/unlisted albums).
     """
+    if not FLICKR_API_KEY:
+        raise RuntimeError("FLICKR_API_KEY not set. Please set FLICKR_API_KEY environment variable or populate backend_tools/config.json.")
     endpoint = "https://api.flickr.com/services/rest/"
     params = {
         "method": method,
