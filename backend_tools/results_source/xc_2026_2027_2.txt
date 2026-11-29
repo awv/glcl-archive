@@ -1,6 +1,6 @@
 # VENUE: Rogerstone
 # DATE: 2026-11-29
-# DISTANCE: 4.5 Miles
+# DISTANCE: 5.15 Miles
 # STATUS: Confirmed
 # ALBUM: https://www.flickr.com/photos/awv/albums/72177720336970606
 1 5146 Lewis MUNRO 0 M Senior Islwyn Rc 00:30:59 1 1

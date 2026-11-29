@@ -5791,7 +5791,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5812,7 +5812,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5833,7 +5833,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5854,7 +5854,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5875,7 +5875,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5896,7 +5896,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5917,7 +5917,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5938,7 +5938,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5959,7 +5959,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -5980,7 +5980,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6001,7 +6001,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6022,7 +6022,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6043,7 +6043,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6064,7 +6064,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6085,7 +6085,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6106,7 +6106,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6127,7 +6127,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6148,7 +6148,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6169,7 +6169,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6190,7 +6190,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6211,7 +6211,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6232,7 +6232,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6253,7 +6253,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6274,7 +6274,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6295,7 +6295,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6316,7 +6316,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6337,7 +6337,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6358,7 +6358,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6379,7 +6379,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6400,7 +6400,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6421,7 +6421,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6442,7 +6442,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6463,7 +6463,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6484,7 +6484,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6505,7 +6505,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6526,7 +6526,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6547,7 +6547,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6568,7 +6568,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6589,7 +6589,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6610,7 +6610,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6631,7 +6631,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6652,7 +6652,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6673,7 +6673,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6694,7 +6694,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6715,7 +6715,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6736,7 +6736,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6757,7 +6757,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6778,7 +6778,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6799,7 +6799,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6820,7 +6820,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6841,7 +6841,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6862,7 +6862,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6883,7 +6883,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6904,7 +6904,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6925,7 +6925,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6946,7 +6946,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6967,7 +6967,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -6988,7 +6988,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7009,7 +7009,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7030,7 +7030,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7051,7 +7051,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7072,7 +7072,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7093,7 +7093,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7114,7 +7114,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7135,7 +7135,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7156,7 +7156,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7177,7 +7177,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7198,7 +7198,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7219,7 +7219,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7240,7 +7240,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7261,7 +7261,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7282,7 +7282,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7303,7 +7303,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7324,7 +7324,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7345,7 +7345,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7366,7 +7366,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7387,7 +7387,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7408,7 +7408,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7429,7 +7429,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7450,7 +7450,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7471,7 +7471,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7492,7 +7492,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7513,7 +7513,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7534,7 +7534,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7555,7 +7555,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7576,7 +7576,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7597,7 +7597,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7618,7 +7618,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7639,7 +7639,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7660,7 +7660,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7681,7 +7681,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7702,7 +7702,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7723,7 +7723,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7744,7 +7744,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7765,7 +7765,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7786,7 +7786,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7807,7 +7807,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7828,7 +7828,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7849,7 +7849,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7870,7 +7870,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7891,7 +7891,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7912,7 +7912,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7933,7 +7933,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7954,7 +7954,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7975,7 +7975,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -7996,7 +7996,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8017,7 +8017,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8038,7 +8038,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8059,7 +8059,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8080,7 +8080,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8101,7 +8101,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8122,7 +8122,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8143,7 +8143,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8164,7 +8164,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8185,7 +8185,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8206,7 +8206,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8227,7 +8227,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8248,7 +8248,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8269,7 +8269,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8290,7 +8290,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8311,7 +8311,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8332,7 +8332,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8353,7 +8353,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8374,7 +8374,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8395,7 +8395,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8416,7 +8416,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8437,7 +8437,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8458,7 +8458,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8479,7 +8479,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8500,7 +8500,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8521,7 +8521,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8542,7 +8542,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8563,7 +8563,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8584,7 +8584,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8605,7 +8605,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8626,7 +8626,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8647,7 +8647,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8668,7 +8668,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8689,7 +8689,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8710,7 +8710,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8731,7 +8731,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8752,7 +8752,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8773,7 +8773,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8794,7 +8794,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8815,7 +8815,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8836,7 +8836,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8857,7 +8857,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8878,7 +8878,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8899,7 +8899,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8920,7 +8920,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8941,7 +8941,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8962,7 +8962,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -8983,7 +8983,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9004,7 +9004,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9025,7 +9025,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9046,7 +9046,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9067,7 +9067,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9088,7 +9088,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9109,7 +9109,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9130,7 +9130,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9151,7 +9151,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9172,7 +9172,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9193,7 +9193,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9214,7 +9214,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9235,7 +9235,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9256,7 +9256,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9277,7 +9277,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9298,7 +9298,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9319,7 +9319,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9340,7 +9340,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9361,7 +9361,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9382,7 +9382,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9403,7 +9403,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9424,7 +9424,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9445,7 +9445,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9466,7 +9466,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9487,7 +9487,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9508,7 +9508,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9529,7 +9529,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9550,7 +9550,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9571,7 +9571,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9592,7 +9592,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9613,7 +9613,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9634,7 +9634,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9655,7 +9655,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9676,7 +9676,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9697,7 +9697,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9718,7 +9718,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9739,7 +9739,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9760,7 +9760,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9781,7 +9781,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9802,7 +9802,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9823,7 +9823,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9844,7 +9844,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9865,7 +9865,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9886,7 +9886,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9907,7 +9907,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9928,7 +9928,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9949,7 +9949,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9970,7 +9970,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -9991,7 +9991,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -10012,7 +10012,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -10033,7 +10033,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
@@ -10054,7 +10054,7 @@ window.glclResults = [
         "season": "2026/2027",
         "venue": "Rogerstone",
         "date": "2026-11-29",
-        "distance": "4.5 Miles",
+        "distance": "5.15 Miles",
         "status": "Confirmed",
         "notes": "",
         "race_section": "Main"
