@@ -425,6 +425,37 @@ func hasHeadAboveBib(bibBox: CGRect, faces: [VNFaceObservation], humans: [VNHuma
     return false
 }
 
+func inferClubPrefixFromNearbyText(bibBox: CGRect, tokens: [(text: String, conf: Float, bbox: CGRect)]) -> (prefix: String, clubHint: String)? {
+    let clubPrefixes: [(keyword: String, prefix: String, clubHint: String)] = [
+        ("caerleon", "1", "Caerleon RC"),
+        ("chepstow", "2", "Chepstow Harriers"),
+        ("fairwater", "3", "Fairwater Runners"),
+        ("griffithstown", "4", "Griffithstown Harriers"),
+        ("islwyn", "5", "Islwyn RC"),
+        ("lliswerry", "6", "Lliswerry Runners"),
+        ("monmouth", "7", "Spirit of Monmouth RC"),
+        ("bryn bach", "8", "Parc Bryn Bach RC"),
+        ("pont-y-pwl", "9", "Pont-Y-Pwl & District Runners"),
+        ("pontypool", "9", "Pont-Y-Pwl & District Runners")
+    ]
+    let bibMidX = bibBox.midX
+    let bibMidY = bibBox.midY
+    let maxDx = max(0.18, bibBox.width * 2.5)
+    let maxDy: CGFloat = 0.25
+
+    for t in tokens {
+        if t.conf >= 0.80 && abs(t.bbox.midX - bibMidX) <= maxDx && abs(t.bbox.midY - bibMidY) <= maxDy {
+            let lower = t.text.lowercased()
+            for entry in clubPrefixes {
+                if lower.contains(entry.keyword) {
+                    return (entry.prefix, entry.clubHint)
+                }
+            }
+        }
+    }
+    return nil
+}
+
 // MARK: - OCR & Vision Multi-Runner Scanner
 func scanPhoto(
     url: URL,
@@ -515,14 +546,36 @@ func scanPhoto(
             // Optional Vest Color Check: Sample torso above bib
             let vestColor = sampleVestColor(cgImage: cgImage, bibBBox: token.bbox)
             let bboxArr: [CGFloat] = [token.bbox.origin.x, token.bbox.origin.y, token.bbox.size.width, token.bbox.size.height]
-            
+
+            // Smart Club-Prefix Recovery:
+            // If OCR reads a 3-digit partial (e.g. "215") or a misread 4-digit leading digit (e.g. "3215" when thumb covers "6")
+            // that isn't in activeBibMap, and high-confidence club text (e.g. "LLISWERRY") is printed on the bib/vest nearby,
+            // reconstruct the club-series bib (e.g. "6215") if vest colors match.
+            var resolvedBib = numStr
+            var usedClubPrefixRecovery = false
+            if (numStr.count == 3 || numStr.count == 4) && activeBibMap[numStr] == nil {
+                if let clubMatch = inferClubPrefixFromNearbyText(bibBox: token.bbox, tokens: detectedTokens) {
+                    let suffix = numStr.count == 4 ? String(numStr.dropFirst()) : numStr
+                    let candidateBib = clubMatch.prefix + suffix
+                    if let (r, g, b) = vestColor {
+                        if isColorCompatibleWithClub(r: r, g: g, b: b, club: clubMatch.clubHint) {
+                            resolvedBib = candidateBib
+                            usedClubPrefixRecovery = true
+                        }
+                    } else {
+                        resolvedBib = candidateBib
+                        usedClubPrefixRecovery = true
+                    }
+                }
+            }
+
             // Tier 1: Active Season Runner match (Highest Priority)
-            if let runner = activeBibMap[numStr] {
+            if let runner = activeBibMap[resolvedBib] {
                 if let (r, g, b) = vestColor, !isColorCompatibleWithClub(r: r, g: g, b: b, club: runner.club) {
                     continue
                 }
                 rawCandidates.append(RunnerMatch(
-                    bib: numStr,
+                    bib: resolvedBib,
                     name: runner.name,
                     club: runner.club,
                     confidence: token.conf,
@@ -535,9 +588,10 @@ func scanPhoto(
             
             // Tier 2: Unregistered candidate within active season
             if !activeBibMap.isEmpty {
-                if token.conf >= minConfidence {
+                let effectiveMinConf: Float = usedClubPrefixRecovery ? min(minConfidence, 0.45) : minConfidence
+                if token.conf >= effectiveMinConf {
                     rawCandidates.append(RunnerMatch(
-                        bib: numStr,
+                        bib: resolvedBib,
                         name: "",
                         club: "",
                         confidence: token.conf,
