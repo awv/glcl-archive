@@ -137,6 +137,8 @@ class TestResultsParsingIntegrity(unittest.TestCase):
 
 class TestLocalToolingReadiness(unittest.TestCase):
     def test_tagger_binary_executable(self):
+        if sys.platform != "darwin":
+            self.skipTest("glcl-tagger is a macOS Apple Vision binary")
         tagger = BASE_DIR / "backend_tools" / "glcl-tagger"
         if not tagger.exists():
             self.skipTest("glcl-tagger binary not present in this environment")
