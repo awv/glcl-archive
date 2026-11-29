@@ -250,7 +250,7 @@ def scan_album(album_id, season="2026/2027", limit=30, index_file=INDEX_FILE, mi
 
         def dl_task(p):
             pid = str(p["id"])
-            img_url = p.get("url_l") or p.get("url_m")
+            img_url = p.get("url_h") or p.get("url_l") or p.get("url_m")
             if not img_url:
                 return False
             temp_img = temp_dir / f"photo_{pid}.jpg"

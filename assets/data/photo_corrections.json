@@ -8351,5 +8351,45 @@
     "action": "strip_phantom",
     "fixture": "2026/2027 xc R2",
     "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680201284": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680227354": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680433380": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680451095": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55679258447": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680204536": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680290466": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55680505229": {
+    "action": "strip_phantom",
+    "fixture": "2026/2027 xc R2",
+    "reason": "Bib numbers not found in fixture finisher list"
   }
 }

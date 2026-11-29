@@ -536,8 +536,9 @@ func scanPhoto(
                 }
             }
             
-            // HEAD FILTER: Must have head/face detected above this bib
-            if requireHead {
+            // HEAD FILTER: Required for short/ambiguous numbers (<=3 digits) to avoid background clutter;
+            // skip for exact 4-digit active-season bibs so runners with caps or top-cropped heads aren't dropped.
+            if requireHead && !(numStr.count == 4 && activeBibMap[numStr] != nil) {
                 let hasHead = hasHeadAboveBib(bibBox: token.bbox, faces: faceObservations, humans: humanObservations)
                 if !hasHead {
                     continue
