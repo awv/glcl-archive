@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GLCL Archive — Athlete Profile</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="data.js?v=1795381000000"></script>
+    <script src="data.js?v=1795983000000"></script>
     <!-- Combined corrections data overlay mapping profile configurations -->
     <script src="assets/js/corrections.js?v=1795381000000"></script>
     <script src="site-layout.js?v=1795381000000"></script>
@@ -397,10 +397,10 @@
             let athleteHeadersFile = {};
             try {
                 const [photoRes, featuredRes, albumRes, hdrRes] = await Promise.all([
-                    fetch('assets/data/athlete_photos.json?v=1795382000000'),
-                    fetch('assets/data/athlete_featured_photos.json?v=1795382000000'),
-                    fetch('assets/data/fixture_photo_albums.json?v=1795382000000'),
-                    fetch('assets/data/athlete_headers.json?v=1795382000000')
+                    fetch('assets/data/athlete_photos.json?v=1795983000000'),
+                    fetch('assets/data/athlete_featured_photos.json?v=1795983000000'),
+                    fetch('assets/data/fixture_photo_albums.json?v=1795983000000'),
+                    fetch('assets/data/athlete_headers.json?v=1795983000000')
                 ]);
                 if (photoRes.ok) athletePhotos = await photoRes.json();
                 if (featuredRes.ok) athleteFeaturedPhotos = await featuredRes.json();

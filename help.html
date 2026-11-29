@@ -145,18 +145,24 @@ python3 backend_tools/curate_happy_photos.py --runner "Runner Name" --gemini</co
                     </div>
 
                     <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2.5">
-                        <h3 class="text-xs font-mono font-bold text-sky-400 uppercase">2. Monday (Results Release &amp; Launch)</h3>
+                        <h3 class="text-xs font-mono font-bold text-sky-400 uppercase">2. Results Release &amp; Full Launch</h3>
                         <ol class="text-xs text-slate-300 space-y-1.5 list-decimal list-inside">
-                            <li>In Flickr Organise, batch-flip album permissions from Private to <strong>Public</strong>.</li>
-                            <li>Drop the official PDF into <code class="text-slate-200">backend_tools/2026_Results/pdf_source/</code>.</li>
-                            <li>Parse, compile, reconcile tags, and push live:</li>
+                            <li>In Flickr Organise, flip album permissions to <strong>Public</strong> &amp; set Primary Cover.</li>
+                            <li>Drop PDF into <code class="text-slate-200">backend_tools/2026_Results/pdf_source/</code> &amp; add <code class="text-slate-200"># ALBUM:</code> to <code class="text-slate-200">results_source/</code>.</li>
+                            <li>Run full release pipeline, bump <code class="text-slate-200">?v=</code> cache busters, test &amp; push:</li>
                         </ol>
                         <div class="relative">
                             <button onclick="copyCode(this)" class="absolute top-2 right-2 px-2 py-0.5 rounded bg-slate-800 hover:bg-sky-600 text-[10px] font-mono font-bold text-slate-200 cursor-pointer">Copy</button>
                             <pre class="bg-slate-900 border border-slate-800 rounded-lg p-3 text-[11px] font-mono text-sky-300 overflow-x-auto"><code>python3 backend_tools/2026_Results/parse_results.py
 node backend_tools/parse_fixtures.js
 python3 backend_tools/reconcile_photo_tags.py --apply
-git add . &amp;&amp; git commit -m "Publish Race 2 results and photo index" &amp;&amp; git push origin main</code></pre>
+node backend_tools/export_disambiguated_runners.js
+python3 backend_tools/generate_strava_cards.py
+python3 backend_tools/generate_share_stubs.py
+python3 backend_tools/generate_race_cards.py --season 2026/2027
+python3 backend_tools/generate_race_stubs.py
+python3 -m unittest backend_tools/test_pipeline.py -v
+git add -A &amp;&amp; git commit -m "Publish Race results, photos &amp; share cards" &amp;&amp; git push origin main</code></pre>
                         </div>
                     </div>
                 </div>

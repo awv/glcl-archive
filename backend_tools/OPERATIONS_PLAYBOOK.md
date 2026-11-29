@@ -278,15 +278,29 @@ Because runners keep the same bib number for the full season and `glcl-tagger` l
    ```
    *(If OAuth tokens ever need refreshing, run `python3 backend_tools/authenticate_flickr.py`.)*
 
-### 2. Monday (Results Release & Simultaneous Launch)
-1. In Flickr Organise, batch-flip the album permissions from Private to **Public**.
+### 2. Monday (Results Release & Full Site Launch)
+1. In Flickr Organise, batch-flip album permissions from Private to **Public** and ensure your chosen team/action shot is set as the **Primary Cover**.
 2. Drop the official results PDF into `backend_tools/2026_Results/pdf_source/`.
-3. Parse, compile, reconcile tags, and push live:
+3. Run the complete release pipeline so every runner can view their results, photos, and updated share cards:
    ```bash
+   # Parse PDF & link album (# ALBUM: <URL> in results_source/<race>.txt)
    python3 backend_tools/2026_Results/parse_results.py
    node backend_tools/parse_fixtures.js
+
+   # Reconcile photo tags against confirmed finishers
    python3 backend_tools/reconcile_photo_tags.py --apply
-   git add . && git commit -m "Publish Race <N> results and verified photo index" && git push origin main
+
+   # Regenerate all athlete & race share cards + Open Graph stubs
+   node backend_tools/export_disambiguated_runners.js
+   python3 backend_tools/generate_strava_cards.py
+   python3 backend_tools/generate_share_stubs.py
+   python3 backend_tools/generate_race_cards.py --season 2026/2027
+   python3 backend_tools/generate_race_stubs.py
+
+   # Bump ?v= cache busters on index.html, results.html, athlete.html, story.html
+   # Run unit & anomaly tests, then push live
+   python3 -m unittest backend_tools/test_pipeline.py -v
+   git add -A && git commit -m "Publish Race <N> results, photos, and share cards" && git push origin main
    ```
    *Do **not** run `reconcile_photo_tags.py --apply` before `data.js` contains the race's finishers.*
 

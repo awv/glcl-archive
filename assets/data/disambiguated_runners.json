@@ -29,7 +29,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V50",
-    "totalRaces": 31,
+    "totalRaces": 32,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -40,12 +40,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
-    "catWins": 27,
-    "podiums": 31,
+    "catWins": 28,
+    "podiums": 32,
     "bestXc": 1,
     "bestRoad": 4,
     "uniqueVenues": 13,
-    "miles": 155
+    "miles": 160
   },
   {
     "profileKey": "martin thomas",
@@ -55,7 +55,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V35",
-    "totalRaces": 43,
+    "totalRaces": 44,
     "totalSeasons": 9,
     "seasons": [
       "2017/2018",
@@ -69,12 +69,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
-    "catWins": 3,
-    "podiums": 7,
+    "catWins": 4,
+    "podiums": 8,
     "bestXc": 2,
     "bestRoad": 7,
     "uniqueVenues": 18,
-    "miles": 215
+    "miles": 220
   },
   {
     "profileKey": "humphreys laurence",
@@ -107,7 +107,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "Senior",
-    "totalRaces": 25,
+    "totalRaces": 26,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -119,11 +119,11 @@
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 4,
-    "bestXc": 4,
+    "podiums": 5,
+    "bestXc": 3,
     "bestRoad": 7,
     "uniqueVenues": 11,
-    "miles": 126
+    "miles": 131
   },
   {
     "profileKey": "batchelor tim",
@@ -133,7 +133,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V40",
-    "totalRaces": 32,
+    "totalRaces": 33,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -144,12 +144,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
-    "catWins": 13,
-    "podiums": 23,
+    "catWins": 14,
+    "podiums": 24,
     "bestXc": 1,
     "bestRoad": 2,
     "uniqueVenues": 14,
-    "miles": 162
+    "miles": 167
   },
   {
     "profileKey": "adam grey",
@@ -159,7 +159,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "Senior",
-    "totalRaces": 39,
+    "totalRaces": 40,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -171,11 +171,11 @@
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 9,
+    "podiums": 10,
     "bestXc": 6,
     "bestRoad": 4,
     "uniqueVenues": 13,
-    "miles": 196
+    "miles": 200
   },
   {
     "profileKey": "jones toby",
@@ -215,7 +215,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V45",
-    "totalRaces": 64,
+    "totalRaces": 65,
     "totalSeasons": 11,
     "seasons": [
       "2014/2015",
@@ -231,12 +231,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2014 – 2027 (14 YEARS ACTIVE)",
-    "catWins": 32,
-    "podiums": 50,
+    "catWins": 33,
+    "podiums": 51,
     "bestXc": 2,
     "bestRoad": 1,
     "uniqueVenues": 20,
-    "miles": 317
+    "miles": 322
   },
   {
     "profileKey": "blore james",
@@ -246,7 +246,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V35",
-    "totalRaces": 123,
+    "totalRaces": 124,
     "totalSeasons": 18,
     "seasons": [
       "2008/2009",
@@ -270,11 +270,11 @@
     ],
     "yearsSpanText": "2008 – 2027 (20 YEARS ACTIVE)",
     "catWins": 4,
-    "podiums": 28,
+    "podiums": 29,
     "bestXc": 1,
     "bestRoad": 3,
     "uniqueVenues": 31,
-    "miles": 614
+    "miles": 619
   },
   {
     "profileKey": "gillett mark",
@@ -284,7 +284,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V40",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "totalSeasons": 4,
     "seasons": [
       "2023/2024",
@@ -294,11 +294,11 @@
     ],
     "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 9,
-    "bestXc": 11,
+    "podiums": 10,
+    "bestXc": 9,
     "bestRoad": 8,
-    "uniqueVenues": 9,
-    "miles": 76
+    "uniqueVenues": 10,
+    "miles": 80
   },
   {
     "profileKey": "benjamin john st",
@@ -330,7 +330,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V35",
-    "totalRaces": 28,
+    "totalRaces": 29,
     "totalSeasons": 6,
     "seasons": [
       "2017/2018",
@@ -346,7 +346,7 @@
     "bestXc": 1,
     "bestRoad": 5,
     "uniqueVenues": 11,
-    "miles": 140
+    "miles": 144
   },
   {
     "profileKey": "joseph matthews",
@@ -378,7 +378,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V40",
-    "totalRaces": 84,
+    "totalRaces": 85,
     "totalSeasons": 12,
     "seasons": [
       "2014/2015",
@@ -396,11 +396,11 @@
     ],
     "yearsSpanText": "2014 – 2027 (14 YEARS ACTIVE)",
     "catWins": 9,
-    "podiums": 47,
+    "podiums": 48,
     "bestXc": 1,
     "bestRoad": 2,
     "uniqueVenues": 23,
-    "miles": 420
+    "miles": 425
   },
   {
     "profileKey": "jed wherlock",
@@ -410,7 +410,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "Senior",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -422,7 +422,7 @@
     "bestXc": 11,
     "bestRoad": 39,
     "uniqueVenues": 5,
-    "miles": 29
+    "miles": 34
   },
   {
     "profileKey": "andrei arcana",
@@ -485,7 +485,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V40",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -498,7 +498,7 @@
     "bestXc": 19,
     "bestRoad": 27,
     "uniqueVenues": 7,
-    "miles": 51
+    "miles": 56
   },
   {
     "profileKey": "ricci watts",
@@ -508,7 +508,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V35",
-    "totalRaces": 91,
+    "totalRaces": 92,
     "totalSeasons": 14,
     "seasons": [
       "2012/2013",
@@ -528,11 +528,11 @@
     ],
     "yearsSpanText": "2012 – 2027 (16 YEARS ACTIVE)",
     "catWins": 1,
-    "podiums": 8,
+    "podiums": 9,
     "bestXc": 9,
     "bestRoad": 4,
     "uniqueVenues": 27,
-    "miles": 454
+    "miles": 458
   },
   {
     "profileKey": "campbell-adams eddie",
@@ -542,7 +542,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V50",
-    "totalRaces": 26,
+    "totalRaces": 27,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -553,11 +553,11 @@
     ],
     "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
     "catWins": 3,
-    "podiums": 24,
+    "podiums": 25,
     "bestXc": 4,
     "bestRoad": 11,
     "uniqueVenues": 11,
-    "miles": 131
+    "miles": 136
   },
   {
     "profileKey": "hanson jason",
@@ -567,7 +567,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V35",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -577,8 +577,8 @@
     "podiums": 0,
     "bestXc": 22,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "ben saunders",
@@ -588,7 +588,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V40",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -601,7 +601,7 @@
     "bestXc": 14,
     "bestRoad": 30,
     "uniqueVenues": 9,
-    "miles": 75
+    "miles": 80
   },
   {
     "profileKey": "harvey william",
@@ -611,7 +611,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "Senior",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -622,8 +622,8 @@
     "podiums": 0,
     "bestXc": 24,
     "bestRoad": 21,
-    "uniqueVenues": 6,
-    "miles": 30
+    "uniqueVenues": 7,
+    "miles": 35
   },
   {
     "profileKey": "harry woodward",
@@ -633,7 +633,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "Senior",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -644,8 +644,8 @@
     "podiums": 0,
     "bestXc": 25,
     "bestRoad": 17,
-    "uniqueVenues": 5,
-    "miles": 26
+    "uniqueVenues": 6,
+    "miles": 30
   },
   {
     "profileKey": "goncalves ryan",
@@ -797,7 +797,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 37,
+    "totalRaces": 38,
     "totalSeasons": 7,
     "seasons": [
       "2015/2016",
@@ -810,11 +810,11 @@
     ],
     "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
     "catWins": 7,
-    "podiums": 29,
+    "podiums": 30,
     "bestXc": 13,
     "bestRoad": 17,
     "uniqueVenues": 16,
-    "miles": 184
+    "miles": 189
   },
   {
     "profileKey": "emma wookey",
@@ -824,7 +824,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "Senior",
-    "totalRaces": 99,
+    "totalRaces": 100,
     "totalSeasons": 16,
     "seasons": [
       "2010/2011",
@@ -846,11 +846,11 @@
     ],
     "yearsSpanText": "2010 – 2027 (18 YEARS ACTIVE)",
     "catWins": 36,
-    "podiums": 78,
+    "podiums": 79,
     "bestXc": 1,
     "bestRoad": 7,
     "uniqueVenues": 27,
-    "miles": 495
+    "miles": 500
   },
   {
     "profileKey": "christian murphy",
@@ -883,7 +883,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "Senior",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -896,7 +896,7 @@
     "bestXc": 29,
     "bestRoad": 43,
     "uniqueVenues": 10,
-    "miles": 75
+    "miles": 80
   },
   {
     "profileKey": "hinshelwood kani",
@@ -906,7 +906,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "Senior",
-    "totalRaces": 35,
+    "totalRaces": 36,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -917,12 +917,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
-    "catWins": 9,
-    "podiums": 29,
+    "catWins": 10,
+    "podiums": 30,
     "bestXc": 19,
     "bestRoad": 26,
     "uniqueVenues": 13,
-    "miles": 176
+    "miles": 181
   },
   {
     "profileKey": "cameron laura",
@@ -932,19 +932,19 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V35",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
       "2026/2027"
     ],
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
-    "catWins": 2,
-    "podiums": 2,
-    "bestXc": 37,
+    "catWins": 3,
+    "podiums": 3,
+    "bestXc": 35,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 10
+    "uniqueVenues": 2,
+    "miles": 14
   },
   {
     "profileKey": "clare patterson",
@@ -954,7 +954,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V45",
-    "totalRaces": 26,
+    "totalRaces": 27,
     "totalSeasons": 7,
     "seasons": [
       "2017/2018",
@@ -966,12 +966,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
-    "catWins": 20,
-    "podiums": 24,
+    "catWins": 21,
+    "podiums": 25,
     "bestXc": 18,
     "bestRoad": 28,
     "uniqueVenues": 12,
-    "miles": 133
+    "miles": 138
   },
   {
     "profileKey": "marshall tony",
@@ -1008,7 +1008,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V50",
-    "totalRaces": 14,
+    "totalRaces": 15,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -1024,7 +1024,7 @@
     "bestXc": 18,
     "bestRoad": 31,
     "uniqueVenues": 10,
-    "miles": 69
+    "miles": 74
   },
   {
     "profileKey": "dowden lloyd",
@@ -1034,7 +1034,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V35",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -1046,7 +1046,7 @@
     "bestXc": 41,
     "bestRoad": 62,
     "uniqueVenues": 4,
-    "miles": 20
+    "miles": 24
   },
   {
     "profileKey": "matt turner",
@@ -1056,7 +1056,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V50",
-    "totalRaces": 36,
+    "totalRaces": 37,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -1072,7 +1072,7 @@
     "bestXc": 18,
     "bestRoad": 19,
     "uniqueVenues": 13,
-    "miles": 181
+    "miles": 186
   },
   {
     "profileKey": "dilley stephen",
@@ -1082,7 +1082,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V45",
-    "totalRaces": 41,
+    "totalRaces": 42,
     "totalSeasons": 10,
     "seasons": [
       "2016/2017",
@@ -1098,11 +1098,11 @@
     ],
     "yearsSpanText": "2016 – 2027 (12 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 1,
+    "podiums": 2,
     "bestXc": 28,
     "bestRoad": 45,
     "uniqueVenues": 15,
-    "miles": 207
+    "miles": 212
   },
   {
     "profileKey": "gawinowski ian",
@@ -1112,7 +1112,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V50",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -1123,8 +1123,8 @@
     "podiums": 0,
     "bestXc": 44,
     "bestRoad": 38,
-    "uniqueVenues": 6,
-    "miles": 31
+    "uniqueVenues": 7,
+    "miles": 36
   },
   {
     "profileKey": "chris o'brien",
@@ -1134,7 +1134,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V50",
-    "totalRaces": 56,
+    "totalRaces": 57,
     "totalSeasons": 10,
     "seasons": [
       "2014/2015",
@@ -1154,7 +1154,7 @@
     "bestXc": 24,
     "bestRoad": 43,
     "uniqueVenues": 21,
-    "miles": 280
+    "miles": 284
   },
   {
     "profileKey": "adams katie",
@@ -1164,7 +1164,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V45",
-    "totalRaces": 16,
+    "totalRaces": 17,
     "totalSeasons": 4,
     "seasons": [
       "2022/2023",
@@ -1174,11 +1174,11 @@
     ],
     "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
     "catWins": 9,
-    "podiums": 16,
+    "podiums": 17,
     "bestXc": 27,
     "bestRoad": 39,
     "uniqueVenues": 11,
-    "miles": 80
+    "miles": 84
   },
   {
     "profileKey": "pritchard rhys",
@@ -1249,7 +1249,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "Senior",
-    "totalRaces": 44,
+    "totalRaces": 45,
     "totalSeasons": 11,
     "seasons": [
       "2015/2016",
@@ -1270,7 +1270,7 @@
     "bestXc": 12,
     "bestRoad": 26,
     "uniqueVenues": 17,
-    "miles": 220
+    "miles": 225
   },
   {
     "profileKey": "collins craig",
@@ -1358,7 +1358,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V35",
-    "totalRaces": 41,
+    "totalRaces": 42,
     "totalSeasons": 10,
     "seasons": [
       "2007/2008",
@@ -1378,7 +1378,7 @@
     "bestXc": 2,
     "bestRoad": 9,
     "uniqueVenues": 15,
-    "miles": 207
+    "miles": 212
   },
   {
     "profileKey": "pontin steve",
@@ -1388,7 +1388,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V45",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -1399,8 +1399,8 @@
     "podiums": 0,
     "bestXc": 54,
     "bestRoad": 88,
-    "uniqueVenues": 4,
-    "miles": 20
+    "uniqueVenues": 5,
+    "miles": 25
   },
   {
     "profileKey": "andrew jones",
@@ -1410,7 +1410,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V55",
-    "totalRaces": 43,
+    "totalRaces": 44,
     "totalSeasons": 10,
     "seasons": [
       "2015/2016",
@@ -1426,11 +1426,11 @@
     ],
     "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 2,
+    "podiums": 3,
     "bestXc": 31,
     "bestRoad": 50,
     "uniqueVenues": 19,
-    "miles": 214
+    "miles": 219
   },
   {
     "profileKey": "chaplin kieran",
@@ -1466,7 +1466,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V45",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -1475,11 +1475,11 @@
     ],
     "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 0,
+    "podiums": 1,
     "bestXc": 38,
     "bestRoad": 81,
     "uniqueVenues": 5,
-    "miles": 25
+    "miles": 30
   },
   {
     "profileKey": "cole steffan",
@@ -1489,7 +1489,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V40",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -1498,10 +1498,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 58,
+    "bestXc": 34,
     "bestRoad": 41,
     "uniqueVenues": 5,
-    "miles": 30
+    "miles": 35
   },
   {
     "profileKey": "chipper sandra",
@@ -1511,7 +1511,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V50",
-    "totalRaces": 104,
+    "totalRaces": 105,
     "totalSeasons": 20,
     "seasons": [
       "2005/2006",
@@ -1536,12 +1536,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
-    "catWins": 71,
-    "podiums": 94,
+    "catWins": 72,
+    "podiums": 95,
     "bestXc": 1,
     "bestRoad": 17,
     "uniqueVenues": 30,
-    "miles": 516
+    "miles": 521
   },
   {
     "profileKey": "roberts vicky",
@@ -1551,7 +1551,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V35",
-    "totalRaces": 47,
+    "totalRaces": 48,
     "totalSeasons": 10,
     "seasons": [
       "2016/2017",
@@ -1567,11 +1567,11 @@
     ],
     "yearsSpanText": "2016 – 2027 (12 YEARS ACTIVE)",
     "catWins": 4,
-    "podiums": 9,
+    "podiums": 10,
     "bestXc": 47,
     "bestRoad": 65,
     "uniqueVenues": 18,
-    "miles": 235
+    "miles": 240
   },
   {
     "profileKey": "gerard gormley",
@@ -1619,7 +1619,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V40",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "totalSeasons": 4,
     "seasons": [
       "2023/2024",
@@ -1632,8 +1632,8 @@
     "podiums": 0,
     "bestXc": 49,
     "bestRoad": 108,
-    "uniqueVenues": 7,
-    "miles": 35
+    "uniqueVenues": 8,
+    "miles": 40
   },
   {
     "profileKey": "davies peter|lliswerry runners",
@@ -1664,7 +1664,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "Senior",
-    "totalRaces": 20,
+    "totalRaces": 21,
     "totalSeasons": 4,
     "seasons": [
       "2023/2024",
@@ -1678,7 +1678,7 @@
     "bestXc": 31,
     "bestRoad": 74,
     "uniqueVenues": 8,
-    "miles": 101
+    "miles": 106
   },
   {
     "profileKey": "lee smith",
@@ -1688,7 +1688,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V60",
-    "totalRaces": 35,
+    "totalRaces": 36,
     "totalSeasons": 12,
     "seasons": [
       "2005/2006",
@@ -1706,11 +1706,11 @@
     ],
     "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
     "catWins": 2,
-    "podiums": 17,
+    "podiums": 18,
     "bestXc": 4,
     "bestRoad": 2,
     "uniqueVenues": 15,
-    "miles": 176
+    "miles": 180
   },
   {
     "profileKey": "morgan niki",
@@ -1720,7 +1720,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 141,
+    "totalRaces": 142,
     "totalSeasons": 21,
     "seasons": [
       "2005/2006",
@@ -1746,12 +1746,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
-    "catWins": 99,
-    "podiums": 130,
+    "catWins": 100,
+    "podiums": 131,
     "bestXc": 2,
     "bestRoad": 37,
     "uniqueVenues": 31,
-    "miles": 708
+    "miles": 713
   },
   {
     "profileKey": "harvey lee",
@@ -1820,7 +1820,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V40",
-    "totalRaces": 25,
+    "totalRaces": 26,
     "totalSeasons": 8,
     "seasons": [
       "2017/2018",
@@ -1838,7 +1838,7 @@
     "bestXc": 23,
     "bestRoad": 33,
     "uniqueVenues": 12,
-    "miles": 127
+    "miles": 132
   },
   {
     "profileKey": "mugrati robyne",
@@ -1870,7 +1870,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V65",
-    "totalRaces": 124,
+    "totalRaces": 125,
     "totalSeasons": 17,
     "seasons": [
       "2008/2009",
@@ -1897,7 +1897,7 @@
     "bestXc": 7,
     "bestRoad": 8,
     "uniqueVenues": 30,
-    "miles": 619
+    "miles": 624
   },
   {
     "profileKey": "edwards stephen",
@@ -1907,7 +1907,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V50",
-    "totalRaces": 25,
+    "totalRaces": 26,
     "totalSeasons": 7,
     "seasons": [
       "2005/2006",
@@ -1923,8 +1923,8 @@
     "podiums": 0,
     "bestXc": 7,
     "bestRoad": 8,
-    "uniqueVenues": 15,
-    "miles": 127
+    "uniqueVenues": 16,
+    "miles": 132
   },
   {
     "profileKey": "neil thorpe",
@@ -1934,7 +1934,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V50",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -1943,10 +1943,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 73,
+    "bestXc": 56,
     "bestRoad": 109,
-    "uniqueVenues": 4,
-    "miles": 20
+    "uniqueVenues": 5,
+    "miles": 25
   },
   {
     "profileKey": "jukes nicola",
@@ -1956,7 +1956,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V55",
-    "totalRaces": 45,
+    "totalRaces": 46,
     "totalSeasons": 9,
     "seasons": [
       "2013/2014",
@@ -1971,11 +1971,11 @@
     ],
     "yearsSpanText": "2013 – 2027 (15 YEARS ACTIVE)",
     "catWins": 8,
-    "podiums": 45,
+    "podiums": 46,
     "bestXc": 2,
     "bestRoad": 39,
     "uniqueVenues": 17,
-    "miles": 227
+    "miles": 232
   },
   {
     "profileKey": "lewis pontin",
@@ -2007,7 +2007,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V50",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "totalSeasons": 3,
     "seasons": [
       "2023/2024",
@@ -2017,10 +2017,10 @@
     "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 76,
+    "bestXc": 57,
     "bestRoad": 56,
-    "uniqueVenues": 7,
-    "miles": 52
+    "uniqueVenues": 8,
+    "miles": 56
   },
   {
     "profileKey": "huggins lowenna",
@@ -2052,7 +2052,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V50",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "totalSeasons": 4,
     "seasons": [
       "2021/2022",
@@ -2063,10 +2063,10 @@
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 78,
+    "bestXc": 65,
     "bestRoad": 81,
     "uniqueVenues": 7,
-    "miles": 62
+    "miles": 66
   },
   {
     "profileKey": "sanders sean",
@@ -2076,7 +2076,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V55",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -2084,10 +2084,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 79,
+    "bestXc": 66,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "neil profit",
@@ -2097,7 +2097,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V45",
-    "totalRaces": 39,
+    "totalRaces": 40,
     "totalSeasons": 7,
     "seasons": [
       "2019/2020",
@@ -2114,7 +2114,7 @@
     "bestXc": 49,
     "bestRoad": 58,
     "uniqueVenues": 14,
-    "miles": 196
+    "miles": 201
   },
   {
     "profileKey": "hook rob",
@@ -2157,7 +2157,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V50",
-    "totalRaces": 53,
+    "totalRaces": 54,
     "totalSeasons": 12,
     "seasons": [
       "2014/2015",
@@ -2179,7 +2179,7 @@
     "bestXc": 6,
     "bestRoad": 5,
     "uniqueVenues": 17,
-    "miles": 265
+    "miles": 270
   },
   {
     "profileKey": "ashley cole",
@@ -2214,7 +2214,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V40",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -2226,8 +2226,8 @@
     "podiums": 0,
     "bestXc": 84,
     "bestRoad": 96,
-    "uniqueVenues": 5,
-    "miles": 31
+    "uniqueVenues": 6,
+    "miles": 36
   },
   {
     "profileKey": "richard weber",
@@ -2262,7 +2262,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V40",
-    "totalRaces": 39,
+    "totalRaces": 40,
     "totalSeasons": 8,
     "seasons": [
       "2018/2019",
@@ -2280,7 +2280,7 @@
     "bestXc": 60,
     "bestRoad": 95,
     "uniqueVenues": 15,
-    "miles": 194
+    "miles": 198
   },
   {
     "profileKey": "kimberley price",
@@ -2320,7 +2320,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "Senior",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -2331,8 +2331,8 @@
     "podiums": 0,
     "bestXc": 88,
     "bestRoad": 85,
-    "uniqueVenues": 2,
-    "miles": 10
+    "uniqueVenues": 3,
+    "miles": 15
   },
   {
     "profileKey": "martin sam",
@@ -2387,7 +2387,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V40",
-    "totalRaces": 26,
+    "totalRaces": 27,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -2398,11 +2398,11 @@
     ],
     "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 9,
+    "podiums": 10,
     "bestXc": 57,
     "bestRoad": 90,
     "uniqueVenues": 11,
-    "miles": 130
+    "miles": 135
   },
   {
     "profileKey": "bell sarah",
@@ -2412,7 +2412,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V45",
-    "totalRaces": 69,
+    "totalRaces": 70,
     "totalSeasons": 13,
     "seasons": [
       "2013/2014",
@@ -2431,11 +2431,11 @@
     ],
     "yearsSpanText": "2013 – 2027 (15 YEARS ACTIVE)",
     "catWins": 33,
-    "podiums": 67,
+    "podiums": 68,
     "bestXc": 2,
     "bestRoad": 44,
     "uniqueVenues": 24,
-    "miles": 343
+    "miles": 348
   },
   {
     "profileKey": "clarke sean",
@@ -2445,7 +2445,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V35",
-    "totalRaces": 4,
+    "totalRaces": 5,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -2454,10 +2454,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 75,
+    "bestXc": 73,
     "bestRoad": 115,
-    "uniqueVenues": 3,
-    "miles": 20
+    "uniqueVenues": 4,
+    "miles": 24
   },
   {
     "profileKey": "hill kirk",
@@ -2531,7 +2531,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V50",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -2539,10 +2539,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 96,
+    "bestXc": 78,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "blakebrough martin",
@@ -2552,7 +2552,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V60",
-    "totalRaces": 80,
+    "totalRaces": 81,
     "totalSeasons": 14,
     "seasons": [
       "2012/2013",
@@ -2572,11 +2572,11 @@
     ],
     "yearsSpanText": "2012 – 2027 (16 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 6,
+    "podiums": 7,
     "bestXc": 54,
     "bestRoad": 66,
     "uniqueVenues": 27,
-    "miles": 402
+    "miles": 407
   },
   {
     "profileKey": "peter stevens",
@@ -2654,7 +2654,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V40",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 4,
     "seasons": [
       "2022/2023",
@@ -2667,8 +2667,8 @@
     "podiums": 0,
     "bestXc": 101,
     "bestRoad": 134,
-    "uniqueVenues": 4,
-    "miles": 30
+    "uniqueVenues": 5,
+    "miles": 34
   },
   {
     "profileKey": "cartwright peter",
@@ -2678,7 +2678,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "V35",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -2686,10 +2686,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 102,
+    "bestXc": 101,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "foster john",
@@ -2728,7 +2728,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V55",
-    "totalRaces": 15,
+    "totalRaces": 16,
     "totalSeasons": 4,
     "seasons": [
       "2023/2024",
@@ -2741,8 +2741,8 @@
     "podiums": 0,
     "bestXc": 59,
     "bestRoad": 91,
-    "uniqueVenues": 8,
-    "miles": 75
+    "uniqueVenues": 9,
+    "miles": 80
   },
   {
     "profileKey": "barlow liberty",
@@ -2752,7 +2752,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "Senior",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -2761,10 +2761,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 104,
+    "bestXc": 79,
     "bestRoad": 128,
     "uniqueVenues": 6,
-    "miles": 35
+    "miles": 40
   },
   {
     "profileKey": "liz richards",
@@ -2774,7 +2774,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V60",
-    "totalRaces": 113,
+    "totalRaces": 114,
     "totalSeasons": 17,
     "seasons": [
       "2009/2010",
@@ -2796,12 +2796,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2009 – 2027 (19 YEARS ACTIVE)",
-    "catWins": 10,
-    "podiums": 48,
+    "catWins": 11,
+    "podiums": 49,
     "bestXc": 16,
     "bestRoad": 100,
     "uniqueVenues": 29,
-    "miles": 567
+    "miles": 572
   },
   {
     "profileKey": "davies keith|griffithstown harriers",
@@ -2811,7 +2811,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V60",
-    "totalRaces": 22,
+    "totalRaces": 23,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -2825,8 +2825,8 @@
     "podiums": 2,
     "bestXc": 69,
     "bestRoad": 75,
-    "uniqueVenues": 9,
-    "miles": 111
+    "uniqueVenues": 10,
+    "miles": 116
   },
   {
     "profileKey": "darren winnel",
@@ -2836,7 +2836,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V45",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -2844,10 +2844,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 108,
+    "bestXc": 96,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "kim wehden",
@@ -2857,7 +2857,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V60",
-    "totalRaces": 110,
+    "totalRaces": 111,
     "totalSeasons": 18,
     "seasons": [
       "2007/2008",
@@ -2885,7 +2885,7 @@
     "bestXc": 23,
     "bestRoad": 37,
     "uniqueVenues": 26,
-    "miles": 548
+    "miles": 553
   },
   {
     "profileKey": "bartle nicholas",
@@ -2946,7 +2946,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V45",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -2955,10 +2955,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 112,
+    "bestXc": 95,
     "bestRoad": 185,
-    "uniqueVenues": 6,
-    "miles": 31
+    "uniqueVenues": 7,
+    "miles": 36
   },
   {
     "profileKey": "ellor katie",
@@ -2990,7 +2990,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 62,
+    "totalRaces": 63,
     "totalSeasons": 12,
     "seasons": [
       "2006/2007",
@@ -3012,7 +3012,7 @@
     "bestXc": 17,
     "bestRoad": 11,
     "uniqueVenues": 22,
-    "miles": 307
+    "miles": 312
   },
   {
     "profileKey": "james king",
@@ -3022,7 +3022,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 11,
+    "totalRaces": 12,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -3035,7 +3035,7 @@
     "bestXc": 35,
     "bestRoad": 67,
     "uniqueVenues": 7,
-    "miles": 55
+    "miles": 60
   },
   {
     "profileKey": "kirsty rhodes",
@@ -3069,7 +3069,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V50",
-    "totalRaces": 54,
+    "totalRaces": 55,
     "totalSeasons": 12,
     "seasons": [
       "2014/2015",
@@ -3091,7 +3091,7 @@
     "bestXc": 42,
     "bestRoad": 51,
     "uniqueVenues": 19,
-    "miles": 274
+    "miles": 279
   },
   {
     "profileKey": "alex hay",
@@ -3101,7 +3101,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V40",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -3110,10 +3110,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 118,
+    "bestXc": 108,
     "bestRoad": 108,
-    "uniqueVenues": 5,
-    "miles": 26
+    "uniqueVenues": 6,
+    "miles": 30
   },
   {
     "profileKey": "gareth hart",
@@ -3222,7 +3222,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V40",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -3231,10 +3231,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 115,
+    "bestXc": 90,
     "bestRoad": null,
     "uniqueVenues": 2,
-    "miles": 14
+    "miles": 19
   },
   {
     "profileKey": "brian evans|spirit of monmouth rc",
@@ -3349,7 +3349,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V45",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -3358,10 +3358,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 127,
+    "bestXc": 110,
     "bestRoad": 163,
-    "uniqueVenues": 2,
-    "miles": 10
+    "uniqueVenues": 3,
+    "miles": 15
   },
   {
     "profileKey": "owen stephen",
@@ -3371,7 +3371,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V70",
-    "totalRaces": 87,
+    "totalRaces": 88,
     "totalSeasons": 11,
     "seasons": [
       "2015/2016",
@@ -3388,11 +3388,11 @@
     ],
     "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
     "catWins": 49,
-    "podiums": 78,
+    "podiums": 79,
     "bestXc": 30,
     "bestRoad": 70,
     "uniqueVenues": 23,
-    "miles": 435
+    "miles": 440
   },
   {
     "profileKey": "hannah lidgett",
@@ -3402,7 +3402,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "Senior",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -3411,10 +3411,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 129,
+    "bestXc": 92,
     "bestRoad": 141,
-    "uniqueVenues": 5,
-    "miles": 26
+    "uniqueVenues": 6,
+    "miles": 30
   },
   {
     "profileKey": "mark prosser",
@@ -3424,7 +3424,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 65,
+    "totalRaces": 66,
     "totalSeasons": 11,
     "seasons": [
       "2015/2016",
@@ -3445,7 +3445,7 @@
     "bestXc": 80,
     "bestRoad": 93,
     "uniqueVenues": 23,
-    "miles": 324
+    "miles": 329
   },
   {
     "profileKey": "bouwens renske",
@@ -3539,7 +3539,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V40",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "totalSeasons": 5,
     "seasons": [
       "2019/2020",
@@ -3554,7 +3554,7 @@
     "bestXc": 59,
     "bestRoad": 87,
     "uniqueVenues": 8,
-    "miles": 59
+    "miles": 64
   },
   {
     "profileKey": "baker tracy",
@@ -3725,7 +3725,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V40",
-    "totalRaces": 20,
+    "totalRaces": 21,
     "totalSeasons": 6,
     "seasons": [
       "2017/2018",
@@ -3741,7 +3741,7 @@
     "bestXc": 97,
     "bestRoad": 154,
     "uniqueVenues": 12,
-    "miles": 101
+    "miles": 106
   },
   {
     "profileKey": "michael reeves",
@@ -3776,7 +3776,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V65",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -3785,11 +3785,11 @@
     ],
     "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
     "catWins": 1,
-    "podiums": 5,
+    "podiums": 6,
     "bestXc": 79,
     "bestRoad": 138,
     "uniqueVenues": 8,
-    "miles": 60
+    "miles": 65
   },
   {
     "profileKey": "anelu pirvu",
@@ -3799,7 +3799,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V35",
-    "totalRaces": 11,
+    "totalRaces": 12,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -3809,10 +3809,10 @@
     "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 144,
+    "bestXc": 67,
     "bestRoad": 52,
-    "uniqueVenues": 7,
-    "miles": 57
+    "uniqueVenues": 8,
+    "miles": 62
   },
   {
     "profileKey": "adams andrew",
@@ -3867,7 +3867,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 130,
+    "totalRaces": 131,
     "totalSeasons": 21,
     "seasons": [
       "2005/2006",
@@ -3894,11 +3894,11 @@
     ],
     "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
     "catWins": 1,
-    "podiums": 41,
+    "podiums": 42,
     "bestXc": 8,
     "bestRoad": 56,
     "uniqueVenues": 33,
-    "miles": 650
+    "miles": 655
   },
   {
     "profileKey": "benjamin marisa",
@@ -3908,7 +3908,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V40",
-    "totalRaces": 67,
+    "totalRaces": 68,
     "totalSeasons": 10,
     "seasons": [
       "2016/2017",
@@ -3928,7 +3928,7 @@
     "bestXc": 63,
     "bestRoad": 136,
     "uniqueVenues": 19,
-    "miles": 334
+    "miles": 338
   },
   {
     "profileKey": "karen southgate",
@@ -3990,7 +3990,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V40",
-    "totalRaces": 44,
+    "totalRaces": 45,
     "totalSeasons": 8,
     "seasons": [
       "2017/2018",
@@ -4008,7 +4008,7 @@
     "bestXc": 55,
     "bestRoad": 96,
     "uniqueVenues": 16,
-    "miles": 221
+    "miles": 226
   },
   {
     "profileKey": "bentley edward",
@@ -4018,7 +4018,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V45",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -4027,10 +4027,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 152,
+    "bestXc": 140,
     "bestRoad": 204,
-    "uniqueVenues": 5,
-    "miles": 26
+    "uniqueVenues": 6,
+    "miles": 30
   },
   {
     "profileKey": "fabian raymond",
@@ -4120,7 +4120,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V60",
-    "totalRaces": 12,
+    "totalRaces": 13,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -4133,7 +4133,7 @@
     "bestXc": 85,
     "bestRoad": 183,
     "uniqueVenues": 9,
-    "miles": 59
+    "miles": 64
   },
   {
     "profileKey": "creasey jeremy",
@@ -4143,7 +4143,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V55",
-    "totalRaces": 88,
+    "totalRaces": 89,
     "totalSeasons": 14,
     "seasons": [
       "2012/2013",
@@ -4167,7 +4167,7 @@
     "bestXc": 65,
     "bestRoad": 109,
     "uniqueVenues": 25,
-    "miles": 442
+    "miles": 447
   },
   {
     "profileKey": "allsopp phillip",
@@ -4177,7 +4177,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V65",
-    "totalRaces": 35,
+    "totalRaces": 36,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -4188,11 +4188,11 @@
     ],
     "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
     "catWins": 1,
-    "podiums": 6,
+    "podiums": 7,
     "bestXc": 66,
     "bestRoad": 136,
     "uniqueVenues": 12,
-    "miles": 175
+    "miles": 180
   },
   {
     "profileKey": "duddridge mark",
@@ -4202,7 +4202,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V45",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "totalSeasons": 8,
     "seasons": [
       "2014/2015",
@@ -4220,7 +4220,7 @@
     "bestXc": 70,
     "bestRoad": 164,
     "uniqueVenues": 13,
-    "miles": 118
+    "miles": 122
   },
   {
     "profileKey": "deal michele",
@@ -4259,7 +4259,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V60",
-    "totalRaces": 18,
+    "totalRaces": 19,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -4273,8 +4273,8 @@
     "podiums": 0,
     "bestXc": 121,
     "bestRoad": 188,
-    "uniqueVenues": 10,
-    "miles": 90
+    "uniqueVenues": 11,
+    "miles": 95
   },
   {
     "profileKey": "lawson vanessa",
@@ -4284,7 +4284,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 79,
+    "totalRaces": 80,
     "totalSeasons": 19,
     "seasons": [
       "2006/2007",
@@ -4313,7 +4313,7 @@
     "bestXc": 3,
     "bestRoad": 48,
     "uniqueVenues": 24,
-    "miles": 393
+    "miles": 398
   },
   {
     "profileKey": "bajjada julia",
@@ -4373,7 +4373,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 11,
+    "totalRaces": 12,
     "totalSeasons": 4,
     "seasons": [
       "2021/2022",
@@ -4387,7 +4387,7 @@
     "bestXc": 46,
     "bestRoad": 140,
     "uniqueVenues": 8,
-    "miles": 55
+    "miles": 60
   },
   {
     "profileKey": "gooch michelle",
@@ -4397,7 +4397,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V55",
-    "totalRaces": 62,
+    "totalRaces": 63,
     "totalSeasons": 12,
     "seasons": [
       "2014/2015",
@@ -4419,7 +4419,7 @@
     "bestXc": 68,
     "bestRoad": 145,
     "uniqueVenues": 22,
-    "miles": 313
+    "miles": 318
   },
   {
     "profileKey": "ben black",
@@ -4450,7 +4450,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V65",
-    "totalRaces": 93,
+    "totalRaces": 94,
     "totalSeasons": 20,
     "seasons": [
       "2005/2006",
@@ -4480,7 +4480,7 @@
     "bestXc": 28,
     "bestRoad": 24,
     "uniqueVenues": 26,
-    "miles": 466
+    "miles": 471
   },
   {
     "profileKey": "charles crundwell",
@@ -4490,7 +4490,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "totalSeasons": 3,
     "seasons": [
       "2023/2024",
@@ -4502,8 +4502,8 @@
     "podiums": 0,
     "bestXc": 85,
     "bestRoad": 248,
-    "uniqueVenues": 2,
-    "miles": 15
+    "uniqueVenues": 3,
+    "miles": 20
   },
   {
     "profileKey": "andrew johnson",
@@ -4591,7 +4591,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V35",
-    "totalRaces": 18,
+    "totalRaces": 19,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -4606,7 +4606,7 @@
     "bestXc": 117,
     "bestRoad": 162,
     "uniqueVenues": 9,
-    "miles": 90
+    "miles": 95
   },
   {
     "profileKey": "griffiths-jones niamh",
@@ -4616,7 +4616,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "Senior",
-    "totalRaces": 3,
+    "totalRaces": 4,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -4625,10 +4625,10 @@
     "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 174,
+    "bestXc": 151,
     "bestRoad": 213,
-    "uniqueVenues": 3,
-    "miles": 15
+    "uniqueVenues": 4,
+    "miles": 20
   },
   {
     "profileKey": "brown james|lliswerry runners",
@@ -4690,7 +4690,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V60",
-    "totalRaces": 130,
+    "totalRaces": 131,
     "totalSeasons": 21,
     "seasons": [
       "2005/2006",
@@ -4721,7 +4721,7 @@
     "bestXc": 15,
     "bestRoad": 22,
     "uniqueVenues": 33,
-    "miles": 653
+    "miles": 658
   },
   {
     "profileKey": "chris ullathorne",
@@ -4752,7 +4752,7 @@
     "primaryClub": "Spirit of Monmouth RC",
     "clubSlug": "spirit-of-monmouth-rc",
     "primaryCat": "V50",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -4768,7 +4768,7 @@
     "bestXc": 88,
     "bestRoad": 206,
     "uniqueVenues": 10,
-    "miles": 94
+    "miles": 99
   },
   {
     "profileKey": "davies rebecca",
@@ -4778,7 +4778,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V35",
-    "totalRaces": 8,
+    "totalRaces": 9,
     "totalSeasons": 3,
     "seasons": [
       "2017/2018",
@@ -4790,8 +4790,8 @@
     "podiums": 0,
     "bestXc": 104,
     "bestRoad": 197,
-    "uniqueVenues": 6,
-    "miles": 40
+    "uniqueVenues": 7,
+    "miles": 45
   },
   {
     "profileKey": "andy baker",
@@ -4801,7 +4801,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 41,
+    "totalRaces": 42,
     "totalSeasons": 7,
     "seasons": [
       "2018/2019",
@@ -4818,7 +4818,7 @@
     "bestXc": 90,
     "bestRoad": 165,
     "uniqueVenues": 14,
-    "miles": 205
+    "miles": 210
   },
   {
     "profileKey": "holly janes-thomas",
@@ -4882,7 +4882,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V60",
-    "totalRaces": 41,
+    "totalRaces": 42,
     "totalSeasons": 7,
     "seasons": [
       "2019/2020",
@@ -4899,7 +4899,7 @@
     "bestXc": 74,
     "bestRoad": 91,
     "uniqueVenues": 14,
-    "miles": 205
+    "miles": 210
   },
   {
     "profileKey": "hayley nowell",
@@ -5027,7 +5027,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V60",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "totalSeasons": 9,
     "seasons": [
       "2015/2016",
@@ -5042,11 +5042,11 @@
     ],
     "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 3,
+    "podiums": 4,
     "bestXc": 41,
     "bestRoad": 253,
     "uniqueVenues": 9,
-    "miles": 92
+    "miles": 97
   },
   {
     "profileKey": "bagley emma",
@@ -5056,7 +5056,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 30,
+    "totalRaces": 31,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -5068,11 +5068,11 @@
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 7,
+    "podiums": 8,
     "bestXc": 73,
     "bestRoad": 158,
     "uniqueVenues": 13,
-    "miles": 149
+    "miles": 154
   },
   {
     "profileKey": "bridget davies",
@@ -5082,7 +5082,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V55",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "totalSeasons": 7,
     "seasons": [
       "2018/2019",
@@ -5099,7 +5099,7 @@
     "bestXc": 88,
     "bestRoad": 166,
     "uniqueVenues": 10,
-    "miles": 114
+    "miles": 118
   },
   {
     "profileKey": "aled wynne",
@@ -5163,7 +5163,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V60",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "totalSeasons": 7,
     "seasons": [
       "2006/2007",
@@ -5180,7 +5180,7 @@
     "bestXc": 82,
     "bestRoad": 19,
     "uniqueVenues": 12,
-    "miles": 96
+    "miles": 101
   },
   {
     "profileKey": "stephen woodward",
@@ -5190,7 +5190,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "V55",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -5198,10 +5198,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 196,
+    "bestXc": 172,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "charlotte davis",
@@ -5211,7 +5211,7 @@
     "primaryClub": "Islwyn RC",
     "clubSlug": "islwyn-rc",
     "primaryCat": "V45",
-    "totalRaces": 18,
+    "totalRaces": 19,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -5225,8 +5225,8 @@
     "podiums": 0,
     "bestXc": 125,
     "bestRoad": 174,
-    "uniqueVenues": 10,
-    "miles": 91
+    "uniqueVenues": 11,
+    "miles": 96
   },
   {
     "profileKey": "jenkins martyn",
@@ -5236,7 +5236,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V65",
-    "totalRaces": 108,
+    "totalRaces": 109,
     "totalSeasons": 16,
     "seasons": [
       "2010/2011",
@@ -5262,7 +5262,7 @@
     "bestXc": 48,
     "bestRoad": 90,
     "uniqueVenues": 27,
-    "miles": 540
+    "miles": 545
   },
   {
     "profileKey": "charlotte mellor",
@@ -5295,7 +5295,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V65",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "totalSeasons": 10,
     "seasons": [
       "2013/2014",
@@ -5315,7 +5315,7 @@
     "bestXc": 57,
     "bestRoad": 90,
     "uniqueVenues": 11,
-    "miles": 112
+    "miles": 116
   },
   {
     "profileKey": "foulkes-nock nigel",
@@ -5415,7 +5415,7 @@
     "primaryClub": "Caerleon RC",
     "clubSlug": "caerleon-rc",
     "primaryCat": "V45",
-    "totalRaces": 6,
+    "totalRaces": 7,
     "totalSeasons": 2,
     "seasons": [
       "2025/2026",
@@ -5427,7 +5427,7 @@
     "bestXc": 97,
     "bestRoad": 238,
     "uniqueVenues": 5,
-    "miles": 29
+    "miles": 34
   },
   {
     "profileKey": "grist rebecca",
@@ -5459,7 +5459,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V65",
-    "totalRaces": 30,
+    "totalRaces": 31,
     "totalSeasons": 9,
     "seasons": [
       "2017/2018",
@@ -5473,12 +5473,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
-    "catWins": 13,
-    "podiums": 25,
+    "catWins": 14,
+    "podiums": 26,
     "bestXc": 109,
     "bestRoad": 174,
     "uniqueVenues": 14,
-    "miles": 150
+    "miles": 155
   },
   {
     "profileKey": "hannah keating",
@@ -5511,7 +5511,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "V45",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -5519,10 +5519,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 208,
+    "bestXc": 168,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "guy julian",
@@ -5556,7 +5556,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "Senior",
-    "totalRaces": 10,
+    "totalRaces": 11,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -5569,7 +5569,7 @@
     "bestXc": 121,
     "bestRoad": 202,
     "uniqueVenues": 7,
-    "miles": 50
+    "miles": 55
   },
   {
     "profileKey": "ian smith",
@@ -5579,7 +5579,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V50",
-    "totalRaces": 5,
+    "totalRaces": 6,
     "totalSeasons": 3,
     "seasons": [
       "2024/2025",
@@ -5592,7 +5592,7 @@
     "bestXc": 155,
     "bestRoad": 218,
     "uniqueVenues": 5,
-    "miles": 25
+    "miles": 30
   },
   {
     "profileKey": "grainger jones paul",
@@ -5602,7 +5602,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V50",
-    "totalRaces": 30,
+    "totalRaces": 31,
     "totalSeasons": 8,
     "seasons": [
       "2012/2013",
@@ -5620,7 +5620,7 @@
     "bestXc": 59,
     "bestRoad": 135,
     "uniqueVenues": 15,
-    "miles": 150
+    "miles": 155
   },
   {
     "profileKey": "daniel pearce",
@@ -5630,7 +5630,7 @@
     "primaryClub": "Parc Bryn Bach RC",
     "clubSlug": "parc-bryn-bach-rc",
     "primaryCat": "V50",
-    "totalRaces": 30,
+    "totalRaces": 31,
     "totalSeasons": 7,
     "seasons": [
       "2019/2020",
@@ -5647,7 +5647,7 @@
     "bestXc": 97,
     "bestRoad": 157,
     "uniqueVenues": 11,
-    "miles": 151
+    "miles": 156
   },
   {
     "profileKey": "rendall stacey",
@@ -5710,7 +5710,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V65",
-    "totalRaces": 49,
+    "totalRaces": 50,
     "totalSeasons": 18,
     "seasons": [
       "2006/2007",
@@ -5738,7 +5738,7 @@
     "bestXc": 56,
     "bestRoad": 103,
     "uniqueVenues": 20,
-    "miles": 250
+    "miles": 254
   },
   {
     "profileKey": "day paul",
@@ -5748,7 +5748,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V75",
-    "totalRaces": 89,
+    "totalRaces": 90,
     "totalSeasons": 18,
     "seasons": [
       "2005/2006",
@@ -5772,11 +5772,11 @@
     ],
     "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
     "catWins": 7,
-    "podiums": 61,
+    "podiums": 62,
     "bestXc": 25,
     "bestRoad": 24,
     "uniqueVenues": 26,
-    "miles": 448
+    "miles": 452
   },
   {
     "profileKey": "black katherine",
@@ -5885,7 +5885,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "Senior",
-    "totalRaces": 17,
+    "totalRaces": 18,
     "totalSeasons": 5,
     "seasons": [
       "2021/2022",
@@ -5900,7 +5900,7 @@
     "bestXc": 175,
     "bestRoad": 212,
     "uniqueVenues": 10,
-    "miles": 86
+    "miles": 91
   },
   {
     "profileKey": "cathy fletcher",
@@ -5937,7 +5937,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V60",
-    "totalRaces": 43,
+    "totalRaces": 44,
     "totalSeasons": 17,
     "seasons": [
       "2007/2008",
@@ -5964,7 +5964,7 @@
     "bestXc": 11,
     "bestRoad": 117,
     "uniqueVenues": 18,
-    "miles": 214
+    "miles": 218
   },
   {
     "profileKey": "michael minty",
@@ -5974,7 +5974,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V45",
-    "totalRaces": 2,
+    "totalRaces": 3,
     "totalSeasons": 2,
     "seasons": [
       "2024/2025",
@@ -5983,10 +5983,10 @@
     "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 225,
+    "bestXc": 180,
     "bestRoad": 258,
-    "uniqueVenues": 2,
-    "miles": 10
+    "uniqueVenues": 3,
+    "miles": 15
   },
   {
     "profileKey": "kevin mcentee",
@@ -6171,7 +6171,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V60",
-    "totalRaces": 37,
+    "totalRaces": 38,
     "totalSeasons": 8,
     "seasons": [
       "2005/2006",
@@ -6188,8 +6188,8 @@
     "podiums": 0,
     "bestXc": 22,
     "bestRoad": 22,
-    "uniqueVenues": 13,
-    "miles": 186
+    "uniqueVenues": 14,
+    "miles": 190
   },
   {
     "profileKey": "hart sian",
@@ -6252,7 +6252,7 @@
     "primaryClub": "Pont-Y-Pwl & District Runners",
     "clubSlug": "pont-y-pwl-district-runners",
     "primaryCat": "V60",
-    "totalRaces": 69,
+    "totalRaces": 70,
     "totalSeasons": 13,
     "seasons": [
       "2013/2014",
@@ -6271,11 +6271,11 @@
     ],
     "yearsSpanText": "2013 – 2027 (15 YEARS ACTIVE)",
     "catWins": 4,
-    "podiums": 14,
+    "podiums": 15,
     "bestXc": 25,
     "bestRoad": 149,
     "uniqueVenues": 23,
-    "miles": 346
+    "miles": 350
   },
   {
     "profileKey": "morgan wendy",
@@ -6333,7 +6333,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V50",
-    "totalRaces": 23,
+    "totalRaces": 24,
     "totalSeasons": 7,
     "seasons": [
       "2018/2019",
@@ -6347,10 +6347,10 @@
     "yearsSpanText": "2018 – 2027 (10 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 238,
+    "bestXc": 196,
     "bestRoad": 272,
-    "uniqueVenues": 9,
-    "miles": 119
+    "uniqueVenues": 10,
+    "miles": 124
   },
   {
     "profileKey": "fabian siân",
@@ -6405,7 +6405,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V50",
-    "totalRaces": 19,
+    "totalRaces": 20,
     "totalSeasons": 5,
     "seasons": [
       "2022/2023",
@@ -6420,7 +6420,7 @@
     "bestXc": 127,
     "bestRoad": 195,
     "uniqueVenues": 8,
-    "miles": 97
+    "miles": 102
   },
   {
     "profileKey": "jojo train",
@@ -6497,7 +6497,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V70",
-    "totalRaces": 11,
+    "totalRaces": 12,
     "totalSeasons": 4,
     "seasons": [
       "2023/2024",
@@ -6507,11 +6507,11 @@
     ],
     "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
     "catWins": 0,
-    "podiums": 1,
+    "podiums": 2,
     "bestXc": 114,
     "bestRoad": null,
     "uniqueVenues": 5,
-    "miles": 53
+    "miles": 58
   },
   {
     "profileKey": "colwill hannah",
@@ -6655,7 +6655,7 @@
     "primaryClub": "Griffithstown Harriers",
     "clubSlug": "griffithstown-harriers",
     "primaryCat": "V45",
-    "totalRaces": 7,
+    "totalRaces": 8,
     "totalSeasons": 4,
     "seasons": [
       "2021/2022",
@@ -6666,10 +6666,10 @@
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 229,
+    "bestXc": 192,
     "bestRoad": 271,
-    "uniqueVenues": 5,
-    "miles": 36
+    "uniqueVenues": 6,
+    "miles": 40
   },
   {
     "profileKey": "sarah tucker",
@@ -6885,7 +6885,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V55",
-    "totalRaces": 14,
+    "totalRaces": 15,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -6900,8 +6900,8 @@
     "podiums": 0,
     "bestXc": 137,
     "bestRoad": 225,
-    "uniqueVenues": 9,
-    "miles": 71
+    "uniqueVenues": 10,
+    "miles": 76
   },
   {
     "profileKey": "fay visser",
@@ -6934,7 +6934,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V60",
-    "totalRaces": 54,
+    "totalRaces": 55,
     "totalSeasons": 8,
     "seasons": [
       "2018/2019",
@@ -6952,7 +6952,7 @@
     "bestXc": 113,
     "bestRoad": 238,
     "uniqueVenues": 16,
-    "miles": 270
+    "miles": 274
   },
   {
     "profileKey": "karen lloyd-rogers",
@@ -6962,7 +6962,7 @@
     "primaryClub": "Caldicot Running Club",
     "clubSlug": "caldicot-running-club",
     "primaryCat": "V50",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -6970,10 +6970,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 262,
+    "bestXc": 191,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "cj lewis",
@@ -7006,7 +7006,7 @@
     "primaryClub": "Lliswerry Runners",
     "clubSlug": "lliswerry-runners",
     "primaryCat": "V60",
-    "totalRaces": 28,
+    "totalRaces": 29,
     "totalSeasons": 9,
     "seasons": [
       "2015/2016",
@@ -7025,7 +7025,7 @@
     "bestXc": 55,
     "bestRoad": 306,
     "uniqueVenues": 13,
-    "miles": 139
+    "miles": 144
   },
   {
     "profileKey": "hill john",
@@ -7071,7 +7071,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V35",
-    "totalRaces": 1,
+    "totalRaces": 2,
     "totalSeasons": 1,
     "seasons": [
       "2026/2027"
@@ -7079,10 +7079,10 @@
     "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
     "catWins": 0,
     "podiums": 0,
-    "bestXc": 266,
+    "bestXc": 197,
     "bestRoad": null,
-    "uniqueVenues": 1,
-    "miles": 5
+    "uniqueVenues": 2,
+    "miles": 10
   },
   {
     "profileKey": "aisling morgan",
@@ -7120,7 +7120,7 @@
     "primaryClub": "Chepstow Harriers",
     "clubSlug": "chepstow-harriers",
     "primaryCat": "V70",
-    "totalRaces": 90,
+    "totalRaces": 91,
     "totalSeasons": 14,
     "seasons": [
       "2012/2013",
@@ -7139,12 +7139,12 @@
       "2026/2027"
     ],
     "yearsSpanText": "2012 – 2027 (16 YEARS ACTIVE)",
-    "catWins": 27,
-    "podiums": 77,
+    "catWins": 28,
+    "podiums": 78,
     "bestXc": 41,
     "bestRoad": 201,
     "uniqueVenues": 26,
-    "miles": 448
+    "miles": 453
   },
   {
     "profileKey": "roberts ryan",
@@ -7176,7 +7176,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V65",
-    "totalRaces": 32,
+    "totalRaces": 33,
     "totalSeasons": 6,
     "seasons": [
       "2021/2022",
@@ -7188,11 +7188,11 @@
     ],
     "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
     "catWins": 1,
-    "podiums": 12,
+    "podiums": 13,
     "bestXc": 120,
     "bestRoad": 312,
     "uniqueVenues": 13,
-    "miles": 160
+    "miles": 164
   },
   {
     "profileKey": "preece shelley",
@@ -7249,7 +7249,7 @@
     "primaryClub": "Fairwater Runners",
     "clubSlug": "fairwater-runners",
     "primaryCat": "V60",
-    "totalRaces": 65,
+    "totalRaces": 66,
     "totalSeasons": 12,
     "seasons": [
       "2013/2014",
@@ -7271,7 +7271,7 @@
     "bestXc": 55,
     "bestRoad": 239,
     "uniqueVenues": 23,
-    "miles": 325
+    "miles": 330
   },
   {
     "profileKey": "hoare stephen",
@@ -7322,6 +7322,1779 @@
     "bestRoad": 323,
     "uniqueVenues": 6,
     "miles": 56
+  },
+  {
+    "profileKey": "lewis munro",
+    "nameKey": "lewis munro",
+    "displayName": "Lewis Munro",
+    "nameSlug": "lewis-munro",
+    "primaryClub": "Islwyn RC",
+    "clubSlug": "islwyn-rc",
+    "primaryCat": "Senior",
+    "totalRaces": 8,
+    "totalSeasons": 3,
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 7,
+    "bestXc": 1,
+    "bestRoad": 3,
+    "uniqueVenues": 7,
+    "miles": 39
+  },
+  {
+    "profileKey": "aherne lee",
+    "nameKey": "aherne lee",
+    "displayName": "Lee Aherne",
+    "nameSlug": "lee-aherne",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "V60",
+    "totalRaces": 66,
+    "totalSeasons": 16,
+    "seasons": [
+      "2005/2006",
+      "2006/2007",
+      "2007/2008",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
+    "catWins": 58,
+    "podiums": 65,
+    "bestXc": 1,
+    "bestRoad": 1,
+    "uniqueVenues": 28,
+    "miles": 334
+  },
+  {
+    "profileKey": "cleere dave",
+    "nameKey": "cleere dave",
+    "displayName": "Dave Cleere",
+    "nameSlug": "dave-cleere",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V35",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 1,
+    "bestXc": 16,
+    "bestRoad": 5,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "murrin paul",
+    "nameKey": "murrin paul",
+    "displayName": "Paul Murrin",
+    "nameSlug": "paul-murrin",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V50",
+    "totalRaces": 54,
+    "totalSeasons": 17,
+    "seasons": [
+      "2005/2006",
+      "2009/2010",
+      "2010/2011",
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
+    "catWins": 20,
+    "podiums": 41,
+    "bestXc": 1,
+    "bestRoad": 4,
+    "uniqueVenues": 22,
+    "miles": 270
+  },
+  {
+    "profileKey": "joseph walbyoff",
+    "nameKey": "joseph walbyoff",
+    "displayName": "Joseph Walbyoff",
+    "nameSlug": "joseph-walbyoff",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "Senior",
+    "totalRaces": 7,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 19,
+    "bestRoad": 28,
+    "uniqueVenues": 7,
+    "miles": 35
+  },
+  {
+    "profileKey": "ben tyrrell",
+    "nameKey": "ben tyrrell",
+    "displayName": "Ben Tyrrell",
+    "nameSlug": "ben-tyrrell",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "Senior",
+    "totalRaces": 1,
+    "totalSeasons": 1,
+    "seasons": [
+      "2026/2027"
+    ],
+    "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 22,
+    "bestRoad": null,
+    "uniqueVenues": 1,
+    "miles": 5
+  },
+  {
+    "profileKey": "peter ward",
+    "nameKey": "peter ward",
+    "displayName": "Peter Ward",
+    "nameSlug": "peter-ward",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V55",
+    "totalRaces": 3,
+    "totalSeasons": 2,
+    "seasons": [
+      "2015/2016",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
+    "catWins": 3,
+    "podiums": 3,
+    "bestXc": 4,
+    "bestRoad": 24,
+    "uniqueVenues": 3,
+    "miles": 15
+  },
+  {
+    "profileKey": "jack rowland",
+    "nameKey": "jack rowland",
+    "displayName": "Jack Rowland",
+    "nameSlug": "jack-rowland",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V35",
+    "totalRaces": 39,
+    "totalSeasons": 8,
+    "seasons": [
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2018 – 2027 (10 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 3,
+    "bestXc": 8,
+    "bestRoad": 11,
+    "uniqueVenues": 14,
+    "miles": 195
+  },
+  {
+    "profileKey": "connor thurston",
+    "nameKey": "connor thurston",
+    "displayName": "Connor Thurston",
+    "nameSlug": "connor-thurston",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "Senior",
+    "totalRaces": 9,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 26,
+    "bestRoad": 28,
+    "uniqueVenues": 8,
+    "miles": 45
+  },
+  {
+    "profileKey": "matthew pottenger",
+    "nameKey": "matthew pottenger",
+    "displayName": "Matthew Pottenger",
+    "nameSlug": "matthew-pottenger",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V40",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 28,
+    "bestRoad": 37,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "johns martin",
+    "nameKey": "johns martin",
+    "displayName": "Martin Johns",
+    "nameSlug": "martin-johns",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V35",
+    "totalRaces": 24,
+    "totalSeasons": 6,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 5,
+    "bestXc": 6,
+    "bestRoad": 13,
+    "uniqueVenues": 13,
+    "miles": 119
+  },
+  {
+    "profileKey": "ethan sayce",
+    "nameKey": "ethan sayce",
+    "displayName": "Ethan Sayce",
+    "nameSlug": "ethan-sayce",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "Senior",
+    "totalRaces": 54,
+    "totalSeasons": 9,
+    "seasons": [
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 22,
+    "bestRoad": 31,
+    "uniqueVenues": 18,
+    "miles": 271
+  },
+  {
+    "profileKey": "hobbs mark",
+    "nameKey": "hobbs mark",
+    "displayName": "Mark Hobbs",
+    "nameSlug": "mark-hobbs",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V35",
+    "totalRaces": 27,
+    "totalSeasons": 6,
+    "seasons": [
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 12,
+    "bestRoad": 21,
+    "uniqueVenues": 14,
+    "miles": 134
+  },
+  {
+    "profileKey": "carter jonathan",
+    "nameKey": "carter jonathan",
+    "displayName": "Jonathan Carter",
+    "nameSlug": "jonathan-carter",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V55",
+    "totalRaces": 84,
+    "totalSeasons": 12,
+    "seasons": [
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2014 – 2027 (14 YEARS ACTIVE)",
+    "catWins": 15,
+    "podiums": 66,
+    "bestXc": 10,
+    "bestRoad": 20,
+    "uniqueVenues": 26,
+    "miles": 416
+  },
+  {
+    "profileKey": "alex barnston",
+    "nameKey": "alex barnston",
+    "displayName": "Alex Barnston",
+    "nameSlug": "alex-barnston",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "Senior",
+    "totalRaces": 1,
+    "totalSeasons": 1,
+    "seasons": [
+      "2026/2027"
+    ],
+    "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 48,
+    "bestRoad": null,
+    "uniqueVenues": 1,
+    "miles": 5
+  },
+  {
+    "profileKey": "evans kimberley",
+    "nameKey": "evans kimberley",
+    "displayName": "Kimberley Evans",
+    "nameSlug": "kimberley-evans",
+    "primaryClub": "Islwyn RC",
+    "clubSlug": "islwyn-rc",
+    "primaryCat": "V35",
+    "totalRaces": 4,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 3,
+    "podiums": 4,
+    "bestXc": 49,
+    "bestRoad": 47,
+    "uniqueVenues": 4,
+    "miles": 20
+  },
+  {
+    "profileKey": "nicky tudor",
+    "nameKey": "nicky tudor",
+    "displayName": "Nicky Tudor",
+    "nameSlug": "nicky-tudor",
+    "primaryClub": "Griffithstown Harriers",
+    "clubSlug": "griffithstown-harriers",
+    "primaryCat": "V40",
+    "totalRaces": 15,
+    "totalSeasons": 3,
+    "seasons": [
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 42,
+    "bestRoad": 46,
+    "uniqueVenues": 9,
+    "miles": 76
+  },
+  {
+    "profileKey": "lee mills",
+    "nameKey": "lee mills",
+    "displayName": "Lee Mills",
+    "nameSlug": "lee-mills",
+    "primaryClub": "Islwyn RC",
+    "clubSlug": "islwyn-rc",
+    "primaryCat": "V50",
+    "totalRaces": 52,
+    "totalSeasons": 11,
+    "seasons": [
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2014 – 2027 (14 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 13,
+    "bestXc": 8,
+    "bestRoad": 3,
+    "uniqueVenues": 20,
+    "miles": 263
+  },
+  {
+    "profileKey": "ben powell",
+    "nameKey": "ben powell",
+    "displayName": "Ben Powell",
+    "nameSlug": "ben-powell",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V45",
+    "totalRaces": 16,
+    "totalSeasons": 4,
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 53,
+    "bestRoad": 68,
+    "uniqueVenues": 8,
+    "miles": 82
+  },
+  {
+    "profileKey": "hobbs victoria",
+    "nameKey": "hobbs victoria",
+    "displayName": "Victoria Hobbs",
+    "nameSlug": "victoria-hobbs",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V40",
+    "totalRaces": 48,
+    "totalSeasons": 11,
+    "seasons": [
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
+    "catWins": 7,
+    "podiums": 16,
+    "bestXc": 5,
+    "bestRoad": 96,
+    "uniqueVenues": 19,
+    "miles": 240
+  },
+  {
+    "profileKey": "beth jones",
+    "nameKey": "beth jones",
+    "displayName": "Beth Jones",
+    "nameSlug": "beth-jones",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "Senior",
+    "totalRaces": 40,
+    "totalSeasons": 9,
+    "seasons": [
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2016 – 2027 (12 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 7,
+    "bestXc": 41,
+    "bestRoad": 67,
+    "uniqueVenues": 14,
+    "miles": 202
+  },
+  {
+    "profileKey": "davies lee",
+    "nameKey": "davies lee",
+    "displayName": "Lee Davies",
+    "nameSlug": "lee-davies",
+    "primaryClub": "Spirit of Monmouth RC",
+    "clubSlug": "spirit-of-monmouth-rc",
+    "primaryCat": "V45",
+    "totalRaces": 18,
+    "totalSeasons": 4,
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2023 – 2027 (5 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 1,
+    "bestXc": 44,
+    "bestRoad": 80,
+    "uniqueVenues": 10,
+    "miles": 91
+  },
+  {
+    "profileKey": "grey keith",
+    "nameKey": "grey keith",
+    "displayName": "Keith Grey",
+    "nameSlug": "keith-grey",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V65",
+    "totalRaces": 31,
+    "totalSeasons": 6,
+    "seasons": [
+      "2008/2009",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2008 – 2027 (20 YEARS ACTIVE)",
+    "catWins": 15,
+    "podiums": 30,
+    "bestXc": 17,
+    "bestRoad": 47,
+    "uniqueVenues": 14,
+    "miles": 154
+  },
+  {
+    "profileKey": "ford lubica",
+    "nameKey": "ford lubica",
+    "displayName": "Lubica Ford",
+    "nameSlug": "lubica-ford",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V40",
+    "totalRaces": 29,
+    "totalSeasons": 8,
+    "seasons": [
+      "2017/2018",
+      "2018/2019",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
+    "catWins": 3,
+    "podiums": 10,
+    "bestXc": 35,
+    "bestRoad": 67,
+    "uniqueVenues": 15,
+    "miles": 144
+  },
+  {
+    "profileKey": "andrew catley",
+    "nameKey": "andrew catley",
+    "displayName": "Andrew Catley",
+    "nameSlug": "andrew-catley",
+    "primaryClub": "Islwyn RC",
+    "clubSlug": "islwyn-rc",
+    "primaryCat": "V55",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 80,
+    "bestRoad": 131,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "burchell natalie",
+    "nameKey": "burchell natalie",
+    "displayName": "Natalie Burchell",
+    "nameSlug": "natalie-burchell",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V35",
+    "totalRaces": 12,
+    "totalSeasons": 5,
+    "seasons": [
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 85,
+    "bestRoad": 97,
+    "uniqueVenues": 7,
+    "miles": 62
+  },
+  {
+    "profileKey": "howe julian",
+    "nameKey": "howe julian",
+    "displayName": "Julian Howe",
+    "nameSlug": "julian-howe",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V55",
+    "totalRaces": 22,
+    "totalSeasons": 11,
+    "seasons": [
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 32,
+    "bestRoad": 50,
+    "uniqueVenues": 13,
+    "miles": 107
+  },
+  {
+    "profileKey": "hearne kieron",
+    "nameKey": "hearne kieron",
+    "displayName": "Kieron Hearne",
+    "nameSlug": "kieron-hearne",
+    "primaryClub": "Griffithstown Harriers",
+    "clubSlug": "griffithstown-harriers",
+    "primaryCat": "V40",
+    "totalRaces": 1,
+    "totalSeasons": 1,
+    "seasons": [
+      "2026/2027"
+    ],
+    "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 99,
+    "bestRoad": null,
+    "uniqueVenues": 1,
+    "miles": 5
+  },
+  {
+    "profileKey": "ian line",
+    "nameKey": "ian line",
+    "displayName": "Ian Line",
+    "nameSlug": "ian-line",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "V55",
+    "totalRaces": 71,
+    "totalSeasons": 18,
+    "seasons": [
+      "2006/2007",
+      "2007/2008",
+      "2008/2009",
+      "2010/2011",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2006 – 2027 (22 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 1,
+    "bestXc": 45,
+    "bestRoad": 64,
+    "uniqueVenues": 25,
+    "miles": 356
+  },
+  {
+    "profileKey": "barry evans",
+    "nameKey": "barry evans",
+    "displayName": "Barry Evans",
+    "nameSlug": "barry-evans",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V55",
+    "totalRaces": 31,
+    "totalSeasons": 11,
+    "seasons": [
+      "2011/2012",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2022/2023",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2011 – 2027 (17 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 56,
+    "bestRoad": 131,
+    "uniqueVenues": 14,
+    "miles": 158
+  },
+  {
+    "profileKey": "george rayment",
+    "nameKey": "george rayment",
+    "displayName": "George Rayment",
+    "nameSlug": "george-rayment",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V35",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 105,
+    "bestRoad": 140,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "christopher guy",
+    "nameKey": "christopher guy",
+    "displayName": "Christopher Guy",
+    "nameSlug": "christopher-guy",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V50",
+    "totalRaces": 18,
+    "totalSeasons": 8,
+    "seasons": [
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2018 – 2027 (10 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 40,
+    "bestRoad": 69,
+    "uniqueVenues": 11,
+    "miles": 92
+  },
+  {
+    "profileKey": "leonie roberts",
+    "nameKey": "leonie roberts",
+    "displayName": "Leonie Roberts",
+    "nameSlug": "leonie-roberts",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V50",
+    "totalRaces": 73,
+    "totalSeasons": 17,
+    "seasons": [
+      "2008/2009",
+      "2009/2010",
+      "2010/2011",
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2008 – 2027 (20 YEARS ACTIVE)",
+    "catWins": 5,
+    "podiums": 26,
+    "bestXc": 48,
+    "bestRoad": 83,
+    "uniqueVenues": 20,
+    "miles": 368
+  },
+  {
+    "profileKey": "gregory vincent",
+    "nameKey": "gregory vincent",
+    "displayName": "Vincent Gregory",
+    "nameSlug": "vincent-gregory",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "V35",
+    "totalRaces": 11,
+    "totalSeasons": 3,
+    "seasons": [
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 77,
+    "bestRoad": 130,
+    "uniqueVenues": 8,
+    "miles": 56
+  },
+  {
+    "profileKey": "beves rob",
+    "nameKey": "beves rob",
+    "displayName": "Rob Beves",
+    "nameSlug": "rob-beves",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V60",
+    "totalRaces": 45,
+    "totalSeasons": 10,
+    "seasons": [
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2016/2017",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2012 – 2027 (16 YEARS ACTIVE)",
+    "catWins": 1,
+    "podiums": 8,
+    "bestXc": 23,
+    "bestRoad": 58,
+    "uniqueVenues": 20,
+    "miles": 225
+  },
+  {
+    "profileKey": "andrew dickens",
+    "nameKey": "andrew dickens",
+    "displayName": "Andrew Dickens",
+    "nameSlug": "andrew-dickens",
+    "primaryClub": "Griffithstown Harriers",
+    "clubSlug": "griffithstown-harriers",
+    "primaryCat": "V55",
+    "totalRaces": 58,
+    "totalSeasons": 9,
+    "seasons": [
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2021/2022",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2011 – 2027 (17 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 26,
+    "bestRoad": 61,
+    "uniqueVenues": 22,
+    "miles": 290
+  },
+  {
+    "profileKey": "roxy zym",
+    "nameKey": "roxy zym",
+    "displayName": "Roxy Zym",
+    "nameSlug": "roxy-zym",
+    "primaryClub": "Parc Bryn Bach RC",
+    "clubSlug": "parc-bryn-bach-rc",
+    "primaryCat": "V35",
+    "totalRaces": 8,
+    "totalSeasons": 3,
+    "seasons": [
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 121,
+    "bestRoad": 200,
+    "uniqueVenues": 7,
+    "miles": 41
+  },
+  {
+    "profileKey": "peter welbirg",
+    "nameKey": "peter welbirg",
+    "displayName": "Peter Welbirg",
+    "nameSlug": "peter-welbirg",
+    "primaryClub": "Griffithstown Harriers",
+    "clubSlug": "griffithstown-harriers",
+    "primaryCat": "V70",
+    "totalRaces": 62,
+    "totalSeasons": 17,
+    "seasons": [
+      "2005/2006",
+      "2006/2007",
+      "2008/2009",
+      "2009/2010",
+      "2010/2011",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
+    "catWins": 7,
+    "podiums": 35,
+    "bestXc": 77,
+    "bestRoad": 51,
+    "uniqueVenues": 24,
+    "miles": 315
+  },
+  {
+    "profileKey": "jones richard thomas|lliswerry runners",
+    "nameKey": "jones richard thomas",
+    "displayName": "Richard Thomas Jones",
+    "nameSlug": "richard-thomas-jones",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "Senior",
+    "totalRaces": 13,
+    "totalSeasons": 5,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 89,
+    "bestRoad": 129,
+    "uniqueVenues": 10,
+    "miles": 66
+  },
+  {
+    "profileKey": "adrian gwilliam",
+    "nameKey": "adrian gwilliam",
+    "displayName": "Adrian Gwilliam",
+    "nameSlug": "adrian-gwilliam",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V60",
+    "totalRaces": 83,
+    "totalSeasons": 17,
+    "seasons": [
+      "2009/2010",
+      "2010/2011",
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2009 – 2027 (19 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 30,
+    "bestRoad": 71,
+    "uniqueVenues": 27,
+    "miles": 413
+  },
+  {
+    "profileKey": "grant neil",
+    "nameKey": "grant neil",
+    "displayName": "Neil Grant",
+    "nameSlug": "neil-grant",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V75",
+    "totalRaces": 97,
+    "totalSeasons": 20,
+    "seasons": [
+      "2006/2007",
+      "2007/2008",
+      "2008/2009",
+      "2009/2010",
+      "2010/2011",
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2006 – 2027 (22 YEARS ACTIVE)",
+    "catWins": 31,
+    "podiums": 88,
+    "bestXc": 27,
+    "bestRoad": 28,
+    "uniqueVenues": 30,
+    "miles": 488
+  },
+  {
+    "profileKey": "cheryl dehareng",
+    "nameKey": "cheryl dehareng",
+    "displayName": "Cheryl Dehareng",
+    "nameSlug": "cheryl-dehareng",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V50",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 144,
+    "bestRoad": 272,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "andy barry",
+    "nameKey": "andy barry",
+    "displayName": "Andy Barry",
+    "nameSlug": "andy-barry",
+    "primaryClub": "Lliswerry Runners",
+    "clubSlug": "lliswerry-runners",
+    "primaryCat": "V60",
+    "totalRaces": 24,
+    "totalSeasons": 6,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 112,
+    "bestRoad": 158,
+    "uniqueVenues": 9,
+    "miles": 122
+  },
+  {
+    "profileKey": "gulesh kumar",
+    "nameKey": "gulesh kumar",
+    "displayName": "Gulesh Kumar",
+    "nameSlug": "gulesh-kumar",
+    "primaryClub": "Caerleon RC",
+    "clubSlug": "caerleon-rc",
+    "primaryCat": "Senior",
+    "totalRaces": 9,
+    "totalSeasons": 3,
+    "seasons": [
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2024 – 2027 (4 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 138,
+    "bestRoad": 153,
+    "uniqueVenues": 7,
+    "miles": 46
+  },
+  {
+    "profileKey": "katy shoesmith",
+    "nameKey": "katy shoesmith",
+    "displayName": "Katy Shoesmith",
+    "nameSlug": "katy-shoesmith",
+    "primaryClub": "Caerleon RC",
+    "clubSlug": "caerleon-rc",
+    "primaryCat": "V40",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 155,
+    "bestRoad": 436,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "elizabeth sims",
+    "nameKey": "elizabeth sims",
+    "displayName": "Elizabeth Sims",
+    "nameSlug": "elizabeth-sims",
+    "primaryClub": "Caerleon RC",
+    "clubSlug": "caerleon-rc",
+    "primaryCat": "V60",
+    "totalRaces": 24,
+    "totalSeasons": 5,
+    "seasons": [
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
+    "catWins": 4,
+    "podiums": 19,
+    "bestXc": 99,
+    "bestRoad": 152,
+    "uniqueVenues": 8,
+    "miles": 120
+  },
+  {
+    "profileKey": "alex phillips",
+    "nameKey": "alex phillips",
+    "displayName": "Alex Phillips",
+    "nameSlug": "alex-phillips",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V45",
+    "totalRaces": 1,
+    "totalSeasons": 1,
+    "seasons": [
+      "2026/2027"
+    ],
+    "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 158,
+    "bestRoad": null,
+    "uniqueVenues": 1,
+    "miles": 5
+  },
+  {
+    "profileKey": "elizabeth walsh",
+    "nameKey": "elizabeth walsh",
+    "displayName": "Elizabeth Walsh",
+    "nameSlug": "elizabeth-walsh",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V50",
+    "totalRaces": 17,
+    "totalSeasons": 5,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 1,
+    "bestXc": 152,
+    "bestRoad": 207,
+    "uniqueVenues": 10,
+    "miles": 87
+  },
+  {
+    "profileKey": "clabon michelle",
+    "nameKey": "clabon michelle",
+    "displayName": "Michelle Clabon",
+    "nameSlug": "michelle-clabon",
+    "primaryClub": "Caerleon RC",
+    "clubSlug": "caerleon-rc",
+    "primaryCat": "V60",
+    "totalRaces": 64,
+    "totalSeasons": 11,
+    "seasons": [
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 14,
+    "bestXc": 70,
+    "bestRoad": 208,
+    "uniqueVenues": 24,
+    "miles": 320
+  },
+  {
+    "profileKey": "griffiths paul",
+    "nameKey": "griffiths paul",
+    "displayName": "Paul Griffiths",
+    "nameSlug": "paul-griffiths",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V75",
+    "totalRaces": 34,
+    "totalSeasons": 6,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 11,
+    "bestXc": 93,
+    "bestRoad": 194,
+    "uniqueVenues": 12,
+    "miles": 170
+  },
+  {
+    "profileKey": "duncan stuart",
+    "nameKey": "duncan stuart",
+    "displayName": "Stuart Duncan",
+    "nameSlug": "stuart-duncan",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V65",
+    "totalRaces": 78,
+    "totalSeasons": 15,
+    "seasons": [
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2011 – 2027 (17 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 69,
+    "bestRoad": 103,
+    "uniqueVenues": 24,
+    "miles": 391
+  },
+  {
+    "profileKey": "davies keith|islwyn rc",
+    "nameKey": "davies keith",
+    "displayName": "Keith Davies",
+    "nameSlug": "keith-davies",
+    "primaryClub": "Islwyn RC",
+    "clubSlug": "islwyn-rc",
+    "primaryCat": "V65",
+    "totalRaces": 62,
+    "totalSeasons": 11,
+    "seasons": [
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2015 – 2027 (13 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 3,
+    "bestXc": 98,
+    "bestRoad": 170,
+    "uniqueVenues": 22,
+    "miles": 311
+  },
+  {
+    "profileKey": "julie roche",
+    "nameKey": "julie roche",
+    "displayName": "Julie Roche",
+    "nameSlug": "julie-roche",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V55",
+    "totalRaces": 132,
+    "totalSeasons": 21,
+    "seasons": [
+      "2005/2006",
+      "2006/2007",
+      "2007/2008",
+      "2008/2009",
+      "2009/2010",
+      "2010/2011",
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2005 – 2027 (23 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 2,
+    "bestXc": 11,
+    "bestRoad": 75,
+    "uniqueVenues": 34,
+    "miles": 663
+  },
+  {
+    "profileKey": "buttery chloe",
+    "nameKey": "buttery chloe",
+    "displayName": "Chloe Buttery",
+    "nameSlug": "chloe-buttery",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "Senior",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 176,
+    "bestRoad": 193,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "eveleigh ken",
+    "nameKey": "eveleigh ken",
+    "displayName": "Ken Eveleigh",
+    "nameSlug": "ken-eveleigh",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V65",
+    "totalRaces": 2,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 177,
+    "bestRoad": 259,
+    "uniqueVenues": 2,
+    "miles": 10
+  },
+  {
+    "profileKey": "jessica lee",
+    "nameKey": "jessica lee",
+    "displayName": "Jessica Lee",
+    "nameSlug": "jessica-lee",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V45",
+    "totalRaces": 1,
+    "totalSeasons": 1,
+    "seasons": [
+      "2026/2027"
+    ],
+    "yearsSpanText": "2026 – 2027 (2 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 178,
+    "bestRoad": null,
+    "uniqueVenues": 1,
+    "miles": 5
+  },
+  {
+    "profileKey": "cobbe john",
+    "nameKey": "cobbe john",
+    "displayName": "John Cobbe",
+    "nameSlug": "john-cobbe",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V65",
+    "totalRaces": 13,
+    "totalSeasons": 5,
+    "seasons": [
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2022 – 2027 (6 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 1,
+    "bestXc": 172,
+    "bestRoad": 201,
+    "uniqueVenues": 8,
+    "miles": 67
+  },
+  {
+    "profileKey": "louise peckham",
+    "nameKey": "louise peckham",
+    "displayName": "Louise Peckham",
+    "nameSlug": "louise-peckham",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V45",
+    "totalRaces": 5,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 184,
+    "bestRoad": 301,
+    "uniqueVenues": 5,
+    "miles": 26
+  },
+  {
+    "profileKey": "fishpool katie",
+    "nameKey": "fishpool katie",
+    "displayName": "Katie Fishpool",
+    "nameSlug": "katie-fishpool",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V40",
+    "totalRaces": 3,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 185,
+    "bestRoad": 335,
+    "uniqueVenues": 3,
+    "miles": 15
+  },
+  {
+    "profileKey": "gwilliam helen",
+    "nameKey": "gwilliam helen",
+    "displayName": "Helen Gwilliam",
+    "nameSlug": "helen-gwilliam",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V55",
+    "totalRaces": 53,
+    "totalSeasons": 13,
+    "seasons": [
+      "2011/2012",
+      "2012/2013",
+      "2013/2014",
+      "2014/2015",
+      "2015/2016",
+      "2017/2018",
+      "2018/2019",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2011 – 2027 (17 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 37,
+    "bestRoad": 165,
+    "uniqueVenues": 21,
+    "miles": 267
+  },
+  {
+    "profileKey": "mandy robinson",
+    "nameKey": "mandy robinson",
+    "displayName": "Mandy Robinson",
+    "nameSlug": "mandy-robinson",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V55",
+    "totalRaces": 22,
+    "totalSeasons": 6,
+    "seasons": [
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 121,
+    "bestRoad": 234,
+    "uniqueVenues": 10,
+    "miles": 110
+  },
+  {
+    "profileKey": "hancox paul",
+    "nameKey": "hancox paul",
+    "displayName": "Paul Hancox",
+    "nameSlug": "paul-hancox",
+    "primaryClub": "Griffithstown Harriers",
+    "clubSlug": "griffithstown-harriers",
+    "primaryCat": "V65",
+    "totalRaces": 39,
+    "totalSeasons": 9,
+    "seasons": [
+      "2016/2017",
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2016 – 2027 (12 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 109,
+    "bestRoad": 191,
+    "uniqueVenues": 15,
+    "miles": 196
+  },
+  {
+    "profileKey": "cerris dawe",
+    "nameKey": "cerris dawe",
+    "displayName": "Cerris Dawe",
+    "nameSlug": "cerris-dawe",
+    "primaryClub": "Fairwater Runners",
+    "clubSlug": "fairwater-runners",
+    "primaryCat": "V45",
+    "totalRaces": 5,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 190,
+    "bestRoad": 290,
+    "uniqueVenues": 5,
+    "miles": 26
+  },
+  {
+    "profileKey": "gunn sarah",
+    "nameKey": "gunn sarah",
+    "displayName": "Sarah Gunn",
+    "nameSlug": "sarah-gunn",
+    "primaryClub": "Caldicot Running Club",
+    "clubSlug": "caldicot-running-club",
+    "primaryCat": "V40",
+    "totalRaces": 3,
+    "totalSeasons": 2,
+    "seasons": [
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2025 – 2027 (3 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 194,
+    "bestRoad": 334,
+    "uniqueVenues": 3,
+    "miles": 15
+  },
+  {
+    "profileKey": "eigen halpin",
+    "nameKey": "eigen halpin",
+    "displayName": "Eigen Halpin",
+    "nameSlug": "eigen-halpin",
+    "primaryClub": "Pont-Y-Pwl & District Runners",
+    "clubSlug": "pont-y-pwl-district-runners",
+    "primaryCat": "V45",
+    "totalRaces": 24,
+    "totalSeasons": 8,
+    "seasons": [
+      "2017/2018",
+      "2018/2019",
+      "2019/2020",
+      "2021/2022",
+      "2022/2023",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2017 – 2027 (11 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 0,
+    "bestXc": 153,
+    "bestRoad": 306,
+    "uniqueVenues": 13,
+    "miles": 120
+  },
+  {
+    "profileKey": "griffiths marg",
+    "nameKey": "griffiths marg",
+    "displayName": "Marg Griffiths",
+    "nameSlug": "marg-griffiths",
+    "primaryClub": "Chepstow Harriers",
+    "clubSlug": "chepstow-harriers",
+    "primaryCat": "V70",
+    "totalRaces": 25,
+    "totalSeasons": 5,
+    "seasons": [
+      "2021/2022",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "yearsSpanText": "2021 – 2027 (7 YEARS ACTIVE)",
+    "catWins": 0,
+    "podiums": 20,
+    "bestXc": 122,
+    "bestRoad": 319,
+    "uniqueVenues": 11,
+    "miles": 126
   },
   {
     "profileKey": "matthews phillip",
@@ -7447,41 +9220,6 @@
     "bestRoad": 2,
     "uniqueVenues": 4,
     "miles": 47
-  },
-  {
-    "profileKey": "aherne lee",
-    "nameKey": "aherne lee",
-    "displayName": "Lee Aherne",
-    "nameSlug": "lee-aherne",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "V55",
-    "totalRaces": 65,
-    "totalSeasons": 15,
-    "seasons": [
-      "2005/2006",
-      "2006/2007",
-      "2007/2008",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2005 – 2026 (22 YEARS ACTIVE)",
-    "catWins": 57,
-    "podiums": 64,
-    "bestXc": 1,
-    "bestRoad": 1,
-    "uniqueVenues": 28,
-    "miles": 329
   },
   {
     "profileKey": "marsh mike",
@@ -7767,27 +9505,6 @@
     "miles": 26
   },
   {
-    "profileKey": "joseph walbyoff",
-    "nameKey": "joseph walbyoff",
-    "displayName": "Walbyoff Joseph",
-    "nameSlug": "walbyoff-joseph",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "Senior",
-    "totalRaces": 6,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 20,
-    "bestRoad": 28,
-    "uniqueVenues": 6,
-    "miles": 30
-  },
-  {
     "profileKey": "alun wood",
     "nameKey": "alun wood",
     "displayName": "Alun Wood",
@@ -7815,31 +9532,6 @@
     "bestRoad": 7,
     "uniqueVenues": 20,
     "miles": 251
-  },
-  {
-    "profileKey": "johns martin",
-    "nameKey": "johns martin",
-    "displayName": "Martin Johns",
-    "nameSlug": "martin-johns",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V35",
-    "totalRaces": 23,
-    "totalSeasons": 5,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 1,
-    "podiums": 5,
-    "bestXc": 6,
-    "bestRoad": 13,
-    "uniqueVenues": 13,
-    "miles": 114
   },
   {
     "profileKey": "egan thomas-williams",
@@ -8011,33 +9703,6 @@
     "miles": 96
   },
   {
-    "profileKey": "jack rowland",
-    "nameKey": "jack rowland",
-    "displayName": "Jack Rowland",
-    "nameSlug": "jack-rowland",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V35",
-    "totalRaces": 38,
-    "totalSeasons": 7,
-    "seasons": [
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2018 – 2026 (9 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 3,
-    "bestXc": 8,
-    "bestRoad": 11,
-    "uniqueVenues": 14,
-    "miles": 190
-  },
-  {
     "profileKey": "ryan worlock-morgan",
     "nameKey": "ryan worlock-morgan",
     "displayName": "Ryan Worlock-Morgan",
@@ -8111,27 +9776,6 @@
     "bestRoad": 42,
     "uniqueVenues": 7,
     "miles": 46
-  },
-  {
-    "profileKey": "connor thurston",
-    "nameKey": "connor thurston",
-    "displayName": "Connor Thurston",
-    "nameSlug": "connor-thurston",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 8,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 41,
-    "bestRoad": 28,
-    "uniqueVenues": 8,
-    "miles": 40
   },
   {
     "profileKey": "jonathan payman",
@@ -8266,55 +9910,6 @@
     "miles": 26
   },
   {
-    "profileKey": "evans kimberley",
-    "nameKey": "evans kimberley",
-    "displayName": "Kimberley Evans",
-    "nameSlug": "kimberley-evans",
-    "primaryClub": "Islwyn RC",
-    "clubSlug": "islwyn-rc",
-    "primaryCat": "V35",
-    "totalRaces": 3,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 3,
-    "podiums": 3,
-    "bestXc": null,
-    "bestRoad": 47,
-    "uniqueVenues": 3,
-    "miles": 16
-  },
-  {
-    "profileKey": "ethan sayce",
-    "nameKey": "ethan sayce",
-    "displayName": "Ethan Sayce",
-    "nameSlug": "ethan-sayce",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 53,
-    "totalSeasons": 8,
-    "seasons": [
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2017 – 2026 (10 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 22,
-    "bestRoad": 31,
-    "uniqueVenues": 18,
-    "miles": 266
-  },
-  {
     "profileKey": "duggan steven",
     "nameKey": "duggan steven",
     "displayName": "Steven Duggan",
@@ -8338,28 +9933,6 @@
     "bestRoad": 30,
     "uniqueVenues": 6,
     "miles": 83
-  },
-  {
-    "profileKey": "nicky tudor",
-    "nameKey": "nicky tudor",
-    "displayName": "Nicky Tudor",
-    "nameSlug": "nicky-tudor",
-    "primaryClub": "Griffithstown Harriers",
-    "clubSlug": "griffithstown-harriers",
-    "primaryCat": "V40",
-    "totalRaces": 14,
-    "totalSeasons": 2,
-    "seasons": [
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2024 – 2026 (3 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 42,
-    "bestRoad": 46,
-    "uniqueVenues": 9,
-    "miles": 71
   },
   {
     "profileKey": "joshua maloney",
@@ -8565,29 +10138,6 @@
     "miles": 341
   },
   {
-    "profileKey": "ben powell",
-    "nameKey": "ben powell",
-    "displayName": "Ben Powell",
-    "nameSlug": "ben-powell",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V45",
-    "totalRaces": 15,
-    "totalSeasons": 3,
-    "seasons": [
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2023 – 2026 (4 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 53,
-    "bestRoad": 68,
-    "uniqueVenues": 8,
-    "miles": 77
-  },
-  {
     "profileKey": "cherry fowler",
     "nameKey": "cherry fowler",
     "displayName": "Cherry Fowler",
@@ -8612,34 +10162,6 @@
     "bestRoad": 36,
     "uniqueVenues": 15,
     "miles": 171
-  },
-  {
-    "profileKey": "beth jones",
-    "nameKey": "beth jones",
-    "displayName": "Beth Jones",
-    "nameSlug": "beth-jones",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 39,
-    "totalSeasons": 8,
-    "seasons": [
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2016 – 2026 (11 YEARS ACTIVE)",
-    "catWins": 1,
-    "podiums": 6,
-    "bestXc": 41,
-    "bestRoad": 67,
-    "uniqueVenues": 14,
-    "miles": 197
   },
   {
     "profileKey": "dave grimes",
@@ -8708,36 +10230,6 @@
     "bestRoad": 34,
     "uniqueVenues": 7,
     "miles": 56
-  },
-  {
-    "profileKey": "lee mills",
-    "nameKey": "lee mills",
-    "displayName": "Lee Mills",
-    "nameSlug": "lee-mills",
-    "primaryClub": "Islwyn RC",
-    "clubSlug": "islwyn-rc",
-    "primaryCat": "V45",
-    "totalRaces": 51,
-    "totalSeasons": 10,
-    "seasons": [
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2014 – 2026 (13 YEARS ACTIVE)",
-    "catWins": 1,
-    "podiums": 13,
-    "bestXc": 8,
-    "bestRoad": 3,
-    "uniqueVenues": 20,
-    "miles": 258
   },
   {
     "profileKey": "lee phillip",
@@ -9015,33 +10507,6 @@
     "bestRoad": 106,
     "uniqueVenues": 3,
     "miles": 16
-  },
-  {
-    "profileKey": "ford lubica",
-    "nameKey": "ford lubica",
-    "displayName": "Lubica Ford",
-    "nameSlug": "lubica-ford",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V40",
-    "totalRaces": 28,
-    "totalSeasons": 7,
-    "seasons": [
-      "2017/2018",
-      "2018/2019",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2017 – 2026 (10 YEARS ACTIVE)",
-    "catWins": 3,
-    "podiums": 9,
-    "bestXc": 35,
-    "bestRoad": 67,
-    "uniqueVenues": 15,
-    "miles": 140
   },
   {
     "profileKey": "ball stuart",
@@ -9810,36 +11275,6 @@
     "miles": 31
   },
   {
-    "profileKey": "hobbs victoria",
-    "nameKey": "hobbs victoria",
-    "displayName": "Victoria Hobbs",
-    "nameSlug": "victoria-hobbs",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V40",
-    "totalRaces": 47,
-    "totalSeasons": 10,
-    "seasons": [
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2015 – 2026 (12 YEARS ACTIVE)",
-    "catWins": 6,
-    "podiums": 15,
-    "bestXc": 5,
-    "bestRoad": 96,
-    "uniqueVenues": 19,
-    "miles": 235
-  },
-  {
     "profileKey": "preece tammi",
     "nameKey": "preece tammi",
     "displayName": "Tammi Preece",
@@ -9892,79 +11327,6 @@
     "bestRoad": 96,
     "uniqueVenues": 18,
     "miles": 235
-  },
-  {
-    "profileKey": "ian line",
-    "nameKey": "ian line",
-    "displayName": "Ian Line",
-    "nameSlug": "ian-line",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "V50",
-    "totalRaces": 70,
-    "totalSeasons": 17,
-    "seasons": [
-      "2006/2007",
-      "2007/2008",
-      "2008/2009",
-      "2010/2011",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2006 – 2026 (21 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 1,
-    "bestXc": 45,
-    "bestRoad": 64,
-    "uniqueVenues": 25,
-    "miles": 351
-  },
-  {
-    "profileKey": "leonie roberts",
-    "nameKey": "leonie roberts",
-    "displayName": "Leonie Roberts",
-    "nameSlug": "leonie-roberts",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V45",
-    "totalRaces": 72,
-    "totalSeasons": 16,
-    "seasons": [
-      "2008/2009",
-      "2009/2010",
-      "2010/2011",
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2008 – 2026 (19 YEARS ACTIVE)",
-    "catWins": 5,
-    "podiums": 25,
-    "bestXc": 48,
-    "bestRoad": 83,
-    "uniqueVenues": 20,
-    "miles": 363
   },
   {
     "profileKey": "emma king",
@@ -10124,36 +11486,6 @@
     "bestRoad": 77,
     "uniqueVenues": 15,
     "miles": 192
-  },
-  {
-    "profileKey": "barry evans",
-    "nameKey": "barry evans",
-    "displayName": "Barry Evans",
-    "nameSlug": "barry-evans",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V55",
-    "totalRaces": 30,
-    "totalSeasons": 10,
-    "seasons": [
-      "2011/2012",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2022/2023",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2011 – 2026 (16 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 56,
-    "bestRoad": 131,
-    "uniqueVenues": 13,
-    "miles": 153
   },
   {
     "profileKey": "joe tomasulo",
@@ -10699,28 +12031,6 @@
     "bestRoad": 135,
     "uniqueVenues": 5,
     "miles": 31
-  },
-  {
-    "profileKey": "gregory vincent",
-    "nameKey": "gregory vincent",
-    "displayName": "Vincent Gregory",
-    "nameSlug": "vincent-gregory",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "V35",
-    "totalRaces": 10,
-    "totalSeasons": 2,
-    "seasons": [
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2024 – 2026 (3 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 77,
-    "bestRoad": 130,
-    "uniqueVenues": 7,
-    "miles": 52
   },
   {
     "profileKey": "ceri richards",
@@ -11326,70 +12636,6 @@
     "miles": 26
   },
   {
-    "profileKey": "grant neil",
-    "nameKey": "grant neil",
-    "displayName": "Neil Grant",
-    "nameSlug": "neil-grant",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V70",
-    "totalRaces": 96,
-    "totalSeasons": 19,
-    "seasons": [
-      "2006/2007",
-      "2007/2008",
-      "2008/2009",
-      "2009/2010",
-      "2010/2011",
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2006 – 2026 (21 YEARS ACTIVE)",
-    "catWins": 30,
-    "podiums": 87,
-    "bestXc": 27,
-    "bestRoad": 28,
-    "uniqueVenues": 30,
-    "miles": 483
-  },
-  {
-    "profileKey": "andy barry",
-    "nameKey": "andy barry",
-    "displayName": "Andy Barry",
-    "nameSlug": "andy-barry",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V60",
-    "totalRaces": 23,
-    "totalSeasons": 5,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 112,
-    "bestRoad": 158,
-    "uniqueVenues": 9,
-    "miles": 118
-  },
-  {
     "profileKey": "terry white",
     "nameKey": "terry white",
     "displayName": "Terry White",
@@ -11415,30 +12661,6 @@
     "bestRoad": 52,
     "uniqueVenues": 11,
     "miles": 150
-  },
-  {
-    "profileKey": "elizabeth walsh",
-    "nameKey": "elizabeth walsh",
-    "displayName": "Elizabeth Walsh",
-    "nameSlug": "elizabeth-walsh",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V50",
-    "totalRaces": 16,
-    "totalSeasons": 4,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 1,
-    "bestXc": 152,
-    "bestRoad": 207,
-    "uniqueVenues": 9,
-    "miles": 82
   },
   {
     "profileKey": "carwardine kim",
@@ -11622,27 +12844,6 @@
     "miles": 186
   },
   {
-    "profileKey": "cheryl dehareng",
-    "nameKey": "cheryl dehareng",
-    "displayName": "Cheryl Dehareng",
-    "nameSlug": "cheryl-dehareng",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V50",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 272,
-    "uniqueVenues": 1,
-    "miles": 5
-  },
-  {
     "profileKey": "chris davies|lliswerry runners",
     "nameKey": "chris davies",
     "displayName": "Chris Davies",
@@ -11681,58 +12882,6 @@
     "bestRoad": 38,
     "uniqueVenues": 20,
     "miles": 288
-  },
-  {
-    "profileKey": "davies keith|islwyn rc",
-    "nameKey": "davies keith",
-    "displayName": "Keith Davies",
-    "nameSlug": "keith-davies",
-    "primaryClub": "Islwyn RC",
-    "clubSlug": "islwyn-rc",
-    "primaryCat": "V65",
-    "totalRaces": 61,
-    "totalSeasons": 10,
-    "seasons": [
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2015 – 2026 (12 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 3,
-    "bestXc": 98,
-    "bestRoad": 170,
-    "uniqueVenues": 22,
-    "miles": 306
-  },
-  {
-    "profileKey": "gulesh kumar",
-    "nameKey": "gulesh kumar",
-    "displayName": "Gulesh Kumar",
-    "nameSlug": "gulesh-kumar",
-    "primaryClub": "Caerleon RC",
-    "clubSlug": "caerleon-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 8,
-    "totalSeasons": 2,
-    "seasons": [
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2024 – 2026 (3 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 138,
-    "bestRoad": 153,
-    "uniqueVenues": 6,
-    "miles": 41
   },
   {
     "profileKey": "croucher martin",
@@ -11837,28 +12986,6 @@
     "bestRoad": 134,
     "uniqueVenues": 10,
     "miles": 110
-  },
-  {
-    "profileKey": "roxy zym",
-    "nameKey": "roxy zym",
-    "displayName": "Roxy Zym",
-    "nameSlug": "roxy-zym",
-    "primaryClub": "Parc Bryn Bach RC",
-    "clubSlug": "parc-bryn-bach-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 7,
-    "totalSeasons": 2,
-    "seasons": [
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2024 – 2026 (3 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 178,
-    "bestRoad": 200,
-    "uniqueVenues": 6,
-    "miles": 36
   },
   {
     "profileKey": "iona jones",
@@ -12101,55 +13228,6 @@
     "miles": 21
   },
   {
-    "profileKey": "griffiths paul",
-    "nameKey": "griffiths paul",
-    "displayName": "Paul Griffiths",
-    "nameSlug": "paul-griffiths",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V70",
-    "totalRaces": 33,
-    "totalSeasons": 5,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 10,
-    "bestXc": 93,
-    "bestRoad": 194,
-    "uniqueVenues": 12,
-    "miles": 165
-  },
-  {
-    "profileKey": "cobbe john",
-    "nameKey": "cobbe john",
-    "displayName": "John Cobbe",
-    "nameSlug": "john-cobbe",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V65",
-    "totalRaces": 12,
-    "totalSeasons": 4,
-    "seasons": [
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2022 – 2026 (5 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 1,
-    "bestXc": 172,
-    "bestRoad": 201,
-    "uniqueVenues": 7,
-    "miles": 62
-  },
-  {
     "profileKey": "duffield lowri",
     "nameKey": "duffield lowri",
     "displayName": "Lowri Duffield",
@@ -12238,42 +13316,6 @@
     "bestRoad": 231,
     "uniqueVenues": 5,
     "miles": 36
-  },
-  {
-    "profileKey": "peter welbirg",
-    "nameKey": "peter welbirg",
-    "displayName": "Peter Welbirg",
-    "nameSlug": "peter-welbirg",
-    "primaryClub": "Griffithstown Harriers",
-    "clubSlug": "griffithstown-harriers",
-    "primaryCat": "V70",
-    "totalRaces": 61,
-    "totalSeasons": 16,
-    "seasons": [
-      "2005/2006",
-      "2006/2007",
-      "2008/2009",
-      "2009/2010",
-      "2010/2011",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2005 – 2026 (22 YEARS ACTIVE)",
-    "catWins": 6,
-    "podiums": 34,
-    "bestXc": 77,
-    "bestRoad": 51,
-    "uniqueVenues": 24,
-    "miles": 310
   },
   {
     "profileKey": "rachel waters",
@@ -12445,70 +13487,6 @@
     "bestRoad": 228,
     "uniqueVenues": 6,
     "miles": 31
-  },
-  {
-    "profileKey": "duncan stuart",
-    "nameKey": "duncan stuart",
-    "displayName": "Stuart Duncan",
-    "nameSlug": "stuart-duncan",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V65",
-    "totalRaces": 77,
-    "totalSeasons": 14,
-    "seasons": [
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2011 – 2026 (16 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 69,
-    "bestRoad": 103,
-    "uniqueVenues": 24,
-    "miles": 386
-  },
-  {
-    "profileKey": "clabon michelle",
-    "nameKey": "clabon michelle",
-    "displayName": "Michelle Clabon",
-    "nameSlug": "michelle-clabon",
-    "primaryClub": "Caerleon RC",
-    "clubSlug": "caerleon-rc",
-    "primaryCat": "V60",
-    "totalRaces": 63,
-    "totalSeasons": 10,
-    "seasons": [
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2015 – 2026 (12 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 14,
-    "bestXc": 70,
-    "bestRoad": 208,
-    "uniqueVenues": 24,
-    "miles": 315
   },
   {
     "profileKey": "toby wales",
@@ -13086,31 +14064,6 @@
     "miles": 186
   },
   {
-    "profileKey": "mandy robinson",
-    "nameKey": "mandy robinson",
-    "displayName": "Mandy Robinson",
-    "nameSlug": "mandy-robinson",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V55",
-    "totalRaces": 21,
-    "totalSeasons": 5,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 121,
-    "bestRoad": 234,
-    "uniqueVenues": 10,
-    "miles": 106
-  },
-  {
     "profileKey": "bell jenni",
     "nameKey": "bell jenni",
     "displayName": "Jenni Bell",
@@ -13376,46 +14329,6 @@
     "miles": 78
   },
   {
-    "profileKey": "julie roche",
-    "nameKey": "julie roche",
-    "displayName": "Julie Roche",
-    "nameSlug": "julie-roche",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V55",
-    "totalRaces": 131,
-    "totalSeasons": 20,
-    "seasons": [
-      "2005/2006",
-      "2006/2007",
-      "2007/2008",
-      "2008/2009",
-      "2009/2010",
-      "2010/2011",
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2005 – 2026 (22 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 2,
-    "bestXc": 11,
-    "bestRoad": 75,
-    "uniqueVenues": 34,
-    "miles": 658
-  },
-  {
     "profileKey": "evans gerald",
     "nameKey": "evans gerald",
     "displayName": "Gerald Evans",
@@ -13639,27 +14552,6 @@
     "bestRoad": 285,
     "uniqueVenues": 7,
     "miles": 57
-  },
-  {
-    "profileKey": "cerris dawe",
-    "nameKey": "cerris dawe",
-    "displayName": "Cerris Dawe",
-    "nameSlug": "cerris-dawe",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V40",
-    "totalRaces": 4,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 290,
-    "uniqueVenues": 4,
-    "miles": 21
   },
   {
     "profileKey": "catherine norris",
@@ -13982,34 +14874,6 @@
     "bestRoad": 262,
     "uniqueVenues": 5,
     "miles": 31
-  },
-  {
-    "profileKey": "hancox paul",
-    "nameKey": "hancox paul",
-    "displayName": "Paul Hancox",
-    "nameSlug": "paul-hancox",
-    "primaryClub": "Griffithstown Harriers",
-    "clubSlug": "griffithstown-harriers",
-    "primaryCat": "V60",
-    "totalRaces": 38,
-    "totalSeasons": 8,
-    "seasons": [
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2016 – 2026 (11 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 109,
-    "bestRoad": 191,
-    "uniqueVenues": 15,
-    "miles": 192
   },
   {
     "profileKey": "bethan williams|islwyn rc",
@@ -14345,33 +15209,6 @@
     "bestRoad": 413,
     "uniqueVenues": 5,
     "miles": 25
-  },
-  {
-    "profileKey": "eigen halpin",
-    "nameKey": "eigen halpin",
-    "displayName": "Eigen Halpin",
-    "nameSlug": "eigen-halpin",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V45",
-    "totalRaces": 23,
-    "totalSeasons": 7,
-    "seasons": [
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2017 – 2026 (10 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 153,
-    "bestRoad": 306,
-    "uniqueVenues": 12,
-    "miles": 116
   },
   {
     "profileKey": "buchanan rebecca",
@@ -14739,27 +15576,6 @@
     "bestRoad": 296,
     "uniqueVenues": 2,
     "miles": 21
-  },
-  {
-    "profileKey": "katy shoesmith",
-    "nameKey": "katy shoesmith",
-    "displayName": "Katy Shoesmith",
-    "nameSlug": "katy-shoesmith",
-    "primaryClub": "Caerleon RC",
-    "clubSlug": "caerleon-rc",
-    "primaryCat": "V40",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 436,
-    "uniqueVenues": 1,
-    "miles": 5
   },
   {
     "profileKey": "hancox nikki",
@@ -15337,27 +16153,6 @@
     "miles": 16
   },
   {
-    "profileKey": "louise peckham",
-    "nameKey": "louise peckham",
-    "displayName": "Louise Peckham",
-    "nameSlug": "louise-peckham",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V45",
-    "totalRaces": 4,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 301,
-    "uniqueVenues": 4,
-    "miles": 21
-  },
-  {
     "profileKey": "rachael watkins",
     "nameKey": "rachael watkins",
     "displayName": "Rachael Watkins",
@@ -15830,30 +16625,6 @@
     "miles": 165
   },
   {
-    "profileKey": "griffiths marg",
-    "nameKey": "griffiths marg",
-    "displayName": "Marg Griffiths",
-    "nameSlug": "marg-griffiths",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V70",
-    "totalRaces": 24,
-    "totalSeasons": 4,
-    "seasons": [
-      "2021/2022",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2021 – 2026 (6 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 19,
-    "bestXc": 122,
-    "bestRoad": 319,
-    "uniqueVenues": 11,
-    "miles": 121
-  },
-  {
     "profileKey": "ford jonathan",
     "nameKey": "ford jonathan",
     "displayName": "Jonathan Ford",
@@ -16021,27 +16792,6 @@
     "bestRoad": 16,
     "uniqueVenues": 15,
     "miles": 133
-  },
-  {
-    "profileKey": "matthew pottenger",
-    "nameKey": "matthew pottenger",
-    "displayName": "Matthew Pottenger",
-    "nameSlug": "matthew-pottenger",
-    "primaryClub": "Caldicot Running Club",
-    "clubSlug": "caldicot-running-club",
-    "primaryCat": "V40",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 37,
-    "uniqueVenues": 1,
-    "miles": 5
   },
   {
     "profileKey": "craig hopkins",
@@ -16264,29 +17014,6 @@
     "bestRoad": 61,
     "uniqueVenues": 4,
     "miles": 20
-  },
-  {
-    "profileKey": "davies lee",
-    "nameKey": "davies lee",
-    "displayName": "Lee Davies",
-    "nameSlug": "lee-davies",
-    "primaryClub": "Spirit of Monmouth RC",
-    "clubSlug": "spirit-of-monmouth-rc",
-    "primaryCat": "V45",
-    "totalRaces": 17,
-    "totalSeasons": 3,
-    "seasons": [
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2023 – 2026 (4 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 1,
-    "bestXc": 44,
-    "bestRoad": 80,
-    "uniqueVenues": 9,
-    "miles": 86
   },
   {
     "profileKey": "brewer keith",
@@ -16560,27 +17287,6 @@
     "miles": 10
   },
   {
-    "profileKey": "george rayment",
-    "nameKey": "george rayment",
-    "displayName": "George Rayment",
-    "nameSlug": "george-rayment",
-    "primaryClub": "Caldicot Running Club",
-    "clubSlug": "caldicot-running-club",
-    "primaryCat": "V35",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 140,
-    "uniqueVenues": 1,
-    "miles": 5
-  },
-  {
     "profileKey": "ben roberts",
     "nameKey": "ben roberts",
     "displayName": "Ben Roberts",
@@ -16837,27 +17543,6 @@
     "bestRoad": 143,
     "uniqueVenues": 5,
     "miles": 31
-  },
-  {
-    "profileKey": "buttery chloe",
-    "nameKey": "buttery chloe",
-    "displayName": "Chloe Buttery",
-    "nameSlug": "chloe-buttery",
-    "primaryClub": "Caldicot Running Club",
-    "clubSlug": "caldicot-running-club",
-    "primaryCat": "Senior",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 193,
-    "uniqueVenues": 1,
-    "miles": 5
   },
   {
     "profileKey": "gareth robins",
@@ -17406,38 +18091,6 @@
     "miles": 5
   },
   {
-    "profileKey": "gwilliam helen",
-    "nameKey": "gwilliam helen",
-    "displayName": "Helen Gwilliam",
-    "nameSlug": "helen-gwilliam",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V55",
-    "totalRaces": 52,
-    "totalSeasons": 12,
-    "seasons": [
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2017/2018",
-      "2018/2019",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2011 – 2026 (16 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 37,
-    "bestRoad": 165,
-    "uniqueVenues": 21,
-    "miles": 262
-  },
-  {
     "profileKey": "nick williams",
     "nameKey": "nick williams",
     "displayName": "Nick Williams",
@@ -17500,48 +18153,6 @@
     "bestRoad": 310,
     "uniqueVenues": 5,
     "miles": 25
-  },
-  {
-    "profileKey": "gunn sarah",
-    "nameKey": "gunn sarah",
-    "displayName": "Sarah Gunn",
-    "nameSlug": "sarah-gunn",
-    "primaryClub": "Caldicot Running Club",
-    "clubSlug": "caldicot-running-club",
-    "primaryCat": "V35",
-    "totalRaces": 2,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 334,
-    "uniqueVenues": 2,
-    "miles": 10
-  },
-  {
-    "profileKey": "fishpool katie",
-    "nameKey": "fishpool katie",
-    "displayName": "Katie Fishpool",
-    "nameSlug": "katie-fishpool",
-    "primaryClub": "Caldicot Running Club",
-    "clubSlug": "caldicot-running-club",
-    "primaryCat": "V35",
-    "totalRaces": 2,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 335,
-    "uniqueVenues": 2,
-    "miles": 10
   },
   {
     "profileKey": "holtham-morgan kirsty",
@@ -19406,30 +20017,6 @@
     "miles": 26
   },
   {
-    "profileKey": "elizabeth sims",
-    "nameKey": "elizabeth sims",
-    "displayName": "Elizabeth Sims",
-    "nameSlug": "elizabeth-sims",
-    "primaryClub": "Caerleon RC",
-    "clubSlug": "caerleon-rc",
-    "primaryCat": "V60",
-    "totalRaces": 23,
-    "totalSeasons": 4,
-    "seasons": [
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2022 – 2026 (5 YEARS ACTIVE)",
-    "catWins": 4,
-    "podiums": 19,
-    "bestXc": 99,
-    "bestRoad": 152,
-    "uniqueVenues": 8,
-    "miles": 116
-  },
-  {
     "profileKey": "vundamina yangi",
     "nameKey": "vundamina yangi",
     "displayName": "Yangi Vundamina",
@@ -19536,33 +20123,6 @@
     "bestRoad": 260,
     "uniqueVenues": 1,
     "miles": 5
-  },
-  {
-    "profileKey": "christopher guy",
-    "nameKey": "christopher guy",
-    "displayName": "Christopher Guy",
-    "nameSlug": "christopher-guy",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V50",
-    "totalRaces": 17,
-    "totalSeasons": 7,
-    "seasons": [
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2018 – 2026 (9 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 40,
-    "bestRoad": 69,
-    "uniqueVenues": 11,
-    "miles": 87
   },
   {
     "profileKey": "hayley quinn",
@@ -19729,42 +20289,6 @@
     "miles": 62
   },
   {
-    "profileKey": "adrian gwilliam",
-    "nameKey": "adrian gwilliam",
-    "displayName": "Adrian Gwilliam",
-    "nameSlug": "adrian-gwilliam",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V60",
-    "totalRaces": 82,
-    "totalSeasons": 16,
-    "seasons": [
-      "2009/2010",
-      "2010/2011",
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2009 – 2026 (18 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 30,
-    "bestRoad": 71,
-    "uniqueVenues": 27,
-    "miles": 408
-  },
-  {
     "profileKey": "giles kevin",
     "nameKey": "giles kevin",
     "displayName": "Kevin Giles",
@@ -19900,27 +20424,6 @@
     "miles": 62
   },
   {
-    "profileKey": "cleere dave",
-    "nameKey": "cleere dave",
-    "displayName": "Dave Cleere",
-    "nameSlug": "dave-cleere",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V35",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 1,
-    "podiums": 1,
-    "bestXc": null,
-    "bestRoad": 5,
-    "uniqueVenues": 1,
-    "miles": 5
-  },
-  {
     "profileKey": "griffith williams",
     "nameKey": "griffith williams",
     "displayName": "Griffith Williams",
@@ -20030,27 +20533,6 @@
     "podiums": 0,
     "bestXc": null,
     "bestRoad": 103,
-    "uniqueVenues": 1,
-    "miles": 5
-  },
-  {
-    "profileKey": "andrew catley",
-    "nameKey": "andrew catley",
-    "displayName": "Andrew Catley",
-    "nameSlug": "andrew-catley",
-    "primaryClub": "Islwyn RC",
-    "clubSlug": "islwyn-rc",
-    "primaryCat": "V55",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 131,
     "uniqueVenues": 1,
     "miles": 5
   },
@@ -20298,27 +20780,6 @@
     "podiums": 0,
     "bestXc": null,
     "bestRoad": 257,
-    "uniqueVenues": 1,
-    "miles": 5
-  },
-  {
-    "profileKey": "eveleigh ken",
-    "nameKey": "eveleigh ken",
-    "displayName": "Ken Eveleigh",
-    "nameSlug": "ken-eveleigh",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V65",
-    "totalRaces": 1,
-    "totalSeasons": 1,
-    "seasons": [
-      "2025/2026"
-    ],
-    "yearsSpanText": "2025 – 2026 (2 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": null,
-    "bestRoad": 259,
     "uniqueVenues": 1,
     "miles": 5
   },
@@ -20626,37 +21087,6 @@
     "miles": 5
   },
   {
-    "profileKey": "carter jonathan",
-    "nameKey": "carter jonathan",
-    "displayName": "Jonathan Carter",
-    "nameSlug": "jonathan-carter",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V55",
-    "totalRaces": 83,
-    "totalSeasons": 11,
-    "seasons": [
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2014 – 2026 (13 YEARS ACTIVE)",
-    "catWins": 15,
-    "podiums": 66,
-    "bestXc": 10,
-    "bestRoad": 20,
-    "uniqueVenues": 26,
-    "miles": 412
-  },
-  {
     "profileKey": "bracey oliver",
     "nameKey": "bracey oliver",
     "displayName": "Oliver Bracey",
@@ -20905,61 +21335,6 @@
     "miles": 40
   },
   {
-    "profileKey": "grey keith",
-    "nameKey": "grey keith",
-    "displayName": "Keith Grey",
-    "nameSlug": "keith-grey",
-    "primaryClub": "Fairwater Runners",
-    "clubSlug": "fairwater-runners",
-    "primaryCat": "V65",
-    "totalRaces": 30,
-    "totalSeasons": 5,
-    "seasons": [
-      "2008/2009",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2008 – 2026 (19 YEARS ACTIVE)",
-    "catWins": 14,
-    "podiums": 29,
-    "bestXc": 17,
-    "bestRoad": 47,
-    "uniqueVenues": 14,
-    "miles": 149
-  },
-  {
-    "profileKey": "howe julian",
-    "nameKey": "howe julian",
-    "displayName": "Julian Howe",
-    "nameSlug": "julian-howe",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V55",
-    "totalRaces": 21,
-    "totalSeasons": 10,
-    "seasons": [
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2015 – 2026 (12 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 32,
-    "bestRoad": 50,
-    "uniqueVenues": 13,
-    "miles": 102
-  },
-  {
     "profileKey": "davies ian|parc bryn bach rc",
     "nameKey": "davies ian",
     "displayName": "Ian Davies",
@@ -21021,30 +21396,6 @@
     "bestRoad": 11,
     "uniqueVenues": 20,
     "miles": 230
-  },
-  {
-    "profileKey": "burchell natalie",
-    "nameKey": "burchell natalie",
-    "displayName": "Natalie Burchell",
-    "nameSlug": "natalie-burchell",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V35",
-    "totalRaces": 11,
-    "totalSeasons": 4,
-    "seasons": [
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2022 – 2026 (5 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 106,
-    "bestRoad": 97,
-    "uniqueVenues": 6,
-    "miles": 57
   },
   {
     "profileKey": "dimond lizzie",
@@ -21138,35 +21489,6 @@
     "bestRoad": 132,
     "uniqueVenues": 13,
     "miles": 109
-  },
-  {
-    "profileKey": "beves rob",
-    "nameKey": "beves rob",
-    "displayName": "Rob Beves",
-    "nameSlug": "rob-beves",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V60",
-    "totalRaces": 44,
-    "totalSeasons": 9,
-    "seasons": [
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2016/2017",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2012 – 2026 (15 YEARS ACTIVE)",
-    "catWins": 1,
-    "podiums": 8,
-    "bestXc": 23,
-    "bestRoad": 58,
-    "uniqueVenues": 20,
-    "miles": 220
   },
   {
     "profileKey": "nelson robert",
@@ -22358,31 +22680,6 @@
     "miles": 5
   },
   {
-    "profileKey": "hobbs mark",
-    "nameKey": "hobbs mark",
-    "displayName": "Mark Hobbs",
-    "nameSlug": "mark-hobbs",
-    "primaryClub": "Pont-Y-Pwl & District Runners",
-    "clubSlug": "pont-y-pwl-district-runners",
-    "primaryCat": "V35",
-    "totalRaces": 26,
-    "totalSeasons": 5,
-    "seasons": [
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2025/2026"
-    ],
-    "yearsSpanText": "2017 – 2026 (10 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 12,
-    "bestRoad": 21,
-    "uniqueVenues": 14,
-    "miles": 129
-  },
-  {
     "profileKey": "christopher martey",
     "nameKey": "christopher martey",
     "displayName": "Christopher Martey",
@@ -22640,28 +22937,6 @@
     "bestRoad": 2,
     "uniqueVenues": 17,
     "miles": 189
-  },
-  {
-    "profileKey": "lewis munro",
-    "nameKey": "lewis munro",
-    "displayName": "Lewis Munro",
-    "nameSlug": "lewis-munro",
-    "primaryClub": "Islwyn RC",
-    "clubSlug": "islwyn-rc",
-    "primaryCat": "Senior",
-    "totalRaces": 7,
-    "totalSeasons": 2,
-    "seasons": [
-      "2023/2024",
-      "2024/2025"
-    ],
-    "yearsSpanText": "2023 – 2025 (3 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 6,
-    "bestXc": 4,
-    "bestRoad": 3,
-    "uniqueVenues": 6,
-    "miles": 34
   },
   {
     "profileKey": "jones richard snr|lliswerry runners",
@@ -26969,30 +27244,6 @@
     "miles": 46
   },
   {
-    "profileKey": "jones richard thomas|lliswerry runners",
-    "nameKey": "jones richard thomas",
-    "displayName": "Richard Thomas Jones",
-    "nameSlug": "richard-thomas-jones",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "Senior",
-    "totalRaces": 12,
-    "totalSeasons": 4,
-    "seasons": [
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025"
-    ],
-    "yearsSpanText": "2021 – 2025 (5 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 89,
-    "bestRoad": 129,
-    "uniqueVenues": 10,
-    "miles": 61
-  },
-  {
     "profileKey": "cornish matt",
     "nameKey": "cornish matt",
     "displayName": "Matt Cornish",
@@ -27205,42 +27456,6 @@
     "bestRoad": 260,
     "uniqueVenues": 5,
     "miles": 47
-  },
-  {
-    "profileKey": "murrin paul",
-    "nameKey": "murrin paul",
-    "displayName": "Paul Murrin",
-    "nameSlug": "paul-murrin",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V50",
-    "totalRaces": 53,
-    "totalSeasons": 16,
-    "seasons": [
-      "2005/2006",
-      "2009/2010",
-      "2010/2011",
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2018/2019",
-      "2019/2020",
-      "2021/2022",
-      "2022/2023",
-      "2023/2024",
-      "2024/2025"
-    ],
-    "yearsSpanText": "2005 – 2025 (21 YEARS ACTIVE)",
-    "catWins": 20,
-    "podiums": 40,
-    "bestXc": 1,
-    "bestRoad": 4,
-    "uniqueVenues": 22,
-    "miles": 265
   },
   {
     "profileKey": "daniel farmer",
@@ -42195,34 +42410,6 @@
     "bestRoad": 57,
     "uniqueVenues": 14,
     "miles": 114
-  },
-  {
-    "profileKey": "andrew dickens",
-    "nameKey": "andrew dickens",
-    "displayName": "Andrew Dickens",
-    "nameSlug": "andrew-dickens",
-    "primaryClub": "Lliswerry Runners",
-    "clubSlug": "lliswerry-runners",
-    "primaryCat": "V50",
-    "totalRaces": 57,
-    "totalSeasons": 8,
-    "seasons": [
-      "2011/2012",
-      "2012/2013",
-      "2013/2014",
-      "2014/2015",
-      "2015/2016",
-      "2016/2017",
-      "2017/2018",
-      "2021/2022"
-    ],
-    "yearsSpanText": "2011 – 2022 (12 YEARS ACTIVE)",
-    "catWins": 0,
-    "podiums": 0,
-    "bestXc": 26,
-    "bestRoad": 61,
-    "uniqueVenues": 22,
-    "miles": 285
   },
   {
     "profileKey": "cooksley neil",
@@ -69097,27 +69284,6 @@
     "bestRoad": 346,
     "uniqueVenues": 3,
     "miles": 16
-  },
-  {
-    "profileKey": "peter ward",
-    "nameKey": "peter ward",
-    "displayName": "Peter Ward",
-    "nameSlug": "peter-ward",
-    "primaryClub": "Chepstow Harriers",
-    "clubSlug": "chepstow-harriers",
-    "primaryCat": "V45",
-    "totalRaces": 2,
-    "totalSeasons": 1,
-    "seasons": [
-      "2015/2016"
-    ],
-    "yearsSpanText": "2015 – 2016 (2 YEARS ACTIVE)",
-    "catWins": 2,
-    "podiums": 2,
-    "bestXc": 4,
-    "bestRoad": 24,
-    "uniqueVenues": 2,
-    "miles": 10
   },
   {
     "profileKey": "evans rhodri",
