@@ -547,35 +547,45 @@ func scanPhoto(
             let vestColor = sampleVestColor(cgImage: cgImage, bibBBox: token.bbox)
             let bboxArr: [CGFloat] = [token.bbox.origin.x, token.bbox.origin.y, token.bbox.size.width, token.bbox.size.height]
 
-            // Smart Club-Prefix Recovery:
+            // Smart Club-Prefix Recovery (Confirmed Roster Only):
             // If OCR reads a 3-digit partial (e.g. "215") or a misread 4-digit leading digit (e.g. "3215" when thumb covers "6")
-            // that isn't in activeBibMap, and high-confidence club text (e.g. "LLISWERRY") is printed on the bib/vest nearby,
-            // reconstruct the club-series bib (e.g. "6215") if vest colors match.
-            var resolvedBib = numStr
-            var usedClubPrefixRecovery = false
+            // that isn't in activeBibMap, check if nearby high-confidence club text (e.g. "LLISWERRY") maps to a
+            // CONFIRMED runner in activeBibMap for that club's bib band (e.g. 6xxx for Lliswerry).
+            // Never emit speculative/unregistered guesses.
             if (numStr.count == 3 || numStr.count == 4) && activeBibMap[numStr] == nil {
                 if let clubMatch = inferClubPrefixFromNearbyText(bibBox: token.bbox, tokens: detectedTokens) {
                     let suffix = numStr.count == 4 ? String(numStr.dropFirst()) : numStr
                     let candidateBib = clubMatch.prefix + suffix
-                    if let (r, g, b) = vestColor {
-                        if isColorCompatibleWithClub(r: r, g: g, b: b, club: clubMatch.clubHint) {
-                            resolvedBib = candidateBib
-                            usedClubPrefixRecovery = true
+                    if let confirmedRunner = activeBibMap[candidateBib] {
+                        let rClubLower = confirmedRunner.club.lowercased()
+                        let hintKeyword = clubMatch.clubHint.components(separatedBy: " ").first?.lowercased() ?? ""
+                        let clubMatches = rClubLower.contains(hintKeyword) || (clubMatch.prefix == "8" && rClubLower.contains("bryn bach")) || (clubMatch.prefix == "9" && rClubLower.contains("pont"))
+                        if clubMatches {
+                            if let (r, g, b) = vestColor, !isColorCompatibleWithClub(r: r, g: g, b: b, club: confirmedRunner.club) {
+                                continue
+                            }
+                            rawCandidates.append(RunnerMatch(
+                                bib: candidateBib,
+                                name: confirmedRunner.name,
+                                club: confirmedRunner.club,
+                                confidence: token.conf,
+                                isInherited: confirmedRunner.isInherited,
+                                isLifetimeFallback: false,
+                                bbox: bboxArr
+                            ))
+                            continue
                         }
-                    } else {
-                        resolvedBib = candidateBib
-                        usedClubPrefixRecovery = true
                     }
                 }
             }
 
             // Tier 1: Active Season Runner match (Highest Priority)
-            if let runner = activeBibMap[resolvedBib] {
+            if let runner = activeBibMap[numStr] {
                 if let (r, g, b) = vestColor, !isColorCompatibleWithClub(r: r, g: g, b: b, club: runner.club) {
                     continue
                 }
                 rawCandidates.append(RunnerMatch(
-                    bib: resolvedBib,
+                    bib: numStr,
                     name: runner.name,
                     club: runner.club,
                     confidence: token.conf,
@@ -588,10 +598,9 @@ func scanPhoto(
             
             // Tier 2: Unregistered candidate within active season
             if !activeBibMap.isEmpty {
-                let effectiveMinConf: Float = usedClubPrefixRecovery ? min(minConfidence, 0.45) : minConfidence
-                if token.conf >= effectiveMinConf {
+                if token.conf >= minConfidence {
                     rawCandidates.append(RunnerMatch(
-                        bib: resolvedBib,
+                        bib: numStr,
                         name: "",
                         club: "",
                         confidence: token.conf,
