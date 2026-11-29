@@ -31,6 +31,7 @@ BACKUP_FILE = Path("assets/data/photo_tags.backup.json")
 CORRECTIONS_FILE = Path("assets/data/photo_corrections.json")
 ALBUM_MAP_FILE = Path("assets/data/fixture_photo_albums.json")
 OVERRIDES_FILE = Path("assets/data/photo_manual_overrides.json")
+BIB_ALIASES_FILE = Path("assets/data/bib_aliases.json")
 DATA_JS_FILE = Path("data.js")
 
 def load_data(source_path=None):
@@ -151,6 +152,15 @@ def reconcile(photo_tags, id_to_fixture, fixture_results, overrides=None, apply_
     reassigned_samples = []
     phantom_samples = []
 
+    bib_aliases = {}
+    if BIB_ALIASES_FILE.exists():
+        with open(BIB_ALIASES_FILE, "r") as f:
+            bib_aliases = json.load(f)
+
+    def resolve_bib(album_id_val, bib_val):
+        b = str(bib_val).strip()
+        return str(bib_aliases.get(str(album_id_val), {}).get(b, b)).strip()
+
     for pid, tag in photo_tags.items():
         entry = dict(tag)
         aid = str(entry.get("album_id", ""))
@@ -215,7 +225,7 @@ def reconcile(photo_tags, id_to_fixture, fixture_results, overrides=None, apply_
         had_strip = False
 
         for r_item in raw_runners:
-            r_bib = str(r_item.get("bib", "")).strip()
+            r_bib = resolve_bib(aid, r_item.get("bib", ""))
             r_name = str(r_item.get("name", "")).strip()
             r_club = str(r_item.get("club", "")).strip()
 

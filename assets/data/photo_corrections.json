@@ -8426,5 +8426,104 @@
     "new_runner": "Jonathan CARTER",
     "new_club": "Chepstow Harriers",
     "reason": "Manual override from photographer for Rogerstone XC Race 2"
+  },
+  "55680084443": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680385970": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680115536": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680222493": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680223128": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680223503": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680282369": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55680524040": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
+  },
+  "55679978211": {
+    "action": "reassign",
+    "fixture": "2026/2027 xc R2",
+    "runners": [
+      {
+        "bib": "5146",
+        "name": "Lewis MUNRO",
+        "club": "Islwyn RC"
+      }
+    ]
   }
 }
