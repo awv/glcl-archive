@@ -31,7 +31,11 @@ def get_system_font(name_bold=True, size=24):
     paths = [
         "/System/Library/Fonts/Supplemental/Arial Bold.ttf" if name_bold else "/System/Library/Fonts/Supplemental/Arial.ttf",
         "/System/Library/Fonts/Helvetica.ttc",
-        "/Library/Fonts/Arial.ttf"
+        "/Library/Fonts/Arial.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if name_bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if name_bold else "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf" if name_bold else "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+        "/usr/share/fonts/truetype/ubuntu/Ubuntu-B.ttf" if name_bold else "/usr/share/fonts/truetype/ubuntu/Ubuntu-R.ttf",
     ]
     for p in paths:
         if os.path.exists(p):
@@ -39,7 +43,10 @@ def get_system_font(name_bold=True, size=24):
                 return ImageFont.truetype(p, size)
             except Exception:
                 pass
-    return ImageFont.load_default()
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
 
 def format_runner_display_name(name):
     if not name:
