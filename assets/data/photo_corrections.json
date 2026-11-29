@@ -8303,5 +8303,38 @@
     "action": "strip_phantom",
     "fixture": "2026/2027 xc R2",
     "reason": "Bib numbers not found in fixture finisher list"
+  },
+  "55282233899": {
+    "action": "reassign",
+    "fixture": "2025/2026 road R2",
+    "runners": [
+      {
+        "bib": "1055",
+        "name": "Matthew MULCAHY",
+        "club": "Caerleon RC"
+      }
+    ]
+  },
+  "55282234014": {
+    "action": "reassign",
+    "fixture": "2025/2026 road R2",
+    "runners": [
+      {
+        "bib": "1055",
+        "name": "Matthew MULCAHY",
+        "club": "Caerleon RC"
+      }
+    ]
+  },
+  "55282410280": {
+    "action": "reassign",
+    "fixture": "2025/2026 road R2",
+    "runners": [
+      {
+        "bib": "1055",
+        "name": "Matthew MULCAHY",
+        "club": "Caerleon RC"
+      }
+    ]
   }
 }

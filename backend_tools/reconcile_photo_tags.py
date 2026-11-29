@@ -81,6 +81,26 @@ def build_fixture_indices(album_map, glcl_results):
             if not id_to_fixture.get(str(aid)) or ("_" in k):
                 id_to_fixture[str(aid)] = dict(v)
 
+    # Load registry alternate bibs (handles runners with reissued/duplicate bibs sharing the same UKA URN)
+    bib_to_alt_bibs = {}
+    reg_path = Path("backend_tools/glcl_runner_registry.json")
+    if reg_path.exists():
+        try:
+            with open(reg_path, "r", encoding="utf-8") as rf:
+                reg_runners = json.load(rf).get("runners", [])
+            by_urn = {}
+            for rr in reg_runners:
+                urn = str(rr.get("urn", "")).strip()
+                rbib = str(rr.get("bib", "")).strip()
+                if urn and rbib and rbib != "0":
+                    by_urn.setdefault(urn, set()).add(rbib)
+            for urn, bibs in by_urn.items():
+                if len(bibs) > 1:
+                    for b in bibs:
+                        bib_to_alt_bibs.setdefault(b, set()).update(bibs - {b})
+        except Exception:
+            pass
+
     # Index finishers by fixture (season, discipline, race_number) -> bib -> finisher record
     fixture_results = {}
     for r in glcl_results:
@@ -93,6 +113,15 @@ def build_fixture_indices(album_map, glcl_results):
         bib = str(r.get("bib", "")).strip()
         if bib and bib not in ["0", "-", ""]:
             fixture_results[key][bib] = r
+
+    # Attach alternate URN bibs for modern seasons (2025/2026+) when the runner finished that race
+    for key, fmap in fixture_results.items():
+        s = key[0]
+        if "2025" in s or "2026" in s or "2027" in s:
+            for bib, r in list(fmap.items()):
+                for alt_bib in bib_to_alt_bibs.get(bib, ()):
+                    if alt_bib not in fmap:
+                        fmap[alt_bib] = r
 
     return id_to_fixture, fixture_results
 
