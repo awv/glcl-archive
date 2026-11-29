@@ -120,13 +120,49 @@ def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, 
 
     # Identify target photos (unassigned, or all album photos if include_tagged=True)
     unassigned_entries = []
+    seen_pids = set()
     for pid, p in photo_tags.items():
         if str(p.get("album_id")) == album_id:
+            seen_pids.add(str(pid))
             has_runner = bool(p.get("name") or (p.get("runners") and len(p.get("runners")) > 0))
             if include_tagged or not has_runner:
                 unassigned_entries.append((pid, p))
 
-    label = "Album Photos (including tagged group shots)" if include_tagged else "Unassigned Photos"
+    # Also fetch full album from Flickr to catch any photos previously stripped into scanned_unassigned_ids.json
+    try:
+        from scan_flickr_album import fetch_album_photos
+        flickr_photos = fetch_album_photos(album_id, max_photos=0)
+        added_from_flickr = 0
+        for fp in flickr_photos:
+            fpid = str(fp.get("id", ""))
+            if not fpid or fpid in seen_pids:
+                continue
+            server = fp.get("server", "")
+            secret = fp.get("secret", "")
+            entry = {
+                "bib": "",
+                "name": "",
+                "club": "",
+                "runners": [],
+                "album_id": album_id,
+                "server": server,
+                "secret": secret,
+                "url_m": fp.get("url_m") or (f"https://live.staticflickr.com/{server}/{fpid}_{secret}_m.jpg" if server and secret else ""),
+                "url_l": fp.get("url_l") or (f"https://live.staticflickr.com/{server}/{fpid}_{secret}_b.jpg" if server and secret else ""),
+                "sharpness": 0.0,
+            }
+            for sz_key in ["url_h", "url_k", "url_3k", "url_4k"]:
+                if fp.get(sz_key):
+                    entry[sz_key] = fp[sz_key]
+            unassigned_entries.append((fpid, entry))
+            seen_pids.add(fpid)
+            added_from_flickr += 1
+        if added_from_flickr:
+            print(f"Found {added_from_flickr} additional album photos on Flickr not in photo_tags.json!")
+    except Exception as fe:
+        print(f"Note: Could not fetch extra album photos from Flickr: {fe}")
+
+    label = "Album Photos (including tagged group shots)" if include_tagged else "Unassigned / Missing Photos"
     print(f"Total {label} to Re-Analyze: {len(unassigned_entries)}")
     if max_unassigned and max_unassigned > 0:
         unassigned_entries = unassigned_entries[:max_unassigned]

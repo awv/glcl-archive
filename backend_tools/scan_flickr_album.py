@@ -249,21 +249,23 @@ def scan_album(album_id, season="2026/2027", limit=30, index_file=INDEX_FILE, mi
         temp_dir.mkdir(parents=True, exist_ok=True)
 
         def dl_task(p):
+            import time
             pid = str(p["id"])
-            img_url = p.get("url_h") or p.get("url_l") or p.get("url_m")
-            if not img_url:
+            urls = [u for u in [p.get("url_h"), p.get("url_l"), p.get("url_m")] if u]
+            if not urls:
                 return False
             temp_img = temp_dir / f"photo_{pid}.jpg"
-            for attempt in range(2):
+            for img_url in urls:
                 try:
                     urllib.request.urlretrieve(img_url, temp_img)
                     return True
-                except Exception:
-                    import time
-                    time.sleep(0.3)
+                except Exception as e:
+                    if "429" in str(e):
+                        time.sleep(0.35)
+                    continue
             return False
 
-        with ThreadPoolExecutor(max_workers=8) as executor:
+        with ThreadPoolExecutor(max_workers=5) as executor:
             futures = [executor.submit(dl_task, p) for p in chunk]
             done_count = 0
             for f in as_completed(futures):
