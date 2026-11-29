@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-25T16:53:40.899685",
+  "updated_at": "2026-11-29T19:16:38.698002",
   "source": "https://sites.google.com/view/glclrunning-results-and-reg/home/entry-registration",
-  "total_registered": 1209,
+  "total_registered": 1223,
   "runners": [
     {
       "bib": "1001",
@@ -1457,6 +1457,28 @@
       "first_name": "Alex",
       "last_name": "PHILLIPS",
       "name": "Alex PHILLIPS",
+      "club": "Caldicot Rc",
+      "gender": "M",
+      "changes": []
+    },
+    {
+      "bib": "3528",
+      "urn": "4065465",
+      "barcode": "A7282524",
+      "first_name": "Sarah",
+      "last_name": "GUNN",
+      "name": "Sarah GUNN",
+      "club": "Caldicot Rc",
+      "gender": "F",
+      "changes": []
+    },
+    {
+      "bib": "3529",
+      "urn": "4218273",
+      "barcode": "A9554667",
+      "first_name": "George",
+      "last_name": "RAYMENT",
+      "name": "George RAYMENT",
       "club": "Caldicot Rc",
       "gender": "M",
       "changes": []
@@ -5520,6 +5542,28 @@
       ]
     },
     {
+      "bib": "4134",
+      "urn": "4255799",
+      "barcode": "A6085342",
+      "first_name": "Hayley",
+      "last_name": "QUINN",
+      "name": "Hayley QUINN",
+      "club": "Griffithstown Harriers",
+      "gender": "F",
+      "changes": []
+    },
+    {
+      "bib": "4135",
+      "urn": "4274572",
+      "barcode": "A4495233",
+      "first_name": "Caitlin",
+      "last_name": "ROWLANDS",
+      "name": "Caitlin ROWLANDS",
+      "club": "Griffithstown Harriers",
+      "gender": "F",
+      "changes": []
+    },
+    {
       "bib": "5001",
       "urn": "7042310",
       "barcode": "A2837084",
@@ -7810,6 +7854,17 @@
       ]
     },
     {
+      "bib": "5210",
+      "urn": "4182556",
+      "barcode": "A10676806",
+      "first_name": "Kimberley",
+      "last_name": "Evans",
+      "name": "Kimberley Evans",
+      "club": "Islwyn Running Club",
+      "gender": "female",
+      "changes": []
+    },
+    {
       "bib": "6001",
       "urn": "4002623",
       "barcode": "A4736383",
@@ -10016,6 +10071,17 @@
       "changes": []
     },
     {
+      "bib": "6204",
+      "urn": "3985354",
+      "barcode": "A3337949",
+      "first_name": "Fiona",
+      "last_name": "Rogers",
+      "name": "Fiona Rogers",
+      "club": "Lliswerry Runners",
+      "gender": "female",
+      "changes": []
+    },
+    {
       "bib": "7001",
       "urn": "4005270",
       "barcode": "A7232905",
@@ -10662,6 +10728,17 @@
       "name": "Cath EALES",
       "club": "Spirit Of Monmouth Rc",
       "gender": "F",
+      "changes": []
+    },
+    {
+      "bib": "7061",
+      "urn": "7039073",
+      "barcode": "A821746",
+      "first_name": "Julian",
+      "last_name": "Howe",
+      "name": "Julian Howe",
+      "club": "Spirit of Monmouth Running Club",
+      "gender": "male",
       "changes": []
     },
     {
@@ -12181,6 +12258,72 @@
       ]
     },
     {
+      "bib": "8150",
+      "urn": "7021903",
+      "barcode": "A42117",
+      "first_name": "Daniel",
+      "last_name": "Bodman",
+      "name": "Daniel Bodman",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "male",
+      "changes": []
+    },
+    {
+      "bib": "8151",
+      "urn": "4205279",
+      "barcode": "A9364663",
+      "first_name": "Roxy",
+      "last_name": "Zym",
+      "name": "Roxy Zym",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "female",
+      "changes": []
+    },
+    {
+      "bib": "8152",
+      "urn": "3917223",
+      "barcode": "A5971242",
+      "first_name": "Joanne",
+      "last_name": "Kilby",
+      "name": "Joanne Kilby",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "female",
+      "changes": []
+    },
+    {
+      "bib": "8153",
+      "urn": "3909552",
+      "barcode": "A5207873",
+      "first_name": "Karl",
+      "last_name": "Coughlin",
+      "name": "Karl Coughlin",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "male",
+      "changes": []
+    },
+    {
+      "bib": "8154",
+      "urn": "7020826",
+      "barcode": "A13387",
+      "first_name": "Lee",
+      "last_name": "Aherne",
+      "name": "Lee Aherne",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "male",
+      "changes": []
+    },
+    {
+      "bib": "8155",
+      "urn": "7045895",
+      "barcode": "A3629071",
+      "first_name": "Clare",
+      "last_name": "Patterson",
+      "name": "Clare Patterson",
+      "club": "Parc Bryn Bach Running Club",
+      "gender": "female",
+      "changes": []
+    },
+    {
       "bib": "9001",
       "urn": "4143324",
       "barcode": "A9463426",
@@ -13351,6 +13494,17 @@
       "changes": [
         "was 9084"
       ]
+    },
+    {
+      "bib": "9109",
+      "urn": "4172454",
+      "barcode": "A7691386",
+      "first_name": "Nicky",
+      "last_name": "Tudor",
+      "name": "Nicky Tudor",
+      "club": "Pont-y-pwl & District Runners",
+      "gender": "male",
+      "changes": []
     }
   ]
 }
