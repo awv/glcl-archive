@@ -8525,5 +8525,15 @@
         "club": "Islwyn RC"
       }
     ]
+  },
+  "55679038147": {
+    "action": "manual_override",
+    "bib": "8060",
+    "fixture": "2026/2027 xc R2",
+    "old_bib": "8060",
+    "old_runner": "Nicola JUKES",
+    "new_runner": "Nicola JUKES",
+    "new_club": "Parc Bryn Bach RC",
+    "reason": "Race 2 Rogerstone: wearing bib #8065 (recorded as #8060 in official results); co-runner Lauren Williams #1098"
   }
 }
