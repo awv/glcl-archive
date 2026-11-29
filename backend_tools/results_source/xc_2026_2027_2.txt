@@ -1,4 +1,208 @@
 # VENUE: Rogerstone
 # DATE: 2026-11-29
 # DISTANCE: 4.5 Miles
-# Status: Confirmed
+# STATUS: Confirmed
+1 5146 Lewis MUNRO 0 M Senior Islwyn Rc 00:30:59 1 1
+2 8031 Huw EVANS 0 M V50 Parc Bryn Bach Rc 00:32:02 2 1
+3 8052 Patrick JARVIS 0 M Senior Parc Bryn Bach Rc 00:32:40 3 2
+4 8109 Martin THOMAS 0 M V35 Parc Bryn Bach Rc 00:32:55 4 1
+5 2017 James BLORE 0 M V35 Chepstow Harriers 00:33:24 5 2
+6 2010 Tim BATCHELOR 0 M V40 Chepstow Harriers 00:33:27 6 1
+7 8112 Paul WHITE 0 M V45 Parc Bryn Bach Rc 00:33:36 7 1
+8 9035 Adam GREY 0 M Senior Pont-Y-Pwl & District Runners 00:33:39 8 3
+9 2062 Mark GILLETT 0 M V40 Chepstow Harriers 00:33:54 9 2
+10 9094 Ricci WATTS 0 M V35 Pont-Y-Pwl & District Runners 00:34:17 10 3
+11 8058 Sam JONES 0 M V40 Parc Bryn Bach Rc 00:34:17 11 3
+12 6173 Jed WHERLOCK 0 M Senior Lliswerry Runners 00:34:29 12 4
+13 6023 Eddie CAMPBELL-ADAMS 0 M V50 Lliswerry Runners 00:34:40 13 2
+14 8099 Adam ROBERTS 0 M V35 Parc Bryn Bach Rc 00:34:53 14 4
+15 8134 Lee AHERNE 0 M V60 Parc Bryn Bach Rc 00:35:07 15 1
+16 6032 Dave CLEERE 0 M V35 Lliswerry Runners 00:35:13 16 5
+17 2104 Paul MURRIN 0 M V50 Chepstow Harriers 00:35:18 17 3
+18 7025 Ben SAUNDERS 0 M V40 Spirit Of Monmouth Rc 00:35:21 18 4
+19 9088 Joseph WALBYOFF 0 M Senior Pont-Y-Pwl & District Runners 00:35:23 19 5
+20 7014 Tom CHINNICK 0 M V40 Spirit Of Monmouth Rc 00:35:24 20 5
+21 4103 Shaun STYLES 0 M Senior Griffithstown Harriers 00:35:34 21 6
+22 3526 Ben TYRRELL 0 M Senior Caldicot Rc 00:35:37 22 7
+23 2157 Peter WARD 0 M V55 Chepstow Harriers 00:35:40 23 1
+24 6201 Jason HANSON 0 M V35 Lliswerry Runners 00:35:59 24 6
+25 6138 Jack ROWLAND 0 M V35 Lliswerry Runners 00:36:05 25 7
+26 8110 Connor THURSTON 0 M Senior Parc Bryn Bach Rc 00:36:18 26 8
+27 9039 William HARVEY 0 M Senior Pont-Y-Pwl & District Runners 00:36:22 27 9
+28 3508 Matthew POTTENGER 0 M V40 Caldicot Rc 00:36:31 28 6
+29 3027 Kyle HARVEY 0 M V35 Fairwater Runners 00:36:32 29 8
+30 2020 Douglas BRIGGS 0 M V55 Chepstow Harriers 00:36:42 30 2
+31 6092 Martin JOHNS 0 M V35 Lliswerry Runners 00:36:46 31 9
+32 3501 Harry WOODWARD 0 M Senior Caldicot Rc 00:36:53 32 10
+33 2080 Andy HUGHES 0 M V50 Chepstow Harriers 00:36:57 33 4
+34 2034 Steffan COLE 0 M V40 Chepstow Harriers 00:37:00 34 7
+35 6197 Laura CAMERON 0 F V35 Lliswerry Runners 00:37:11 1 1
+36 8144 Ethan SAYCE 0 M Senior Parc Bryn Bach Rc 00:37:25 35 11
+37 8081 Clare PATTERSON 0 F V45 Parc Bryn Bach Rc 00:37:37 2 1
+38 8047 Kani HINSHELWOOD 0 F Senior Parc Bryn Bach Rc 00:37:40 3 1
+39 2043 Stephen DILLEY 0 M V45 Chepstow Harriers 00:37:46 36 2
+40 2072 Kevin HARFORD 0 M V45 Chepstow Harriers 00:37:47 37 3
+41 6169 Emma WOOKEY 0 F Senior Lliswerry Runners 00:38:00 4 2
+42 1018 Lloyd DOWDEN 0 M V35 Caerleon Running Club 00:38:03 38 10
+43 8145 Andrew JONES 0 M V55 Parc Bryn Bach Rc 00:38:05 39 3
+44 9042 Mark HOBBS 0 M V35 Pont-Y-Pwl & District Runners 00:38:06 40 11
+45 7037 Matthew VISSER 0 M Senior Spirit Of Monmouth Rc 00:38:18 41 12
+46 7058 Katie ADAMS 0 F V45 Spirit Of Monmouth Rc 00:38:19 5 2
+47 2027 Jonathan CARTER 0 M V55 Chepstow Harriers 00:38:31 42 4
+48 3525 Alex BARNSTON 0 M Senior Caldicot Rc 00:38:34 43 13
+49 5016 Kimberley EVANS 0 F V35 Islwyn Rc 00:38:37 6 2
+50 6030 Sandra CHIPPER 0 F V50 Lliswerry Runners 00:38:48 7 1
+51 2060 Ian GAWINOWSKI 0 M V50 Chepstow Harriers 00:38:48 44 5
+52 5181 Stephen EDWARDS 0 M V50 Islwyn Rc 00:38:49 45 6
+53 6019 Paul BRUTON 0 M V50 Lliswerry Runners 00:38:51 46 7
+54 5182 Steve PONTIN 0 M V45 Islwyn Rc 00:38:59 47 4
+55 4108 Nicky TUDOR 0 M V40 Griffithstown Harriers 00:39:05 48 8
+56 5168 Neil THORPE 0 M V50 Islwyn Rc 00:39:27 49 8
+57 5136 Steven LANE 0 M V50 Islwyn Rc 00:39:42 50 9
+58 7050 Vicky ROBERTS 0 F V35 Spirit Of Monmouth Rc 00:39:46 8 3
+59 1090 Matt TURNER 0 M V50 Caerleon Running Club 00:40:09 51 10
+60 6124 Chris O'BRIEN 0 M V50 Lliswerry Runners 00:40:18 52 11
+61 5143 Lee MILLS 0 M V50 Islwyn Rc 00:40:21 53 12
+62 8064 Jason LEWIS 0 M V40 Parc Bryn Bach Rc 00:40:21 54 9
+63 9069 Ben POWELL 0 M V45 Pont-Y-Pwl & District Runners 00:40:22 55 5
+64 2102 Niki MORGAN 0 F V55 Chepstow Harriers 00:40:32 9 1
+65 5170 Russ WAREHAM 0 M V50 Islwyn Rc 00:40:38 56 13
+66 8148 Sean SANDERS 0 M V55 Parc Bryn Bach Rc 00:40:42 57 5
+67 1064 Anelu PIRVU 0 M V35 Caerleon Running Club 00:40:45 58 12
+68 6081 Victoria HOBBS 0 F V40 Lliswerry Runners 00:40:46 10 1
+69 8056 Beth JONES 0 F Senior Parc Bryn Bach Rc 00:40:52 11 3
+70 1080 Lee SMITH 0 M V60 Caerleon Running Club 00:40:53 59 2
+71 6113 Spencer LEWIS 0 M V40 Lliswerry Runners 00:40:54 60 10
+72 2014 Sarah BELL 0 F V45 Chepstow Harriers 00:40:55 12 3
+73 9017 Sean CLARKE 0 M V35 Pont-Y-Pwl & District Runners 00:41:01 61 13
+74 7020 Lee DAVIES 0 M V45 Spirit Of Monmouth Rc 00:41:07 62 6
+75 3020 Keith GREY 0 M V65 Fairwater Runners 00:41:15 63 1
+76 9030 Lubica FORD 0 F V40 Pont-Y-Pwl & District Runners 00:41:24 13 2
+77 3033 Leon GLEED 0 M Senior Fairwater Runners 00:41:29 64 14
+78 2155 Paul AUSTIN 0 M V50 Chepstow Harriers 00:41:48 65 14
+79 7003 Liberty BARLOW 0 F Senior Spirit Of Monmouth Rc 00:42:01 14 4
+80 5199 Andrew CATLEY 0 M V55 Islwyn Rc 00:42:19 66 6
+81 4019 Marc CROSS 0 M V40 Griffithstown Harriers 00:42:23 67 11
+82 8060 Nicola JUKES 0 F V55 Parc Bryn Bach Rc 00:42:24 15 2
+83 1098 Lauren WILLIAMS 0 F V40 Caerleon Running Club 00:42:38 16 3
+84 7005 Martin BLAKEBROUGH 0 M V60 Spirit Of Monmouth Rc 00:42:42 68 3
+85 9014 Natalie BURCHELL 0 F V35 Pont-Y-Pwl & District Runners 00:42:44 17 4
+86 3035 James KING 0 M V50 Fairwater Runners 00:42:45 69 15
+87 1073 Liz RICHARDS 0 F V60 Caerleon Running Club 00:42:57 18 1
+88 5112 Dai HAMM 0 M V55 Islwyn Rc 00:42:58 70 7
+89 5156 Neil PROFIT 0 M V45 Islwyn Rc 00:43:00 71 7
+90 6078 Lainy HECKLEY 0 F V40 Lliswerry Runners 00:43:10 19 4
+91 5075 Kim WEHDEN 0 M V60 Islwyn Rc 00:43:15 72 4
+92 2093 Hannah LIDGETT 0 F Senior Chepstow Harriers 00:43:15 20 5
+93 6085 Julian HOWE 0 M V55 Lliswerry Runners 00:43:33 73 8
+94 2086 Matthew LAWSON 0 M V55 Chepstow Harriers 00:43:38 74 9
+95 1040 Clare JEFFRIES 0 F V45 Caerleon Running Club 00:43:38 21 4
+96 4131 Darren WINNEL 0 M V45 Griffithstown Harriers 00:43:46 75 8
+97 8080 Olivia PARKIN 0 F Senior Parc Bryn Bach Rc 00:43:52 22 6
+98 6026 Daniel CHAMBERS 0 M V40 Lliswerry Runners 00:44:02 76 12
+99 4045 Kieron HEARNE 0 M V40 Griffithstown Harriers 00:44:06 77 13
+100 8069 Ian LINE 0 M V55 Parc Bryn Bach Rc 00:44:12 78 10
+101 3515 Peter CARTWRIGHT 0 M V35 Caldicot Rc 00:44:24 79 14
+102 2054 Barry EVANS 0 M V55 Chepstow Harriers 00:44:28 80 11
+103 4044 Charlotte HEALY 0 F V40 Griffithstown Harriers 00:44:33 23 5
+104 4021 Keith DAVIES 0 M V60 Griffithstown Harriers 00:44:36 81 5
+105 3529 George RAYMENT 0 M V35 Caldicot Rc 00:44:43 82 15
+106 6072 Christopher GUY 0 M V50 Lliswerry Runners 00:45:13 83 16
+107 3005 Michael BARNES 0 M V40 Fairwater Runners 00:45:14 84 14
+108 5115 Alex HAY 0 M V40 Islwyn Rc 00:45:17 85 15
+109 3050 Leonie ROBERTS 0 F V50 Fairwater Runners 00:45:20 24 2
+110 5195 Zoe PARHAM 0 F V45 Islwyn Rc 00:45:21 25 5
+111 3049 Mark PROSSER 0 M V50 Fairwater Runners 00:45:23 86 17
+112 2103 Jan MORRIS 0 F V55 Chepstow Harriers 00:45:31 26 3
+113 1067 Jason PRITCHARD 0 M V50 Caerleon Running Club 00:45:41 87 18
+114 8041 Vincent GREGORY 0 M V35 Parc Bryn Bach Rc 00:45:47 88 16
+115 3002 Emma BAGLEY 0 F V50 Fairwater Runners 00:45:56 27 3
+116 2016 Rob BEVES 0 M V60 Chepstow Harriers 00:46:03 89 6
+117 1096 Mark WALSH 0 M V65 Caerleon Running Club 00:46:07 90 2
+118 3001 Phillip ALLSOPP 0 M V65 Fairwater Runners 00:46:23 91 3
+119 4025 Andrew DICKENS 0 M V55 Griffithstown Harriers 00:46:31 92 12
+120 1086 Abbie THOMAS 0 F V35 Caerleon Running Club 00:46:34 28 5
+121 8123 Roxy ZYM 0 F V35 Parc Bryn Bach Rc 00:46:40 29 6
+122 4113 Peter WELBIRG 0 M V70 Griffithstown Harriers 00:46:42 93 1
+123 9105 Emma PRICE-STEPHENS 0 F V40 Pont-y-pwl & District Runners 00:46:55 30 6
+124 5100 Mark DUDDRIDGE 0 M V45 Islwyn Rc 00:47:17 94 9
+125 3046 Stephen MORGAN 0 M V50 Fairwater Runners 00:47:19 95 19
+126 6098 Richard JONES 0 M Senior Lliswerry Runners 00:47:20 96 15
+127 4023 Steve DAVIES 0 M V65 Griffithstown Harriers 00:47:23 97 4
+128 7036 Mike VISSER 0 M V60 Spirit Of Monmouth Rc 00:47:28 98 7
+129 3024 Adrian GWILLIAM 0 M V60 Fairwater Runners 00:47:38 99 8
+130 5051 Melissa MORGAN 0 F V40 Islwyn Rc 00:47:49 31 7
+131 9009 Marisa BENJAMIN 0 F V40 Pont-Y-Pwl & District Runners 00:48:16 32 8
+132 6158 David WEBSTER 0 M V60 Lliswerry Runners 00:48:18 100 9
+133 7015 Andy CLIFTON 0 M V50 Spirit Of Monmouth Rc 00:48:19 101 20
+134 4112 Paul WATKINS 0 M V60 Griffithstown Harriers 00:48:23 102 10
+135 2039 Charles CRUNDWELL 0 M V55 Chepstow Harriers 00:48:31 103 13
+136 2064 Neil GRANT 0 M V75 Chepstow Harriers 00:48:58 104 1
+137 9032 Michelle GOOCH 0 F V55 Pont-Y-Pwl & District Runners 00:49:03 33 4
+138 6099 Christopher JONES 0 M V65 Lliswerry Runners 00:49:09 105 5
+139 2089 Vanessa LAWSON 0 F V55 Chepstow Harriers 00:49:17 34 5
+140 6009 Edward BENTLEY 0 M V45 Lliswerry Runners 00:49:23 106 10
+141 2041 Bridget DAVIES 0 F V55 Chepstow Harriers 00:49:36 35 6
+142 4007 Kevin BETTS 0 M V60 Griffithstown Harriers 00:49:58 107 11
+143 5012 Rebecca DAVIES 0 F V35 Islwyn Rc 00:49:58 36 7
+144 2146 Cheryl DEHARENG 0 F V50 Chepstow Harriers 00:50:01 37 4
+145 2125 Wendy SHARPE-NASH 0 F V60 Chepstow Harriers 00:50:07 38 2
+146 6007 Andy BARRY 0 M V60 Lliswerry Runners 00:50:10 108 12
+147 6049 Paul DAY 0 M V75 Lliswerry Runners 00:50:15 109 2
+148 7018 Jeremy CREASEY 0 M V55 Spirit Of Monmouth Rc 00:50:23 110 14
+149 3031 Martyn JENKINS 0 M V65 Fairwater Runners 00:50:42 111 6
+150 3008 Meghan BRICKLEY 0 F Senior Fairwater Runners 00:50:51 39 7
+151 3506 Niamh GRIFFITHS-JONES 0 F Senior Caldicot Rc 00:50:55 40 8
+152 1046 Gulesh KUMAR 0 M Senior Caerleon Running Club 00:51:21 112 16
+153 3003 Andy BAKER 0 M V50 Fairwater Runners 00:51:22 113 21
+154 5014 Charlotte DAVIS 0 F V45 Islwyn Rc 00:51:31 41 6
+155 1077 Katy SHOESMITH 0 F V40 Caerleon Running Club 00:51:35 42 9
+156 9013 Nicola BRUNNOCK 0 F V60 Pont-Y-Pwl & District Runners 00:51:35 43 3
+157 1078 Elizabeth SIMS 0 F V60 Caerleon Running Club 00:52:00 44 4
+158 3527 Alex PHILLIPS 0 M V45 Caldicot Rc 00:52:10 114 11
+159 3061 Elizabeth WALSH 0 F V50 Fairwater Runners 00:52:19 45 5
+160 4101 Andrew SPENCER 0 M V60 Griffithstown Harriers 00:52:44 115 13
+161 2150 Berna CANTWELL 0 F V60 Chepstow Harriers 00:53:03 46 5
+162 1007 Michelle CLABON 0 F V60 Caerleon Running Club 00:53:09 47 6
+163 1066 Mark POTTER 0 M V45 Caerleon Running Club 00:53:13 116 12
+164 3055 Ian SMITH 0 M V50 Fairwater Runners 00:53:24 117 22
+165 2116 Brett REGULSKI 0 M V65 Chepstow Harriers 00:53:37 118 7
+166 9033 Paul GRAINGER JONES 0 M V50 Pont-Y-Pwl & District Runners 00:53:42 119 23
+167 8085 Daniel PEARCE 0 M V50 Parc Bryn Bach Rc 00:53:43 120 24
+168 3516 Sue PUNT 0 F V45 Caldicot Rc 00:53:45 48 7
+169 2068 Paul GRIFFITHS 0 M V75 Chepstow Harriers 00:53:51 121 3
+170 2095 Barbara MADDISON 0 F V65 Chepstow Harriers 00:54:02 49 1
+171 4075 Mikiko MINTY 0 F V50 Griffithstown Harriers 00:54:06 50 6
+172 3512 Stephen WOODWARD 0 M V55 Caldicot Rc 00:54:11 122 15
+173 2051 Stuart DUNCAN 0 M V65 Chepstow Harriers 00:54:29 123 8
+174 5094 Keith DAVIES 0 M V65 Islwyn Rc 00:54:55 124 9
+175 3051 Julie ROCHE 0 F V55 Fairwater Runners 00:54:59 51 7
+176 3523 Chloe BUTTERY 0 F Senior Caldicot Rc 00:55:28 52 9
+177 3075 Ken EVELEIGH 0 M V65 Fairwater Runners 00:55:34 125 10
+178 3521 Jessica LEE 0 F V45 Caldicot Rc 00:55:41 53 8
+179 2032 John COBBE 0 M V65 Chepstow Harriers 00:55:50 126 11
+180 4074 Michael MINTY 0 M V45 Griffithstown Harriers 00:56:18 127 13
+181 2112 Stephen OWEN 0 M V70 Chepstow Harriers 00:56:19 128 2
+182 6042 Martin DAVIES 0 M V65 Lliswerry Runners 00:56:25 129 12
+183 9108 Megan STARK 0 F Senior Pont-Y-Pwl & District Runners 00:57:06 54 10
+184 2156 Louise PECKHAM 0 F V45 Chepstow Harriers 00:57:10 55 9
+185 3524 Katie FISHPOOL 0 F V40 Caldicot Rc 00:57:18 56 10
+186 3025 Helen GWILLIAM 0 F V55 Fairwater Runners 00:57:36 57 8
+187 3073 Mark FRY 0 M V60 Fairwater Runners 00:57:57 130 14
+188 9076 Mandy ROBINSON 0 F V55 Pont-Y-Pwl & District Runners 00:58:07 58 9
+189 4041 Paul HANCOX 0 M V65 Griffithstown Harriers 00:58:19 131 13
+190 3012 Cerris DAWE 0 F V45 Fairwater Runners 00:58:25 59 10
+191 3503 Karen LLOYD-ROGERS 0 F V50 Caldicot Rc 00:58:27 60 7
+192 4098 Erika SKIVINGTON 0 F V45 Griffithstown Harriers 00:58:55 61 11
+193 6194 Ken GOODGER 0 M V70 Lliswerry Runners 00:59:05 132 3
+194 3528 Sarah GUNN 0 F V40 Caldicot Rc 01:01:53 62 11
+195 3059 Nyree TEMBY 0 F V55 Fairwater Runners 01:01:53 63 10
+196 6045 Dawn DAVIS 0 F V50 Lliswerry Runners 01:03:06 64 8
+197 3080 Sarah Jane KINGSTON 0 F V35 Fairwater Runners 01:04:03 65 8
+198 6159 Susan WEBSTER 0 F V60 Lliswerry Runners 01:04:10 66 7
+199 9036 Eigen HALPIN 0 F V45 Pont-Y-Pwl & District Runners 01:05:12 67 12
+200 3011 Alison DAVIS 0 F V60 Fairwater Runners 01:07:31 68 8
+201 2012 Jane BAYLISS 0 F V70 Chepstow Harriers 01:08:40 69 1
+202 3009 Helen BROWN 0 F V65 Fairwater Runners 01:10:51 70 2
+203 3065 Suzanne WILLIAMS 0 F V60 Fairwater Runners 01:14:05 71 9
+204 2067 Marg GRIFFITHS 0 F V70 Chepstow Harriers 01:16:20 72 2
