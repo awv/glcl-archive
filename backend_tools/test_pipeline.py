@@ -97,6 +97,44 @@ class TestRaceCardsAndStubs(unittest.TestCase):
                 self.assertEqual(im.size, (1200, 630))
 
 
+class TestResultsParsingIntegrity(unittest.TestCase):
+    def test_2026_2027_fixtures_have_no_anomalies(self):
+        results_dir = BASE_DIR / "backend_tools" / "results_source"
+        fixture_files = sorted(results_dir.glob("*_2026_2027_*.txt"))
+        self.assertGreater(len(fixture_files), 0)
+
+        valid_cats = {"Senior", "V35", "V40", "V45", "V50", "V55", "V60", "V65", "V70", "V75", "V80"}
+        for fpath in fixture_files:
+            lines = [
+                l.strip() for l in fpath.read_text(encoding="utf-8").splitlines()
+                if l.strip() and not l.strip().startswith("#")
+            ]
+            if not lines:
+                continue  # Upcoming / unrun fixture
+
+            prev_pos = 0
+            prev_sec = 0
+            seen_bibs = {}
+            for line in lines:
+                parts = line.split()
+                pos = int(parts[0])
+                bib = parts[1]
+                time_str = parts[-3]
+                h, m, s = map(int, time_str.split(":"))
+                sec = h * 3600 + m * 60 + s
+
+                self.assertEqual(pos, prev_pos + 1, f"{fpath.name}: position gap {prev_pos} -> {pos}")
+                self.assertGreaterEqual(sec, prev_sec, f"{fpath.name}: non-monotonic time at pos {pos}")
+                self.assertNotEqual(bib, "0", f"{fpath.name}: unresolved bib=0 at pos {pos}")
+                self.assertNotIn(bib, seen_bibs, f"{fpath.name}: duplicate bib {bib} at pos {pos}")
+                self.assertRegex(line, r"\s[MF]\s+(?:Senior|V\d+)\s", f"{fpath.name}: invalid sex/cat at pos {pos}")
+                self.assertNotIn(" Independent ", line, f"{fpath.name}: unmapped club 'Independent' at pos {pos}")
+
+                seen_bibs[bib] = pos
+                prev_pos = pos
+                prev_sec = sec
+
+
 class TestLocalToolingReadiness(unittest.TestCase):
     def test_tagger_binary_executable(self):
         tagger = BASE_DIR / "backend_tools" / "glcl-tagger"
