@@ -1762,12 +1762,12 @@
     "discipline": "xc",
     "race_number": 2,
     "venue": "Rogerstone",
-    "date": "2026-11-29",
+    "date": "1795965903",
+    "cover_url": "https://live.staticflickr.com/65535/55680862225_e8024b8739_m.jpg",
+    "cover_url_large": "https://live.staticflickr.com/65535/55680862225_e8024b8739_b.jpg",
     "cover_id": "55680862225",
     "cover_server": "65535",
-    "cover_secret": "e8024b8739",
-    "cover_url": "https://live.staticflickr.com/65535/55680862225_e8024b8739_m.jpg",
-    "cover_url_large": "https://live.staticflickr.com/65535/55680862225_e8024b8739_b.jpg"
+    "cover_secret": "e8024b8739"
   },
   "2026_2027_xc_2": {
     "album_id": "72177720336970606",
@@ -1777,12 +1777,12 @@
     "discipline": "xc",
     "race_number": 2,
     "venue": "Rogerstone",
-    "date": "2026-11-29",
+    "date": "1795965903",
+    "cover_url": "https://live.staticflickr.com/65535/55680862225_e8024b8739_m.jpg",
+    "cover_url_large": "https://live.staticflickr.com/65535/55680862225_e8024b8739_b.jpg",
     "cover_id": "55680862225",
     "cover_server": "65535",
-    "cover_secret": "e8024b8739",
-    "cover_url": "https://live.staticflickr.com/65535/55680862225_e8024b8739_m.jpg",
-    "cover_url_large": "https://live.staticflickr.com/65535/55680862225_e8024b8739_b.jpg"
+    "cover_secret": "e8024b8739"
   },
   "2026/2027_xc_2": {
     "album_id": "72177720336970606",
@@ -1792,11 +1792,6 @@
     "discipline": "xc",
     "race_number": 2,
     "venue": "Rogerstone",
-    "date": "2026-11-29",
-    "cover_id": "55680862225",
-    "cover_server": "65535",
-    "cover_secret": "e8024b8739",
-    "cover_url": "https://live.staticflickr.com/65535/55680862225_e8024b8739_m.jpg",
-    "cover_url_large": "https://live.staticflickr.com/65535/55680862225_e8024b8739_b.jpg"
+    "date": "2026-11-29"
   }
 }

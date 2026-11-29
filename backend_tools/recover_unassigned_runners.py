@@ -76,7 +76,7 @@ def load_fixture_data(album_id):
     finishers = [r for r in all_results if r.get("season") == season and r.get("discipline") == discipline and r.get("race_number") == race_number]
     return info, finishers
 
-def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, max_unassigned=0):
+def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, max_unassigned=0, include_tagged=False):
     album_id = str(album_id)
     info, finishers = load_fixture_data(album_id)
     season = info.get("season")
@@ -118,15 +118,16 @@ def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, 
     print(f"Initial Finishers Covered: {init_cov_count} / {total_finishers} ({init_cov_pct:.1f}%)")
     print(f"Finishers Missing Before:  {len(missing_before)}")
 
-    # Identify unassigned photos
+    # Identify target photos (unassigned, or all album photos if include_tagged=True)
     unassigned_entries = []
     for pid, p in photo_tags.items():
         if str(p.get("album_id")) == album_id:
             has_runner = bool(p.get("name") or (p.get("runners") and len(p.get("runners")) > 0))
-            if not has_runner:
+            if include_tagged or not has_runner:
                 unassigned_entries.append((pid, p))
 
-    print(f"Total Unassigned Photos to Re-Analyze: {len(unassigned_entries)}")
+    label = "Album Photos (including tagged group shots)" if include_tagged else "Unassigned Photos"
+    print(f"Total {label} to Re-Analyze: {len(unassigned_entries)}")
     if max_unassigned and max_unassigned > 0:
         unassigned_entries = unassigned_entries[:max_unassigned]
         print(f"Limited to first {len(unassigned_entries)} unassigned photos.")
@@ -152,21 +153,24 @@ def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, 
         temp_dir.mkdir(parents=True, exist_ok=True)
 
         def dl_task(item):
+            import time
             pid, p = item
-            url = p.get("url_l") or p.get("url_m")
-            if not url:
+            urls = [u for u in [p.get("url_k"), p.get("url_h"), p.get("url_l"), p.get("url_m")] if u]
+            if not urls:
                 return None
             target_path = temp_dir / f"photo_{pid}.jpg"
-            for _ in range(2):
+            for u in urls:
                 try:
-                    urllib.request.urlretrieve(url, target_path)
+                    urllib.request.urlretrieve(u, target_path)
                     return (pid, target_path)
-                except Exception:
-                    pass
+                except Exception as e:
+                    if "429" in str(e):
+                        time.sleep(0.35)
+                    continue
             return None
 
         downloaded_items = []
-        with ThreadPoolExecutor(max_workers=10) as executor:
+        with ThreadPoolExecutor(max_workers=4) as executor:
             futures = [executor.submit(dl_task, item) for item in batch]
             for f in as_completed(futures):
                 res = f.result()
@@ -229,23 +233,30 @@ def recover_album(album_id, min_sharpness=140.0, min_conf=0.50, batch_size=250, 
                         })
 
             if valid_runners:
-                primary = valid_runners[0]
                 entry = photo_dict[pid]
+                existing_runners = list(entry.get("runners") or [])
+                existing_bibs = {str(r.get("bib", "")).strip() for r in existing_runners}
+                added_runners = [vr for vr in valid_runners if vr["bib"] not in existing_bibs]
+                if not added_runners:
+                    continue
+
+                merged_runners = existing_runners + added_runners
+                primary = merged_runners[0]
                 entry["bib"] = primary["bib"]
                 entry["name"] = primary["name"]
                 entry["club"] = primary["club"]
-                entry["runners"] = valid_runners
-                entry["sharpness"] = sharpness
+                entry["runners"] = merged_runners
+                entry["sharpness"] = max(float(entry.get("sharpness") or 0.0), sharpness)
                 photo_tags[pid] = entry
                 batch_new_tags += 1
                 newly_tagged_photos += 1
 
-                for vr in valid_runners:
+                for vr in added_runners:
                     fn_lower = vr["name"].strip().lower()
                     if fn_lower not in initial_matched_finishers:
                         newly_covered_finishers.add(vr["name"])
 
-                r_str = ", ".join([f"Bib #{r['bib']} ({r['name']})" for r in valid_runners])
+                r_str = ", ".join([f"Bib #{r['bib']} ({r['name']})" for r in added_runners])
                 print(f"  ✨ RECOVERED photo {pid} → {r_str} [Sharpness: {sharpness}]")
 
         shutil.rmtree(temp_dir, ignore_errors=True)
@@ -301,6 +312,7 @@ def main():
     parser.add_argument("--min-conf", type=float, default=0.50, help="Minimum OCR confidence (default 0.50)")
     parser.add_argument("--batch-size", type=int, default=250, help="Batch size (default 250)")
     parser.add_argument("--limit", type=int, default=0, help="Limit number of unassigned photos to scan (0 = all)")
+    parser.add_argument("--include-tagged", action="store_true", help="Also rescan already-tagged photos to recover missed co-runners")
     args = parser.parse_args()
 
     recover_album(
@@ -308,7 +320,8 @@ def main():
         min_sharpness=args.min_sharpness,
         min_conf=args.min_conf,
         batch_size=args.batch_size,
-        max_unassigned=args.limit
+        max_unassigned=args.limit,
+        include_tagged=args.include_tagged
     )
 
 if __name__ == "__main__":

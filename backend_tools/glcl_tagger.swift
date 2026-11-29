@@ -503,6 +503,94 @@ func scanPhoto(
     let handler = VNImageRequestHandler(cgImage: cgImage, options: [:])
     try? handler.perform([textRequest])
     try? handler.perform([faceRequest, humanRequest])
+
+    // Person-Crop Zoom OCR Pass:
+    // For any detected person (or face) that didn't yield an active-season bib in the full-frame pass,
+    // crop their torso region and re-run Vision OCR at full local resolution to catch co-runners & distant bibs.
+    let imgW = CGFloat(cgImage.width)
+    let imgH = CGFloat(cgImage.height)
+    let bibRegex = try? NSRegularExpression(pattern: "\\b\\d{1,7}\\b")
+
+    func boxAlreadyHasMatchedBib(_ box: CGRect) -> Bool {
+        let expanded = box.insetBy(dx: -box.width * 0.15, dy: -box.height * 0.20)
+        for token in detectedTokens {
+            let tMid = CGPoint(x: token.bbox.midX, y: token.bbox.midY)
+            guard expanded.contains(tMid) else { continue }
+            let nsStr = token.text as NSString
+            let matches = bibRegex?.matches(in: token.text, range: NSRange(location: 0, length: nsStr.length)) ?? []
+            for m in matches {
+                let numStr = nsStr.substring(with: m.range)
+                if !activeBibMap.isEmpty {
+                    if activeBibMap[numStr] != nil && token.conf >= minConfidence {
+                        return true
+                    }
+                } else if numStr.count >= 2 && token.conf >= minConfidence {
+                    return true
+                }
+            }
+        }
+        return false
+    }
+
+    var cropRegions: [CGRect] = []
+    for human in humanObservations {
+        let hBox = human.boundingBox
+        if boxAlreadyHasMatchedBib(hBox) { continue }
+        let minX = max(0.0, hBox.origin.x - hBox.width * 0.15)
+        let maxX = min(1.0, hBox.origin.x + hBox.width * 1.15)
+        let minY = max(0.0, hBox.origin.y - hBox.height * 0.30)
+        let maxY = min(1.0, hBox.origin.y + hBox.height * 1.05)
+        if maxX > minX && maxY > minY {
+            cropRegions.append(CGRect(x: minX, y: minY, width: maxX - minX, height: maxY - minY))
+        }
+    }
+
+    // Also synthesize torso crops for faces not covered by a human observation
+    for face in faceObservations {
+        let fMid = CGPoint(x: face.boundingBox.midX, y: face.boundingBox.midY)
+        let coveredByHuman = humanObservations.contains { $0.boundingBox.insetBy(dx: -0.04, dy: -0.04).contains(fMid) }
+        if coveredByHuman { continue }
+        let fw = face.boundingBox.width
+        let fh = face.boundingBox.height
+        let minX = max(0.0, fMid.x - fw * 2.0)
+        let maxX = min(1.0, fMid.x + fw * 2.0)
+        let minY = max(0.0, face.boundingBox.origin.y - fh * 4.5)
+        let maxY = min(1.0, face.boundingBox.origin.y + fh * 0.5)
+        let synthBox = CGRect(x: minX, y: minY, width: maxX - minX, height: maxY - minY)
+        if !boxAlreadyHasMatchedBib(synthBox) && synthBox.width > 0.02 && synthBox.height > 0.02 {
+            cropRegions.append(synthBox)
+        }
+    }
+
+    for cropNorm in cropRegions {
+        let px = floor(cropNorm.origin.x * imgW)
+        let py = floor((1.0 - (cropNorm.origin.y + cropNorm.height)) * imgH)
+        let pw = floor(cropNorm.width * imgW)
+        let ph = floor(cropNorm.height * imgH)
+        guard pw >= 24, ph >= 24,
+              let croppedCG = cgImage.cropping(to: CGRect(x: px, y: py, width: pw, height: ph)) else {
+            continue
+        }
+        let cropTextReq = VNRecognizeTextRequest { req, _ in
+            guard let observations = req.results as? [VNRecognizedTextObservation] else { return }
+            for obs in observations {
+                if let top = obs.topCandidates(1).first {
+                    let fullBox = CGRect(
+                        x: cropNorm.origin.x + obs.boundingBox.origin.x * cropNorm.width,
+                        y: cropNorm.origin.y + obs.boundingBox.origin.y * cropNorm.height,
+                        width: obs.boundingBox.width * cropNorm.width,
+                        height: obs.boundingBox.height * cropNorm.height
+                    )
+                    detectedTokens.append((top.string, top.confidence, fullBox))
+                }
+            }
+        }
+        cropTextReq.revision = VNRecognizeTextRequestRevision2
+        cropTextReq.recognitionLevel = .accurate
+        cropTextReq.usesLanguageCorrection = false
+        let cropHandler = VNImageRequestHandler(cgImage: croppedCG, options: [:])
+        try? cropHandler.perform([cropTextReq])
+    }
     
     var rawCandidates: [RunnerMatch] = []
     
