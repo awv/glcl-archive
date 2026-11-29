@@ -268,6 +268,9 @@ def generate_all_cards(limit=None, runner_filter=None):
         with open(ATHLETE_PHOTOS_PATH, "r", encoding="utf-8") as f:
             photos_db = json.load(f)
 
+    from collections import Counter
+    name_slug_counts = Counter(r["nameSlug"] for r in runners)
+
     if runner_filter:
         runners = [r for r in runners if runner_filter.lower() in r["displayName"].lower()]
 
@@ -341,12 +344,18 @@ def generate_all_cards(limit=None, runner_filter=None):
 
     def process_task(task):
         r_data, p_url, c_rgb, n_slug, cl_slug = task
-        out_p = CARDS_DIR / f"{n_slug}.jpg"
-        render_strava_card(r_data, p_url, club_color_rgb=c_rgb, output_path=out_p)
-        if cl_slug:
+        is_namesake = name_slug_counts.get(n_slug, 1) > 1
+        if is_namesake and cl_slug:
             cl_out_p = CARDS_DIR / f"{n_slug}-{cl_slug}.jpg"
-            if cl_out_p != out_p:
-                render_strava_card(r_data, p_url, club_color_rgb=c_rgb, output_path=cl_out_p)
+            render_strava_card(r_data, p_url, club_color_rgb=c_rgb, output_path=cl_out_p)
+        else:
+            out_p = CARDS_DIR / f"{n_slug}.jpg"
+            render_strava_card(r_data, p_url, club_color_rgb=c_rgb, output_path=out_p)
+            # Remove redundant duplicate -club.jpg if it exists for a unique runner
+            if cl_slug:
+                dup_p = CARDS_DIR / f"{n_slug}-{cl_slug}.jpg"
+                if dup_p != out_p and dup_p.exists():
+                    dup_p.unlink()
 
     workers = 12 if len(tasks) > 5 else 1
     with ThreadPoolExecutor(max_workers=workers) as executor:

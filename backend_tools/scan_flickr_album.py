@@ -205,10 +205,19 @@ def scan_album(album_id, season="2026/2027", limit=30, index_file=INDEX_FILE, mi
         shutil.rmtree(temp_dir)
     temp_dir.mkdir(parents=True, exist_ok=True)
 
+    scanned_ids_file = Path("backend_tools/scanned_unassigned_ids.json")
+    scanned_unassigned = set()
+    if scanned_ids_file.exists():
+        try:
+            with open(scanned_ids_file, "r") as suf:
+                scanned_unassigned = set(json.load(suf))
+        except Exception:
+            pass
+
     to_download = []
     for p in photos:
         pid = str(p["id"])
-        if force or pid not in existing_index:
+        if force or (pid not in existing_index and pid not in scanned_unassigned):
             to_download.append(p)
 
     print(f"Photos to analyze: {len(to_download)} (Already indexed: {len(photos) - len(to_download)})\n")

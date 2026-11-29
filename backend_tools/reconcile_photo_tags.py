@@ -290,10 +290,30 @@ def reconcile(photo_tags, id_to_fixture, fixture_results, overrides=None, apply_
         else:
             print(f"  ℹ️ Preserved existing master backup at {BACKUP_FILE}")
 
-        # 2. Save updated index
+        # 2. Save compact tagged-only index (keeps photo_tags.json well under GitHub's 50MB/100MB limits)
+        #    and persist scanned unassigned IDs in backend_tools/scanned_unassigned_ids.json
+        scanned_ids_file = Path("backend_tools/scanned_unassigned_ids.json")
+        existing_unassigned = set()
+        if scanned_ids_file.exists():
+            try:
+                with open(scanned_ids_file, "r") as suf:
+                    existing_unassigned = set(json.load(suf))
+            except Exception:
+                pass
+
+        tagged_only = {}
+        for pid, p in updated_tags.items():
+            if p.get("runners") or p.get("name") or p.get("bib"):
+                tagged_only[pid] = p
+                existing_unassigned.discard(pid)
+            else:
+                existing_unassigned.add(pid)
+
         with open(PHOTO_TAGS_FILE, "w") as f:
-            json.dump(updated_tags, f, indent=2)
-        print(f"  ✅ Saved {len(updated_tags)} reconciled tags to {PHOTO_TAGS_FILE}")
+            json.dump(tagged_only, f, separators=(",", ":"))
+        with open(scanned_ids_file, "w") as suf:
+            json.dump(sorted(existing_unassigned), suf, separators=(",", ":"))
+        print(f"  ✅ Saved {len(tagged_only)} tagged photos (compact) to {PHOTO_TAGS_FILE} and {len(existing_unassigned)} scanned IDs to {scanned_ids_file}")
 
         # 3. Save corrections log
         with open(CORRECTIONS_FILE, "w") as f:
