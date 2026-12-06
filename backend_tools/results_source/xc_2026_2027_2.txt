@@ -57,7 +57,7 @@
 52 5181 Stephen EDWARDS 0 M V50 Islwyn Rc 00:38:49 45 6
 53 6019 Paul BRUTON 0 M V50 Lliswerry Runners 00:38:51 46 7
 54 5182 Steve PONTIN 0 M V45 Islwyn Rc 00:38:59 47 4
-55 4108 Nicky TUDOR 0 M V40 Griffithstown Harriers 00:39:05 48 8
+55 4108 Nicky TUDOR 0 M V40 Pont-Y-Pwl & District Runners 00:39:05 48 8
 56 5168 Neil THORPE 0 M V50 Islwyn Rc 00:39:27 49 8
 57 5136 Steven LANE 0 M V50 Islwyn Rc 00:39:42 50 9
 58 7050 Vicky ROBERTS 0 F V35 Spirit Of Monmouth Rc 00:39:46 8 3
@@ -95,7 +95,7 @@
 90 6078 Lainy HECKLEY 0 F V40 Lliswerry Runners 00:43:10 19 4
 91 5075 Kim WEHDEN 0 M V60 Islwyn Rc 00:43:15 72 4
 92 2093 Hannah LIDGETT 0 F Senior Chepstow Harriers 00:43:15 20 5
-93 6085 Julian HOWE 0 M V55 Lliswerry Runners 00:43:33 73 8
+93 6085 Julian HOWE 0 M V55 Spirit Of Monmouth Rc 00:43:33 73 8
 94 2086 Matthew LAWSON 0 M V55 Chepstow Harriers 00:43:38 74 9
 95 1040 Clare JEFFRIES 0 F V45 Caerleon Running Club 00:43:38 21 4
 96 4131 Darren WINNEL 0 M V45 Griffithstown Harriers 00:43:46 75 8
