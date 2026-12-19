@@ -1,5 +1,5 @@
 # VENUE: Cwmbran
-# DATE: 2026-30-06
+# DATE: 2026-06-30
 # DISTANCE: 5.40 Miles
 # STATUS: Confirmed
 1 8073 Phillip MATTHEWS 0 M V45 Parc Bryn Bach Rc 00:27:51 1 1
