@@ -7,7 +7,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://glcl.uk/share/review-2026.html">
     <meta property="og:title" content="2026 Year in Review — GLCL Archive">
-    <meta property="og:description" content="9 races, 857 athletes, 13,313.7 miles, 12 Ever-Present Iron Runners, biggest climbers, closest finishes, and a smiling 2026 photo mosaic.">
+    <meta property="og:description" content="9 races, 857 athletes, 13,313.7 miles, interactive 2026 Wrapped Story Deck, quirky stats, and a smiling 2026 photo mosaic.">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="data.js?v=1795984000000"></script>
     <script src="assets/js/corrections.js?v=1795381000000"></script>
@@ -29,9 +29,24 @@
     <style>
         body { background-color: #030712; }
         .glass-card {
-            background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(3, 7, 18, 0.95));
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.86), rgba(3, 7, 18, 0.96));
             border: 1px solid rgba(51, 65, 85, 0.45);
         }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(10px) scale(0.99); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .slide-enter { animation: slideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        @keyframes drawLine {
+            from { stroke-dashoffset: 1200; }
+            to { stroke-dashoffset: 0; }
+        }
+        .svg-draw {
+            stroke-dasharray: 1200;
+            stroke-dashoffset: 1200;
+            animation: drawLine 1.1s ease-out forwards;
+        }
+        .bar-fill { transition: width 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
     </style>
 </head>
 <body class="text-slate-300 font-sans antialiased flex flex-col min-h-full">
@@ -39,7 +54,7 @@
     <nav id="global-nav" class="border-b border-slate-900 bg-slate-950/80 backdrop-blur sticky top-0 z-50"></nav>
 
     <!-- HERO -->
-    <header class="relative overflow-hidden border-b border-slate-900 bg-slate-950 py-14 md:py-20">
+    <header class="relative overflow-hidden border-b border-slate-900 bg-slate-950 py-12 md:py-16">
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-sky-900/25 via-slate-950 to-slate-950 pointer-events-none"></div>
         <div class="relative max-w-[1400px] mx-auto px-4 space-y-8">
             <div class="max-w-3xl space-y-3">
@@ -52,7 +67,7 @@
                     2026 Year in Review
                 </h1>
                 <p class="text-slate-400 text-base md:text-lg leading-relaxed">
-                    Forget the usual podiums—everyone already knows who won. Here's the story of the <span class="text-slate-200 font-semibold">857 runners</span> who bridged three chapters of Gwent League mud and tarmac in 2026.
+                    Forget the usual podiums—everyone already knows who won. Explore the <span class="text-slate-200 font-semibold">857 runners</span> who bridged three chapters of Gwent League mud and tarmac in 2026, or unlock your own <span class="text-sky-400 font-semibold">4-slide 2026 Wrapped</span> below.
                 </p>
             </div>
 
@@ -76,44 +91,81 @@
                 <div class="glass-card rounded-2xl p-5">
                     <div id="stat-hours" class="text-3xl md:text-4xl font-black text-white font-mono">0</div>
                     <div class="text-[11px] font-mono uppercase tracking-widest text-rose-400 mt-1">Hours on Course</div>
-                    <div class="text-xs text-slate-500 mt-1">Combined chip/gun time</div>
+                    <div class="text-xs text-slate-500 mt-1">Combined finish clock time</div>
                 </div>
             </div>
 
-            <!-- PERSONAL 2026 WRAPPED LOOKUP -->
-            <div class="glass-card rounded-2xl p-6 space-y-4">
-                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+            <!-- PERSONAL 2026 WRAPPED STORY DECK -->
+            <div id="wrapped-section" class="glass-card rounded-2xl p-5 md:p-6 space-y-5 border-sky-500/30">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                     <div>
-                        <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-sky-400">Personalised Recap</span>
-                        <h2 class="text-xl font-black text-slate-100 uppercase tracking-tight">Your 2026 Wrapped</h2>
+                        <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-sky-400">Interactive 4-Slide Story Deck</span>
+                        <h2 class="text-xl md:text-2xl font-black text-slate-100 uppercase tracking-tight">Your 2026 Wrapped</h2>
+                        <p class="text-xs text-slate-400 mt-0.5">Search any 2026 runner to generate their animated recap &amp; downloadable share cards.</p>
                     </div>
                     <div class="relative w-full md:w-96">
                         <input id="wrapped-search" type="text" placeholder="Type your name (e.g. Tim Batchelor)..." autocomplete="off"
-                            class="w-full bg-slate-950 border border-slate-700 text-slate-100 placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-500">
-                        <div id="wrapped-suggestions" class="hidden absolute left-0 right-0 mt-1 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl z-40 max-h-60 overflow-y-auto divide-y divide-slate-800"></div>
+                            class="w-full bg-slate-950 border border-slate-700 text-slate-100 placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-500 shadow-lg">
+                        <div id="wrapped-suggestions" class="hidden absolute left-0 right-0 mt-1 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl z-40 max-h-64 overflow-y-auto divide-y divide-slate-800"></div>
                     </div>
                 </div>
-                <div id="wrapped-result" class="hidden border-t border-slate-800 pt-4"></div>
+
+                <!-- STORY DECK CONTAINER -->
+                <div id="wrapped-deck" class="hidden space-y-4">
+                    <!-- Top progress bars + controls -->
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div id="deck-progress" class="flex-1 grid grid-cols-4 gap-2 min-w-[200px]"></div>
+                        <div class="flex items-center gap-2">
+                            <button id="deck-prev" type="button" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-mono font-bold text-slate-200">← Prev</button>
+                            <button id="deck-next" type="button" class="px-3 py-1.5 rounded-lg bg-brand-500 hover:bg-brand-400 text-xs font-mono font-bold text-white">Next →</button>
+                            <button id="deck-copy-link" type="button" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-mono text-sky-400">Copy Link</button>
+                        </div>
+                    </div>
+
+                    <!-- Active Slide Viewport -->
+                    <div id="deck-stage" class="relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 min-h-[380px]"></div>
+                </div>
             </div>
         </div>
     </header>
 
     <main class="max-w-[1400px] mx-auto px-4 py-12 space-y-14 w-full flex-grow">
 
-        <!-- 1. THE 9-FROM-9 IRON RUNNERS -->
+        <!-- 1. THE 2026 CALENDAR -->
+        <section class="space-y-4">
+            <div class="border-b border-slate-900 pb-3 flex flex-wrap justify-between items-end gap-2">
+                <div>
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-sky-400 uppercase">The 2026 Calendar</span>
+                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">Nine Races Across Three Series</h2>
+                </div>
+                <span class="text-xs font-mono text-slate-500">Turnout &amp; median pace at every fixture</span>
+            </div>
+            <div id="chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- 2. QUIRKY TALKING POINTS -->
+        <section class="space-y-4">
+            <div class="border-b border-slate-900 pb-3">
+                <span class="text-[10px] font-mono font-bold tracking-widest text-amber-400 uppercase">Wait, Really?!</span>
+                <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">2026 Quirky League Facts</h2>
+            </div>
+            <div id="quirky-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+        <!-- 3. PART OF THE FURNITURE CLUB -->
         <section class="space-y-4">
             <div class="border-b border-slate-900 pb-3 flex flex-wrap justify-between items-end gap-2">
                 <div>
                     <span class="text-[10px] font-mono font-bold tracking-widest text-emerald-400 uppercase">100% Attendance</span>
-                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">The 9-from-9 "Iron Runners" Club</h2>
+                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">The "Part of the Furniture" Club</h2>
                 </div>
                 <span id="iron-subtitle" class="text-xs font-mono text-slate-400"></span>
             </div>
-            <p class="text-sm text-slate-400">Every single completed 2026 league race—winter mud, summer road, and autumn XC—without missing a start line.</p>
+            <p class="text-sm text-slate-400">All nine 2026 league races without missing a single start line. Click any runner to open their 2026 Wrapped.</p>
             <div id="iron-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
         </section>
 
-        <!-- 2. BIGGEST CLIMBERS & MUD/TARMAC ALL-ROUNDERS -->
+        <!-- 4. BIGGEST CLIMBERS & MUD/TARMAC ALL-ROUNDERS -->
         <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div class="space-y-4">
                 <div class="border-b border-slate-900 pb-3">
@@ -127,14 +179,14 @@
             <div class="space-y-4">
                 <div class="border-b border-slate-900 pb-3">
                     <span class="text-[10px] font-mono font-bold tracking-widest text-sky-400 uppercase">All-Surface Consistency</span>
-                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">Mud & Tarmac All-Rounders</h2>
+                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">Mud &amp; Tarmac All-Rounders</h2>
                     <p class="text-xs text-slate-400 mt-1">Runners with 2+ XC and 2+ Road races in 2026 whose average field percentile barely budged between surfaces.</p>
                 </div>
                 <div id="allrounders-list" class="space-y-3"></div>
             </div>
         </section>
 
-        <!-- 3. PHOTO FINISHES & FRIENDLY RIVALRIES -->
+        <!-- 5. PHOTO FINISHES & FRIENDLY RIVALRIES -->
         <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div class="space-y-4">
                 <div class="border-b border-slate-900 pb-3 flex justify-between items-end">
@@ -144,63 +196,107 @@
                     </div>
                     <span id="ties-count-badge" class="text-xs font-mono text-rose-400 font-bold"></span>
                 </div>
-                <p class="text-xs text-slate-400">Sample of the closest sprint finishes recorded on the exact same second across 2026.</p>
+                <p class="text-xs text-slate-400">Sample of sprint finishes recorded on the exact same second across 2026.</p>
                 <div id="ties-list" class="space-y-2.5"></div>
             </div>
 
             <div class="space-y-4">
                 <div class="border-b border-slate-900 pb-3">
-                    <span class="text-[10px] font-mono font-bold tracking-widest text-purple-400 uppercase">Always Neck & Neck</span>
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-purple-400 uppercase">Always Neck &amp; Neck</span>
                     <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">Closest 2026 Rivalries</h2>
-                    <p class="text-xs text-slate-400 mt-1">Pairs of runners who raced head-to-head in 4+ races and averaged the tightest time gap all year.</p>
+                    <p class="text-xs text-slate-400 mt-1">Pairs of runners who raced head-to-head in 4+ races and consistently crossed the line just seconds apart.</p>
                 </div>
                 <div id="rivalries-list" class="space-y-2.5"></div>
             </div>
         </section>
 
-        <!-- 4. CLUB MOMENTUM -->
+        <!-- 6. SORTABLE CLUB TURNOUT -->
         <section class="space-y-4">
-            <div class="border-b border-slate-900 pb-3">
-                <span class="text-[10px] font-mono font-bold tracking-widest text-sky-400 uppercase">Club Depth</span>
-                <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">2026 Club Turnout (Road vs XC)</h2>
+            <div class="border-b border-slate-900 pb-3 flex flex-wrap items-end justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-sky-400 uppercase">Club Depth</span>
+                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">2026 Club Turnout (Road vs XC)</h2>
+                </div>
+                <div class="flex gap-2 text-xs font-mono">
+                    <button type="button" data-club-sort="total" class="club-sort-btn px-3 py-1.5 rounded-lg bg-brand-500 text-white font-bold">Total Finishes</button>
+                    <button type="button" data-club-sort="xc" class="club-sort-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">XC Finishes</button>
+                    <button type="button" data-club-sort="iron" class="club-sort-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800">9-for-9ers</button>
+                </div>
             </div>
             <div id="clubs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
         </section>
 
-        <!-- 5. SMILING & FUN PHOTO MOSAIC -->
+        <!-- 7. RANDOM MASONRY PHOTO MOSAIC -->
         <section class="space-y-4">
             <div class="border-b border-slate-900 pb-3 flex flex-wrap justify-between items-end gap-2">
                 <div>
-                    <span class="text-[10px] font-mono font-bold tracking-widest text-emerald-400 uppercase">Smiles Across the Mud & Miles</span>
-                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">2026 Fun & Smiling Photo Mosaic</h2>
+                    <span class="text-[10px] font-mono font-bold tracking-widest text-emerald-400 uppercase">Moments from 2026</span>
+                    <h2 class="text-2xl font-black text-slate-100 uppercase tracking-tight mt-0.5">2026 Random Photo Mosaic</h2>
                 </div>
-                <a href="photos.html" class="text-xs font-mono font-bold text-sky-400 hover:text-sky-300 uppercase">Browse All Race Photos →</a>
+                <div class="flex items-center gap-3">
+                    <button id="shuffle-mosaic-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-mono font-bold text-emerald-400 transition-colors">↻ Shuffle Photos</button>
+                    <a href="photos.html" class="text-xs font-mono font-bold text-sky-400 hover:text-sky-300 uppercase">Browse All →</a>
+                </div>
             </div>
-            <p class="text-sm text-slate-400">A curated mix of genuine smiles and happy moments captured across all five 2026 Flickr albums.</p>
-            <div id="mosaic-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3"></div>
+            <p class="text-sm text-slate-400">A random mix of 2026 race photos across all five albums. Hit <strong>Shuffle Photos</strong> for a fresh batch, or click any shot to open that runner's 2026 Wrapped.</p>
+            <div id="mosaic-grid" class="columns-2 sm:columns-3 md:columns-4 lg:columns-6 gap-3 space-y-3"></div>
         </section>
 
     </main>
 
+    <!-- MOSAIC LIGHTBOX MODAL -->
+    <div id="mosaic-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="relative max-w-3xl w-full glass-card rounded-2xl overflow-hidden shadow-2xl">
+            <button id="modal-close" type="button" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-slate-950/80 border border-slate-700 text-white hover:bg-slate-800 font-bold">✕</button>
+            <img id="modal-img" src="" alt="" class="w-full max-h-[68vh] object-contain bg-black">
+            <div class="p-4 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <div id="modal-caption" class="text-lg font-black text-white"></div>
+                    <div id="modal-meta" class="text-xs font-mono text-emerald-400"></div>
+                </div>
+                <div class="flex gap-2">
+                    <button id="modal-wrapped-btn" type="button" class="hidden px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-400 text-white text-xs font-bold uppercase">Open 2026 Wrapped</button>
+                    <a id="modal-flickr" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs font-bold uppercase">View on Flickr ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <div id="global-footer"></div>
 
     <script>
-    const RACE_ORDER = {
-        "2025/2026|xc|3": 1,
-        "2025/2026|xc|5": 2,
-        "2025/2026|road|1": 3,
-        "2025/2026|road|2": 4,
-        "2025/2026|road|3": 5,
-        "2025/2026|road|4": 6,
-        "2025/2026|road|5": 7,
-        "2026/2027|xc|1": 8,
-        "2026/2027|xc|2": 9
+    const RACE_META = {
+        "2025/2026|xc|3": { order: 1, chapter: "2025/26 XC", label: "Jan 2026" },
+        "2025/2026|xc|5": { order: 2, chapter: "2025/26 XC", label: "Mar 2026" },
+        "2025/2026|road|1": { order: 3, chapter: "2026 Road Series", label: "May 2026" },
+        "2025/2026|road|2": { order: 4, chapter: "2026 Road Series", label: "May 2026" },
+        "2025/2026|road|3": { order: 5, chapter: "2026 Road Series", label: "Jun 2026" },
+        "2025/2026|road|4": { order: 6, chapter: "2026 Road Series", label: "Jun 2026" },
+        "2025/2026|road|5": { order: 7, chapter: "2026 Road Series", label: "Aug 2026" },
+        "2026/2027|xc|1": { order: 8, chapter: "2026/27 XC", label: "Oct 2026" },
+        "2026/2027|xc|2": { order: 9, chapter: "2026/27 XC", label: "Nov 2026" }
     };
+
+    const ALBUMS_2026_META = {
+        "72177720331281422": { venue: "Oldfield Farm XC", label: "Jan 2026" },
+        "72177720333773749": { venue: "Blaenavon Road", label: "May 2026" },
+        "72177720334463720": { venue: "Cwmbran Road", label: "Jun 2026" },
+        "72177720334996716": { venue: "Parc Bryn Bach Road", label: "Aug 2026" },
+        "72177720336970606": { venue: "Rogerstone XC", label: "Nov 2026" }
+    };
+    const ALBUMS_2026 = new Set(Object.keys(ALBUMS_2026_META));
 
     const toSec = (t) => {
         if (!t || !t.includes(':')) return null;
         const [h, m, s] = t.split(':').map(Number);
         return h * 3600 + m * 60 + s;
+    };
+
+    const fmtPace = (secPerMile) => {
+        if (!secPerMile || !Number.isFinite(secPerMile)) return "—";
+        const m = Math.floor(secPerMile / 60);
+        const s = Math.round(secPerMile % 60);
+        return `${m}:${String(s === 60 ? 59 : s).padStart(2, '0')}/mi`;
     };
 
     const parseMiles = (d) => {
@@ -211,12 +307,49 @@
     const athleteLink = (name, club) =>
         `athlete.html?name=${encodeURIComponent(name)}&club=${encodeURIComponent(club)}`;
 
-    document.addEventListener('DOMContentLoaded', () => {
+    const animateNumber = (el, target, suffix = "", decimals = 0) => {
+        const duration = 850;
+        const start = performance.now();
+        const step = (now) => {
+            const p = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const val = target * eased;
+            el.textContent = val.toLocaleString(undefined, {
+                minimumFractionDigits: decimals,
+                maximumFractionDigits: decimals
+            }) + suffix;
+            if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+    };
+
+    document.addEventListener('DOMContentLoaded', async () => {
         const raw = (window.glclResults || []).filter(r =>
             String(r.date || '').startsWith('2026-') &&
             r.status !== 'Cancelled' &&
             r.name
         );
+
+        let athletePhotosDB = {};
+        try {
+            const resp = await fetch('assets/data/athlete_photos.json');
+            if (resp.ok) athletePhotosDB = await resp.json();
+        } catch (_) {}
+
+        const getRunner2026Photos = (name, club) => {
+            const n = name.trim().toLowerCase();
+            const c = (club || '').trim().toLowerCase();
+            const sorted = n.replace(/[,\.]/g, '').split(/\s+/).filter(Boolean).sort().join(' ');
+            const list = athletePhotosDB[n] || athletePhotosDB[`${n}|${c}`] || athletePhotosDB[sorted] || [];
+            const mapped = list.map(p => ({
+                ...p,
+                is2026: ALBUMS_2026.has(String(p.album_id)),
+                url: p.url || (p.server && p.id && p.secret ? `https://live.staticflickr.com/${p.server}/${p.id}_${p.secret}_b.jpg` : ''),
+                flickrUrl: `https://www.flickr.com/photos/awv/${p.id}/in/album-${p.album_id}/`
+            })).filter(p => p.url);
+            mapped.sort((a, b) => (b.is2026 ? 1 : 0) - (a.is2026 ? 1 : 0) || (b.sharpness || 0) - (a.sharpness || 0));
+            return mapped;
+        };
 
         const byRace = new Map();
         for (const r of raw) {
@@ -224,7 +357,6 @@
             if (!byRace.has(key)) byRace.set(key, []);
             byRace.get(key).push(r);
         }
-        // Filter out cancelled placeholder fixtures with <= 5 rows
         for (const [k, list] of [...byRace.entries()]) {
             if (list.length <= 5) byRace.delete(k);
         }
@@ -236,13 +368,20 @@
         const runners = new Map();
         const clubs = new Map();
         const ties = [];
-        const raceLookupByRunner = new Map(); // raceKey -> Map(uid -> sec)
+        const raceLookupByRunner = new Map();
+        const finishMinuteCounts = new Map();
+        const firstNameCounts = new Map();
+        const xcPaces = [];
+        const roadPaces = [];
+        const raceSummaries = [];
 
         for (const [rk, list] of byRace.entries()) {
             list.sort((a, b) => a.pos - b.pos);
             const n = list.length;
             const rMap = new Map();
             raceLookupByRunner.set(rk, rMap);
+            const meta = RACE_META[rk] || { order: 99, chapter: "2026", label: list[0].date };
+            const rPaces = [];
 
             for (let i = 0; i < n; i++) {
                 const r = list[i];
@@ -252,25 +391,51 @@
                 const sec = toSec(r.time);
                 const mi = parseMiles(r.distance);
                 const pct = ((n - r.pos + 1) / n) * 100;
+                const beaten = n - r.pos;
+                const pace = (sec && mi > 0) ? (sec / mi) : null;
 
                 totalFinishes++;
                 totalMiles += mi;
-                if (sec) totalSecs += sec;
+                if (sec) {
+                    totalSecs += sec;
+                    const minBucket = r.time.slice(0, 5); // HH:MM
+                    finishMinuteCounts.set(minBucket, (finishMinuteCounts.get(minBucket) || 0) + 1);
+                }
+                if (pace) {
+                    rPaces.push(pace);
+                    if (r.discipline === 'xc') xcPaces.push(pace);
+                    else roadPaces.push(pace);
+                }
 
                 if (!runners.has(uid)) {
-                    runners.set(uid, { uid, name: nm, club: cl, races: [], miles: 0 });
+                    const fn = nm.split(/\s+/)[0];
+                    if (fn) firstNameCounts.set(fn, (firstNameCounts.get(fn) || 0) + 1);
+                    runners.set(uid, {
+                        uid, name: nm, club: cl, races: [], miles: 0, secs: 0,
+                        beatenTotal: 0, catPodiums: 0
+                    });
                 }
                 const rec = runners.get(uid);
                 rec.miles += mi;
+                if (sec) rec.secs += sec;
+                rec.beatenTotal += beaten;
+                if (r.cat_pos && r.cat_pos <= 3) rec.catPodiums++;
                 rec.races.push({
                     rk,
-                    order: RACE_ORDER[rk] || 99,
+                    order: meta.order,
+                    label: meta.label,
                     venue: r.venue,
                     discipline: r.discipline,
+                    season: r.season,
+                    race_number: r.race_number,
                     pos: r.pos,
+                    cat_pos: r.cat_pos,
+                    age_cat: r.age_cat,
                     n,
                     pct,
+                    beaten,
                     sec,
+                    pace,
                     time: r.time,
                     miles: mi
                 });
@@ -296,14 +461,121 @@
                     });
                 }
             }
+
+            rPaces.sort((a, b) => a - b);
+            raceSummaries.push({
+                rk,
+                order: meta.order,
+                chapter: meta.chapter,
+                label: meta.label,
+                venue: list[0].venue,
+                discipline: list[0].discipline,
+                season: list[0].season,
+                race_number: list[0].race_number,
+                distance: list[0].distance,
+                finishers: n,
+                medianPace: rPaces.length ? rPaces[Math.floor(rPaces.length / 2)] : null
+            });
         }
 
-        // Macro stats
-        document.getElementById('stat-races').textContent = totalRaces;
-        document.getElementById('stat-athletes').textContent = runners.size.toLocaleString();
+        // Macro stats with animated count-up
+        animateNumber(document.getElementById('stat-races'), totalRaces);
+        animateNumber(document.getElementById('stat-athletes'), runners.size);
         document.getElementById('stat-finishes').textContent = `${totalFinishes.toLocaleString()} total finishes`;
-        document.getElementById('stat-miles').textContent = `${totalMiles.toLocaleString(undefined, { maximumFractionDigits: 1 })} mi`;
-        document.getElementById('stat-hours').textContent = `${(totalSecs / 3600).toLocaleString(undefined, { maximumFractionDigits: 1 })} hrs`;
+        animateNumber(document.getElementById('stat-miles'), totalMiles, ' mi', 1);
+        animateNumber(document.getElementById('stat-hours'), totalSecs / 3600, ' hrs', 1);
+
+        // 2026 Calendar
+        raceSummaries.sort((a, b) => a.order - b.order);
+        document.getElementById('chapters-grid').innerHTML = raceSummaries.map(rs => {
+            const badgeCls = rs.discipline === 'xc' ? 'bg-amber-500/15 text-amber-300 border-amber-500/30' : 'bg-sky-500/15 text-sky-300 border-sky-500/30';
+            return `
+                <a href="results.html?season=${encodeURIComponent(rs.season)}&discipline=${rs.discipline}&race=${rs.race_number}" class="glass-card rounded-xl p-4 hover:border-sky-400/60 transition-all block group">
+                    <div class="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider">
+                        <span class="text-slate-400">${rs.chapter} • ${rs.label}</span>
+                        <span class="px-2 py-0.5 rounded-full border ${badgeCls}">${rs.discipline.toUpperCase()}</span>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span class="text-lg font-black text-white group-hover:text-sky-300 transition-colors">${rs.venue}</span>
+                        <span class="text-xs font-mono text-slate-400">${rs.distance}</span>
+                    </div>
+                    <div class="mt-3 pt-2.5 border-t border-slate-800/70 flex justify-between text-xs font-mono text-slate-400">
+                        <span class="text-slate-200 font-semibold">${rs.finishers} finishers</span>
+                        <span>Median ${fmtPace(rs.medianPace)}</span>
+                    </div>
+                </a>`;
+        }).join('');
+
+        // Quirky Stats
+        const topFirstName = [...firstNameCounts.entries()].sort((a, b) => b[1] - a[1])[0];
+        xcPaces.sort((a, b) => a - b);
+        roadPaces.sort((a, b) => a - b);
+        const medXc = xcPaces[Math.floor(xcPaces.length / 2)];
+        const medRoad = roadPaces[Math.floor(roadPaces.length / 2)];
+        const mudTax = medXc - medRoad;
+        const marathonsTotal = Math.round(totalMiles / 26.2);
+
+        document.getElementById('quirky-grid').innerHTML = `
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-[10px] font-mono uppercase tracking-widest text-rose-400">Marathon Equivalent</div>
+                <div class="text-3xl font-black text-white font-mono mt-1">${marathonsTotal.toLocaleString()}</div>
+                <div class="text-xs text-slate-400 mt-1">Marathons worth of league racing (${(totalMiles / 24901).toFixed(2)}× around the Earth)</div>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-[10px] font-mono uppercase tracking-widest text-amber-400">The Mud Tax</div>
+                <div class="text-3xl font-black text-white font-mono mt-1">+${fmtPace(mudTax)}</div>
+                <div class="text-xs text-slate-400 mt-1">Median XC (${fmtPace(medXc)}) vs Road (${fmtPace(medRoad)})</div>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-[10px] font-mono uppercase tracking-widest text-sky-400">Most Common First Name</div>
+                <div class="text-3xl font-black text-white mt-1">${topFirstName ? topFirstName[0] : '—'}</div>
+                <div class="text-xs text-slate-400 mt-1"><span class="text-slate-200 font-semibold">${topFirstName ? topFirstName[1] : 0}</span> distinct athletes shared this name in 2026</div>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+                <div class="text-[10px] font-mono uppercase tracking-widest text-emerald-400">Split-Second Ties</div>
+                <div class="text-3xl font-black text-white font-mono mt-1">${ties.length}</div>
+                <div class="text-xs text-slate-400 mt-1">Times two runners crossed the line on the exact same second</div>
+            </div>`;
+
+        // Precompute Rivalries (all pairs with >= 2 shared races, plus top 4+ rivalries)
+        const pairGaps = new Map();
+        for (const rMap of raceLookupByRunner.values()) {
+            const arr = [...rMap.entries()].sort((a, b) => a[1] - b[1]);
+            for (let i = 0; i < arr.length; i++) {
+                for (let j = i + 1; j < arr.length; j++) {
+                    const diff = arr[j][1] - arr[i][1];
+                    if (diff > 90) break;
+                    const [u1, u2] = arr[i][0] < arr[j][0] ? [arr[i][0], arr[j][0]] : [arr[j][0], arr[i][0]];
+                    const pk = `${u1}||${u2}`;
+                    if (!pairGaps.has(pk)) pairGaps.set(pk, { u1, u2, gaps: [] });
+                    pairGaps.get(pk).gaps.push(diff);
+                }
+            }
+        }
+        const rivalries = [];
+        for (const pg of pairGaps.values()) {
+            if (pg.gaps.length >= 4) {
+                const avgGap = pg.gaps.reduce((s, g) => s + g, 0) / pg.gaps.length;
+                rivalries.push({ ...pg, avgGap });
+            }
+        }
+        rivalries.sort((a, b) => a.avgGap - b.avgGap || b.gaps.length - a.gaps.length);
+
+        const getClosestTwin = (uid) => {
+            let best = null;
+            for (const pg of pairGaps.values()) {
+                if (pg.u1 !== uid && pg.u2 !== uid) continue;
+                if (pg.gaps.length < 2) continue;
+                const avgGap = pg.gaps.reduce((s, g) => s + g, 0) / pg.gaps.length;
+                const otherUid = pg.u1 === uid ? pg.u2 : pg.u1;
+                if (!best || pg.gaps.length > best.count || (pg.gaps.length === best.count && avgGap < best.avgGap)) {
+                    if (!best || avgGap < best.avgGap + 5) {
+                        best = { other: runners.get(otherUid), avgGap, count: pg.gaps.length };
+                    }
+                }
+            }
+            return best;
+        };
 
         // Iron Runners (9/9)
         const iron9 = [];
@@ -321,7 +593,7 @@
         document.getElementById('iron-grid').innerHTML = iron9.map(r => {
             const avgPct = r.races.reduce((s, x) => s + x.pct, 0) / r.races.length;
             return `
-                <a href="${athleteLink(r.name, r.club)}" class="glass-card rounded-xl p-4 hover:border-emerald-500/60 transition-all group block">
+                <button type="button" data-open-wrapped="${r.uid}" class="text-left glass-card rounded-xl p-4 hover:border-emerald-500/60 transition-all group block w-full">
                     <div class="flex items-start justify-between gap-2">
                         <div>
                             <div class="font-bold text-slate-100 group-hover:text-emerald-400 transition-colors">${r.name}</div>
@@ -331,12 +603,12 @@
                     </div>
                     <div class="mt-3 flex items-center justify-between text-xs font-mono text-slate-500">
                         <span>${r.miles.toFixed(1)} mi logged</span>
-                        <span>Avg Top ${(100 - avgPct).toFixed(0)}%</span>
+                        <span class="text-emerald-400/90">Open 2026 Wrapped →</span>
                     </div>
-                </a>`;
+                </button>`;
         }).join('');
 
-        // Biggest Climbers (min 4 races)
+        // Biggest Climbers
         const climbers = [];
         for (const rec of runners.values()) {
             if (rec.races.length < 4) continue;
@@ -344,13 +616,11 @@
             const first = sorted[0];
             const last = sorted[sorted.length - 1];
             const gain = last.pct - first.pct;
-            if (gain > 0) {
-                climbers.push({ rec, first, last, gain });
-            }
+            if (gain > 0) climbers.push({ rec, first, last, gain });
         }
         climbers.sort((a, b) => b.gain - a.gain);
         document.getElementById('climbers-list').innerHTML = climbers.slice(0, 7).map((c, idx) => `
-            <a href="${athleteLink(c.rec.name, c.rec.club)}" class="glass-card rounded-xl p-3.5 hover:border-amber-500/50 transition-all block">
+            <button type="button" data-open-wrapped="${c.rec.uid}" class="w-full text-left glass-card rounded-xl p-3.5 hover:border-amber-500/50 transition-all block">
                 <div class="flex items-center justify-between gap-2">
                     <div>
                         <span class="text-xs font-mono text-amber-400 font-bold mr-1.5">#${idx + 1}</span>
@@ -359,12 +629,15 @@
                     </div>
                     <span class="text-xs font-mono font-bold text-emerald-400">+${c.gain.toFixed(1)} pts</span>
                 </div>
+                <div class="mt-2 h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 rounded-full" style="width:${Math.min(100, c.last.pct).toFixed(0)}%"></div>
+                </div>
                 <div class="text-[11px] font-mono text-slate-400 mt-1.5">
                     ${c.first.venue} (${c.first.pct.toFixed(0)}%ile) → ${c.last.venue} (${c.last.pct.toFixed(0)}%ile) • ${c.rec.races.length} races
                 </div>
-            </a>`).join('');
+            </button>`).join('');
 
-        // Mud & Tarmac All-Rounders (2+ XC and 2+ Road)
+        // Mud & Tarmac All-Rounders
         const allRounders = [];
         for (const rec of runners.values()) {
             const xc = rec.races.filter(x => x.discipline === 'xc');
@@ -377,7 +650,7 @@
         }
         allRounders.sort((a, b) => a.gap - b.gap || b.count - a.count);
         document.getElementById('allrounders-list').innerHTML = allRounders.slice(0, 7).map((a, idx) => `
-            <a href="${athleteLink(a.rec.name, a.rec.club)}" class="glass-card rounded-xl p-3.5 hover:border-sky-500/50 transition-all block">
+            <button type="button" data-open-wrapped="${a.rec.uid}" class="w-full text-left glass-card rounded-xl p-3.5 hover:border-sky-500/50 transition-all block">
                 <div class="flex items-center justify-between gap-2">
                     <div>
                         <span class="text-xs font-mono text-sky-400 font-bold mr-1.5">#${idx + 1}</span>
@@ -389,7 +662,7 @@
                 <div class="text-[11px] font-mono text-slate-400 mt-1.5">
                     XC Avg ${a.avgXc.toFixed(1)}%ile • Road Avg ${a.avgRd.toFixed(1)}%ile (${a.count} races)
                 </div>
-            </a>`).join('');
+            </button>`).join('');
 
         // Same-second photo finishes
         document.getElementById('ties-count-badge').textContent = `${ties.length} total ties`;
@@ -397,99 +670,463 @@
             <div class="glass-card rounded-xl p-3.5 flex items-center justify-between gap-3">
                 <div class="text-xs">
                     <div class="font-bold text-slate-100">${t.a.name} <span class="text-rose-400 font-mono">vs</span> ${t.b.name}</div>
-                    <div class="text-slate-500 mt-0.5">${t.venue} (${t.discipline}) • Pos ${t.a.pos} & ${t.b.pos}</div>
+                    <div class="text-slate-500 mt-0.5">${t.venue} (${t.discipline}) • Pos ${t.a.pos} &amp; ${t.b.pos}</div>
                 </div>
                 <span class="font-mono text-xs font-bold text-rose-400 bg-rose-500/10 border border-rose-500/20 px-2.5 py-1 rounded-lg">${t.time}</span>
             </div>`).join('');
 
-        // Closest rivalries (4+ head-to-head races)
-        const pairGaps = new Map();
-        for (const rMap of raceLookupByRunner.values()) {
-            const arr = [...rMap.entries()].sort((a, b) => a[1] - b[1]);
-            for (let i = 0; i < arr.length; i++) {
-                for (let j = i + 1; j < arr.length; j++) {
-                    const diff = arr[j][1] - arr[i][1];
-                    if (diff > 60) break; // only close finishes within 60s
-                    const [u1, u2] = arr[i][0] < arr[j][0] ? [arr[i][0], arr[j][0]] : [arr[j][0], arr[i][0]];
-                    const pk = `${u1}||${u2}`;
-                    if (!pairGaps.has(pk)) pairGaps.set(pk, { u1, u2, gaps: [] });
-                    pairGaps.get(pk).gaps.push(diff);
-                }
-            }
-        }
-        const rivalries = [];
-        for (const pg of pairGaps.values()) {
-            if (pg.gaps.length >= 4) {
-                const avgGap = pg.gaps.reduce((s, g) => s + g, 0) / pg.gaps.length;
-                rivalries.push({ ...pg, avgGap });
-            }
-        }
-        rivalries.sort((a, b) => a.avgGap - b.avgGap || b.gaps.length - a.gaps.length);
         document.getElementById('rivalries-list').innerHTML = rivalries.slice(0, 7).map(rv => {
             const r1 = runners.get(rv.u1);
             const r2 = runners.get(rv.u2);
             return `
                 <div class="glass-card rounded-xl p-3.5 flex items-center justify-between gap-3">
                     <div class="text-xs">
-                        <div class="font-bold text-slate-100">${r1.name} <span class="text-purple-400 font-mono">&</span> ${r2.name}</div>
+                        <div class="font-bold text-slate-100">${r1.name} <span class="text-purple-400 font-mono">&amp;</span> ${r2.name}</div>
                         <div class="text-slate-500 mt-0.5">${r1.club} vs ${r2.club} • ${rv.gaps.length} close battles</div>
                     </div>
                     <span class="font-mono text-xs font-bold text-purple-300 bg-purple-500/10 border border-purple-500/20 px-2.5 py-1 rounded-lg">~${rv.avgGap.toFixed(1)}s avg</span>
                 </div>`;
         }).join('');
 
-        // Club Turnout
-        const clubList = [...clubs.values()].sort((a, b) => b.total - a.total);
-        document.getElementById('clubs-grid').innerHTML = clubList.map(c => `
-            <a href="club.html?club=${encodeURIComponent(c.club)}" class="glass-card rounded-xl p-4 hover:border-sky-500/50 transition-all block">
-                <div class="flex items-start justify-between gap-2">
-                    <div class="font-bold text-slate-100">${c.club}</div>
-                    <span class="font-mono text-xs font-bold text-sky-400">${c.total} finishes</span>
-                </div>
-                <div class="mt-2 flex items-center justify-between text-xs font-mono text-slate-400">
-                    <span>${c.athletes.size} runners</span>
-                    <span>XC ${c.xc} • Road ${c.road}</span>
-                    ${c.iron ? `<span class="text-emerald-400">${c.iron} Iron</span>` : ''}
-                </div>
-            </a>`).join('');
+        // Sortable Club Turnout
+        const renderClubs = (sortBy = 'total') => {
+            const list = [...clubs.values()].sort((a, b) => b[sortBy] - a[sortBy] || b.total - a.total);
+            const maxVal = Math.max(...list.map(c => c[sortBy]), 1);
+            document.getElementById('clubs-grid').innerHTML = list.map(c => {
+                const w = Math.round((c[sortBy] / maxVal) * 100);
+                return `
+                    <a href="club.html?club=${encodeURIComponent(c.club)}" class="glass-card rounded-xl p-4 hover:border-sky-500/50 transition-all block">
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="font-bold text-slate-100">${c.club}</div>
+                            <span class="font-mono text-xs font-bold text-sky-400">${c.total} finishes</span>
+                        </div>
+                        <div class="mt-2 h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-sky-500 to-indigo-400 rounded-full" style="width:${w}%"></div>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between text-xs font-mono text-slate-400">
+                            <span>${c.athletes.size} runners</span>
+                            <span>XC ${c.xc} • Road ${c.road}</span>
+                            ${c.iron ? `<span class="text-emerald-400">${c.iron} 9-for-9</span>` : ''}
+                        </div>
+                    </a>`;
+            }).join('');
+        };
+        renderClubs('total');
+        document.querySelectorAll('.club-sort-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.club-sort-btn').forEach(b => {
+                    b.className = 'club-sort-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-800';
+                });
+                btn.className = 'club-sort-btn px-3 py-1.5 rounded-lg bg-brand-500 text-white font-bold';
+                renderClubs(btn.dataset.clubSort);
+            });
+        });
 
-        // Wrapped Runner Search
+        // ==========================================
+        // 4-SLIDE WRAPPED STORY DECK + CANVAS PNG
+        // ==========================================
+        let activeRec = null;
+        let activeSlide = 0;
+
+        const computeWrappedStats = (rec) => {
+            const sorted = [...rec.races].sort((a, b) => a.order - b.order);
+            const xc = sorted.filter(x => x.discipline === 'xc');
+            const rd = sorted.filter(x => x.discipline === 'road');
+            const xcMiles = xc.reduce((s, x) => s + x.miles, 0);
+            const roadMiles = rd.reduce((s, x) => s + x.miles, 0);
+            const bestPct = [...sorted].sort((a, b) => b.pct - a.pct)[0];
+            const paces = sorted.filter(x => x.pace).sort((a, b) => a.pace - b.pace);
+            const fastestPace = paces[0] || null;
+            const climb = sorted.length >= 2 ? (sorted[sorted.length - 1].pct - sorted[0].pct) : 0;
+            const avgXc = xc.length ? xc.reduce((s, x) => s + x.pct, 0) / xc.length : null;
+            const avgRd = rd.length ? rd.reduce((s, x) => s + x.pct, 0) / rd.length : null;
+            const photos = getRunner2026Photos(rec.name, rec.club);
+            const twin = getClosestTwin(rec.uid);
+
+            let archetype = "2026 Finisher";
+            let archetypeColor = "text-sky-400 border-sky-500/40 bg-sky-500/10";
+            if (rec.races.length === totalRaces) {
+                archetype = "9/9 Ever-Present";
+                archetypeColor = "text-emerald-300 border-emerald-500/40 bg-emerald-500/15";
+            } else if (climb >= 15) {
+                archetype = "Relentless Climber";
+                archetypeColor = "text-amber-300 border-amber-500/40 bg-amber-500/15";
+            } else if (rec.catPodiums >= 3) {
+                archetype = "Category Contender";
+                archetypeColor = "text-purple-300 border-purple-500/40 bg-purple-500/15";
+            } else if (xc.length > rd.length) {
+                archetype = "Mud Specialist";
+                archetypeColor = "text-amber-300 border-amber-500/40 bg-amber-500/15";
+            } else if (rd.length > xc.length) {
+                archetype = "Tarmac Flyer";
+                archetypeColor = "text-sky-300 border-sky-500/40 bg-sky-500/15";
+            }
+
+            return { sorted, xc, rd, xcMiles, roadMiles, bestPct, fastestPace, climb, avgXc, avgRd, photos, twin, archetype, archetypeColor };
+        };
+
+        const downloadWrappedCard = async (rec, stats, format) => {
+            const isStory = format === 'story';
+            const w = isStory ? 1080 : 1200;
+            const h = isStory ? 1350 : 630;
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+
+            // Base dark gradient
+            const bg = ctx.createLinearGradient(0, 0, w, h);
+            bg.addColorStop(0, '#020617');
+            bg.addColorStop(0.55, '#0f172a');
+            bg.addColorStop(1, '#020617');
+            ctx.fillStyle = bg;
+            ctx.fillRect(0, 0, w, h);
+
+            // Photo backdrop (positioned toward right on landscape so left text stays crisp)
+            const heroPhoto = stats.photos[0];
+            if (heroPhoto && heroPhoto.url) {
+                try {
+                    const img = new Image();
+                    img.crossOrigin = 'anonymous';
+                    await new Promise((resolve, reject) => {
+                        img.onload = resolve;
+                        img.onerror = reject;
+                        img.src = heroPhoto.url;
+                    });
+                    const scale = Math.max(w / img.width, h / img.height);
+                    const nw = img.width * scale;
+                    const nh = img.height * scale;
+                    const drawX = isStory ? (w - nw) / 2 : Math.max(w - nw, w * 0.14);
+                    const drawY = Math.min(0, (h - nh) / 4);
+                    ctx.save();
+                    ctx.globalAlpha = isStory ? 0.55 : 0.78;
+                    ctx.drawImage(img, drawX, drawY, nw, nh);
+                    ctx.restore();
+                } catch (_) {}
+            }
+
+            // Left-to-right fade on landscape (name readable on left, photo visible on right)
+            if (!isStory) {
+                const lrFade = ctx.createLinearGradient(0, 0, w, 0);
+                lrFade.addColorStop(0, 'rgba(2, 6, 23, 0.96)');
+                lrFade.addColorStop(0.45, 'rgba(2, 6, 23, 0.78)');
+                lrFade.addColorStop(0.75, 'rgba(2, 6, 23, 0.28)');
+                lrFade.addColorStop(1, 'rgba(2, 6, 23, 0.10)');
+                ctx.fillStyle = lrFade;
+                ctx.fillRect(0, 0, w, h);
+
+                const botFade = ctx.createLinearGradient(0, h * 0.45, 0, h);
+                botFade.addColorStop(0, 'rgba(2, 6, 23, 0)');
+                botFade.addColorStop(1, 'rgba(2, 6, 23, 0.86)');
+                ctx.fillStyle = botFade;
+                ctx.fillRect(0, 0, w, h);
+            } else {
+                const vig = ctx.createLinearGradient(0, 0, 0, h);
+                vig.addColorStop(0, 'rgba(2, 6, 23, 0.72)');
+                vig.addColorStop(0.45, 'rgba(2, 6, 23, 0.40)');
+                vig.addColorStop(1, 'rgba(2, 6, 23, 0.94)');
+                ctx.fillStyle = vig;
+                ctx.fillRect(0, 0, w, h);
+            }
+
+            // Top bar
+            ctx.fillStyle = '#0ea5e9';
+            ctx.fillRect(0, 0, w, 8);
+
+            const pad = isStory ? 72 : 56;
+            ctx.fillStyle = '#38bdf8';
+            ctx.font = `700 ${isStory ? 24 : 18}px system-ui, -apple-system, sans-serif`;
+            ctx.fillText('GLCL ARCHIVE  •  2026 YEAR IN REVIEW', pad, pad + 18);
+
+            // Archetype pill (tighter vertical rhythm)
+            const pillY = pad + (isStory ? 60 : 48);
+            ctx.fillStyle = 'rgba(16, 185, 129, 0.22)';
+            ctx.strokeStyle = '#10b981';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.roundRect(pad, pillY, isStory ? 340 : 270, 38, 19);
+            ctx.fill();
+            ctx.stroke();
+            ctx.fillStyle = '#6ee7b7';
+            ctx.font = `700 ${isStory ? 18 : 14}px monospace`;
+            ctx.fillText(stats.archetype.toUpperCase(), pad + 18, pillY + 24);
+
+            // Runner name & club tightly grouped below pill
+            const nameY = pillY + (isStory ? 116 : 98);
+            ctx.fillStyle = '#ffffff';
+            ctx.font = `900 ${isStory ? 72 : 58}px system-ui, -apple-system, sans-serif`;
+            ctx.fillText(rec.name.toUpperCase(), pad, nameY);
+            ctx.fillStyle = '#cbd5e1';
+            ctx.font = `600 ${isStory ? 30 : 24}px system-ui, -apple-system, sans-serif`;
+            ctx.fillText(rec.club, pad, nameY + (isStory ? 44 : 36));
+
+            const milesSub = `${stats.xcMiles.toFixed(1)} XC • ${stats.roadMiles.toFixed(1)} ROAD`;
+            const boxes = [
+                { val: `${rec.races.length} / ${totalRaces}`, lbl: '2026 RACES' },
+                { val: `${rec.miles.toFixed(1)} mi`, lbl: milesSub },
+                { val: `${rec.beatenTotal.toLocaleString()}`, lbl: 'RUNNERS OUTPACED' },
+                { val: stats.fastestPace ? fmtPace(stats.fastestPace.pace) : `Pos #${stats.bestPct.pos}`, lbl: stats.fastestPace ? `BEST PACE (${stats.fastestPace.venue.toUpperCase()})` : 'BEST FINISH' }
+            ];
+
+            if (isStory) {
+                const bw = (w - pad * 2 - 28) / 2;
+                const bh = 210;
+                const startY = 470;
+                boxes.forEach((b, i) => {
+                    const bx = pad + (i % 2) * (bw + 28);
+                    const by = startY + Math.floor(i / 2) * (bh + 28);
+                    ctx.fillStyle = 'rgba(15, 23, 42, 0.86)';
+                    ctx.strokeStyle = 'rgba(56, 189, 248, 0.45)';
+                    ctx.lineWidth = 2;
+                    ctx.beginPath();
+                    ctx.roundRect(bx, by, bw, bh, 22);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    ctx.fillStyle = '#ffffff';
+                    ctx.font = '900 54px system-ui, -apple-system, sans-serif';
+                    ctx.fillText(b.val, bx + 28, by + 105);
+                    ctx.fillStyle = '#38bdf8';
+                    ctx.font = '700 17px monospace';
+                    ctx.fillText(b.lbl, bx + 28, by + 152);
+                });
+
+                if (rec.catPodiums > 0) {
+                    ctx.fillStyle = '#cbd5e1';
+                    ctx.font = '600 26px system-ui, -apple-system, sans-serif';
+                    ctx.fillText(`${rec.catPodiums} age-category podium${rec.catPodiums === 1 ? '' : 's'} in 2026`, pad, 1020);
+                }
+            } else {
+                const bw = (w - pad * 2 - 60) / 4;
+                const bh = 160;
+                const by = 405;
+                boxes.forEach((b, i) => {
+                    const bx = pad + i * (bw + 20);
+                    ctx.fillStyle = 'rgba(15, 23, 42, 0.86)';
+                    ctx.strokeStyle = 'rgba(56, 189, 248, 0.45)';
+                    ctx.lineWidth = 2;
+                    ctx.beginPath();
+                    ctx.roundRect(bx, by, bw, bh, 16);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    ctx.fillStyle = '#ffffff';
+                    ctx.font = '900 36px system-ui, -apple-system, sans-serif';
+                    ctx.fillText(b.val, bx + 20, by + 76);
+                    ctx.fillStyle = '#38bdf8';
+                    ctx.font = '700 12px monospace';
+                    ctx.fillText(b.lbl, bx + 20, by + 118);
+                });
+            }
+
+            const link = document.createElement('a');
+            const slug = rec.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            link.download = `glcl-2026-wrapped-${slug}-${format}.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        };
+
+        const renderSlide = () => {
+            if (!activeRec) return;
+            const stats = computeWrappedStats(activeRec);
+            const prog = document.getElementById('deck-progress');
+            prog.innerHTML = [0, 1, 2, 3].map(i => `
+                <button type="button" data-slide="${i}" class="h-1.5 rounded-full transition-all ${i <= activeSlide ? 'bg-sky-400' : 'bg-slate-800 hover:bg-slate-700'}"></button>`).join('');
+            prog.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+                activeSlide = Number(b.dataset.slide);
+                renderSlide();
+            }));
+
+            const stage = document.getElementById('deck-stage');
+            const heroPhoto = stats.photos[0];
+            const backdropHtml = heroPhoto ? `<img src="${heroPhoto.url}" alt="" class="absolute inset-0 w-full h-full object-cover object-top opacity-25 blur-[2px]">` : '';
+
+            if (activeSlide === 0) {
+                const marathons = (activeRec.miles / 26.2).toFixed(2);
+                const hrs = (activeRec.secs / 3600).toFixed(1);
+                stage.innerHTML = `
+                    ${backdropHtml}
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-slate-950/60"></div>
+                    <div class="relative p-6 md:p-10 space-y-6 slide-enter">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${stats.archetypeColor}">${stats.archetype}</span>
+                                <h3 class="text-3xl md:text-5xl font-black text-white mt-3">${activeRec.name}</h3>
+                                <p class="text-sky-400 font-semibold">${activeRec.club}</p>
+                            </div>
+                            <a href="${athleteLink(activeRec.name, activeRec.club)}" class="px-4 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-xs font-mono font-bold text-slate-200">Full Career Profile →</a>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
+                                <div class="text-3xl font-black text-white font-mono">${activeRec.races.length} / ${totalRaces}</div>
+                                <div class="text-[11px] font-mono text-sky-400 uppercase mt-1">2026 Races</div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
+                                <div class="text-3xl font-black text-amber-400 font-mono">${activeRec.miles.toFixed(1)} mi</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">${stats.xcMiles.toFixed(1)} XC • ${stats.roadMiles.toFixed(1)} Road</div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
+                                <div class="text-3xl font-black text-emerald-400 font-mono">${hrs} hrs</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">On Course</div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
+                                <div class="text-3xl font-black text-rose-400 font-mono">${activeRec.beatenTotal.toLocaleString()}</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">Runners Outpaced</div>
+                            </div>
+                        </div>
+                    </div>`;
+            } else if (activeSlide === 1) {
+                const pts = stats.sorted;
+                const svgW = 720, svgH = 190, padX = 36, padY = 24;
+                const coords = pts.map((r, i) => {
+                    const x = pts.length === 1 ? svgW / 2 : padX + (i / (pts.length - 1)) * (svgW - padX * 2);
+                    const y = padY + (1 - r.pct / 100) * (svgH - padY * 2);
+                    return { x, y, r };
+                });
+                const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+                const areaPath = coords.length ? `${linePath} L${coords[coords.length - 1].x.toFixed(1)},${svgH - padY} L${coords[0].x.toFixed(1)},${svgH - padY} Z` : '';
+
+                stage.innerHTML = `
+                    <div class="p-6 md:p-10 space-y-6 slide-enter">
+                        <div class="flex flex-wrap justify-between items-end gap-3">
+                            <div>
+                                <span class="text-[11px] font-mono uppercase tracking-widest text-amber-400">Slide 2 / 4 • Form &amp; Speed</span>
+                                <h3 class="text-2xl md:text-3xl font-black text-white mt-1">Your 2026 Progression Curve</h3>
+                            </div>
+                            <div class="flex gap-4 text-xs font-mono">
+                                <div><span class="text-slate-500">Fastest Pace:</span> <span class="text-emerald-400 font-bold">${stats.fastestPace ? `${fmtPace(stats.fastestPace.pace)} (${stats.fastestPace.venue})` : '—'}</span></div>
+                                <div><span class="text-slate-500">Age-Cat Podiums:</span> <span class="text-amber-400 font-bold">${activeRec.catPodiums}</span></div>
+                            </div>
+                        </div>
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-4">
+                            <svg viewBox="0 0 ${svgW} ${svgH}" class="w-full h-44 overflow-visible">
+                                <defs>
+                                    <linearGradient id="wrappedArea" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+                                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="${areaPath}" fill="url(#wrappedArea)"/>
+                                <path d="${linePath}" fill="none" stroke="#38bdf8" stroke-width="3.5" class="svg-draw"/>
+                                ${coords.map(c => `
+                                    <g>
+                                        <circle cx="${c.x}" cy="${c.y}" r="5.5" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+                                        <text x="${c.x}" y="${c.y - 12}" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace">${c.r.pct.toFixed(0)}%</text>
+                                        <text x="${c.x}" y="${svgH - 4}" text-anchor="middle" fill="#64748b" font-size="10" font-family="monospace">${c.r.venue.slice(0, 8)}</text>
+                                    </g>`).join('')}
+                            </svg>
+                        </div>
+                        <div class="text-xs font-mono text-slate-400">
+                            Best Finish: <span class="text-white font-bold">Pos #${stats.bestPct.pos}/${stats.bestPct.n}</span> at ${stats.bestPct.venue} (${stats.bestPct.time}) • Net 2026 Climb: <span class="${stats.climb >= 0 ? 'text-emerald-400' : 'text-slate-300'} font-bold">${stats.climb >= 0 ? '+' : ''}${stats.climb.toFixed(1)} pts</span>
+                        </div>
+                    </div>`;
+            } else if (activeSlide === 2) {
+                const xcW = stats.avgXc ? stats.avgXc.toFixed(0) : 0;
+                const rdW = stats.avgRd ? stats.avgRd.toFixed(0) : 0;
+                stage.innerHTML = `
+                    <div class="p-6 md:p-10 space-y-6 slide-enter">
+                        <div>
+                            <span class="text-[11px] font-mono uppercase tracking-widest text-purple-400">Slide 3 / 4 • Surfaces &amp; Rivalries</span>
+                            <h3 class="text-2xl md:text-3xl font-black text-white mt-1">Mud vs. Tarmac &amp; Your Running Twin</h3>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5 space-y-4">
+                                <div>
+                                    <div class="flex justify-between text-xs font-mono mb-1.5">
+                                        <span class="text-amber-300 font-bold">Cross Country (${stats.xc.length} races)</span>
+                                        <span class="text-white">${stats.avgXc !== null ? `${stats.avgXc.toFixed(1)}%ile` : 'No XC races'}</span>
+                                    </div>
+                                    <div class="h-3 bg-slate-950 rounded-full overflow-hidden">
+                                        <div class="h-full bg-amber-400 rounded-full bar-fill" style="width:${xcW}%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-mono mb-1.5">
+                                        <span class="text-sky-300 font-bold">Road Series (${stats.rd.length} races)</span>
+                                        <span class="text-white">${stats.avgRd !== null ? `${stats.avgRd.toFixed(1)}%ile` : 'No Road races'}</span>
+                                    </div>
+                                    <div class="h-3 bg-slate-950 rounded-full overflow-hidden">
+                                        <div class="h-full bg-sky-400 rounded-full bar-fill" style="width:${rdW}%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5 flex flex-col justify-center">
+                                <div class="text-[11px] font-mono uppercase tracking-widest text-purple-400">Closest 2026 Running Twin</div>
+                                ${stats.twin ? `
+                                    <div class="text-2xl font-black text-white mt-1">${stats.twin.other.name}</div>
+                                    <div class="text-xs text-slate-400 mt-0.5">${stats.twin.other.club}</div>
+                                    <div class="text-xs font-mono text-purple-300 mt-3">Finished within an average of <span class="font-bold text-white">${stats.twin.avgGap.toFixed(1)}s</span> across ${stats.twin.count} shared races!</div>
+                                ` : `<div class="text-sm text-slate-400 mt-2">Not enough close head-to-head finishes in 2026 to crown a twin yet.</div>`}
+                            </div>
+                        </div>
+                    </div>`;
+            } else {
+                const strip = stats.photos.slice(0, 6);
+                stage.innerHTML = `
+                    <div class="p-6 md:p-10 space-y-6 slide-enter">
+                        <div class="flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <span class="text-[11px] font-mono uppercase tracking-widest text-emerald-400">Slide 4 / 4 • Share Your Year</span>
+                                <h3 class="text-2xl md:text-3xl font-black text-white mt-1">Download Your 2026 Wrapped Card</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button id="dl-land-btn" type="button" class="px-4 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-white text-xs font-black uppercase tracking-wider">Download Share Card (1200×630)</button>
+                                <button id="dl-story-btn" type="button" class="px-4 py-2.5 rounded-xl bg-transparent hover:bg-slate-900 border border-slate-700 text-slate-200 text-xs font-bold uppercase tracking-wider">Portrait / Story (1080×1350)</button>
+                            </div>
+                        </div>
+                        ${strip.length ? `
+                            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5">
+                                ${strip.map(p => `
+                                    <a href="${p.flickrUrl}" target="_blank" rel="noopener" class="aspect-square rounded-xl overflow-hidden border border-slate-800 hover:border-sky-400 transition-all">
+                                        <img src="${p.url}" alt="" class="w-full h-full object-cover object-top">
+                                    </a>`).join('')}
+                            </div>` : `<p class="text-sm text-slate-400">No tagged photos found yet—your downloadable stats card is ready above!</p>`}
+                    </div>`;
+                document.getElementById('dl-story-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'story'));
+                document.getElementById('dl-land-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'landscape'));
+            }
+        };
+
+        const openWrapped = (rec) => {
+            activeRec = rec;
+            activeSlide = 0;
+            document.getElementById('wrapped-search').value = rec.name;
+            document.getElementById('wrapped-suggestions').classList.add('hidden');
+            document.getElementById('wrapped-deck').classList.remove('hidden');
+            renderSlide();
+            document.getElementById('wrapped-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        };
+
+        document.getElementById('deck-prev').addEventListener('click', () => {
+            if (!activeRec) return;
+            activeSlide = (activeSlide + 3) % 4;
+            renderSlide();
+        });
+        document.getElementById('deck-next').addEventListener('click', () => {
+            if (!activeRec) return;
+            activeSlide = (activeSlide + 1) % 4;
+            renderSlide();
+        });
+        document.getElementById('deck-copy-link').addEventListener('click', (e) => {
+            if (!activeRec) return;
+            const url = `${location.origin}${location.pathname}?runner=${encodeURIComponent(activeRec.name)}`;
+            navigator.clipboard?.writeText(url);
+            e.target.textContent = 'Copied!';
+            setTimeout(() => { e.target.textContent = 'Copy Link'; }, 1500);
+        });
+
+        // Wire click handlers for Iron Runners, Climbers, All-Rounders
+        document.querySelectorAll('[data-open-wrapped]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const rec = runners.get(btn.dataset.openWrapped);
+                if (rec) openWrapped(rec);
+            });
+        });
+
+        // Runner Search Autocomplete
         const allRunnersArr = [...runners.values()].sort((a, b) => a.name.localeCompare(b.name));
         const searchInput = document.getElementById('wrapped-search');
         const sugBox = document.getElementById('wrapped-suggestions');
-        const wrappedRes = document.getElementById('wrapped-result');
-
-        const showWrapped = (rec) => {
-            const xcCount = rec.races.filter(x => x.discipline === 'xc').length;
-            const rdCount = rec.races.filter(x => x.discipline === 'road').length;
-            const best = [...rec.races].sort((a, b) => b.pct - a.pct)[0];
-            wrappedRes.classList.remove('hidden');
-            wrappedRes.innerHTML = `
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                    <div>
-                        <div class="text-2xl font-black text-white">${rec.name}</div>
-                        <div class="text-sm text-sky-400 font-semibold">${rec.club}</div>
-                    </div>
-                    <div class="flex flex-wrap gap-3 text-xs font-mono">
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5">
-                            <div class="text-lg font-black text-white">${rec.races.length} / ${totalRaces}</div>
-                            <div class="text-slate-500 uppercase">2026 Races (${xcCount} XC • ${rdCount} Road)</div>
-                        </div>
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5">
-                            <div class="text-lg font-black text-amber-400">${rec.miles.toFixed(1)} mi</div>
-                            <div class="text-slate-500 uppercase">League Miles</div>
-                        </div>
-                        <div class="bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5">
-                            <div class="text-lg font-black text-emerald-400">Pos #${best.pos}</div>
-                            <div class="text-slate-500 uppercase">Best: ${best.venue} (Top ${(100 - best.pct).toFixed(0)}%)</div>
-                        </div>
-                    </div>
-                    <div class="flex gap-2">
-                        <a href="${athleteLink(rec.name, rec.club)}" class="px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-400 text-white text-xs font-bold uppercase tracking-wider">View Profile & Photos</a>
-                    </div>
-                </div>`;
-        };
-
         searchInput.addEventListener('input', () => {
             const q = searchInput.value.trim().toLowerCase();
             if (q.length < 2) {
@@ -501,35 +1138,90 @@
                 sugBox.classList.add('hidden');
                 return;
             }
-            sugBox.innerHTML = matches.map((r, i) => `
-                <button type="button" data-idx="${i}" class="w-full text-left px-4 py-2.5 hover:bg-slate-800 flex justify-between items-center text-sm">
+            sugBox.innerHTML = matches.map(r => `
+                <button type="button" class="w-full text-left px-4 py-2.5 hover:bg-slate-800 flex justify-between items-center text-sm">
                     <span class="font-semibold text-slate-100">${r.name}</span>
                     <span class="text-xs text-slate-400">${r.club} (${r.races.length} races)</span>
                 </button>`).join('');
             sugBox.classList.remove('hidden');
             sugBox.querySelectorAll('button').forEach((btn, i) => {
-                btn.addEventListener('click', () => {
-                    searchInput.value = matches[i].name;
-                    sugBox.classList.add('hidden');
-                    showWrapped(matches[i]);
-                });
+                btn.addEventListener('click', () => openWrapped(matches[i]));
             });
         });
 
-        // Smiling Photo Mosaic
-        fetch('assets/data/review_2026_mosaic.json')
-            .then(r => r.json())
-            .then(items => {
-                document.getElementById('mosaic-grid').innerHTML = items.map(item => `
-                    <a href="${item.flickr_url}" target="_blank" rel="noopener" class="group relative aspect-square rounded-xl overflow-hidden bg-slate-900 border border-slate-800 hover:border-emerald-400/60 transition-all">
-                        <img src="${item.url}" alt="${item.caption}" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent p-2.5">
-                            <div class="text-[11px] font-bold text-white truncate">${item.caption || 'GLCL Runner'}</div>
-                            <div class="text-[9px] font-mono text-emerald-400 truncate">${item.venue} • ${item.date_label}</div>
-                        </div>
-                    </a>`).join('');
-            })
-            .catch(() => {});
+        // Support ?runner= query parameter
+        const qp = new URLSearchParams(location.search).get('runner');
+        if (qp) {
+            const found = allRunnersArr.find(r => r.name.toLowerCase() === qp.trim().toLowerCase()) ||
+                          allRunnersArr.find(r => r.name.toLowerCase().includes(qp.trim().toLowerCase()));
+            if (found) openWrapped(found);
+        }
+
+        // Random Masonry Photo Mosaic + Lightbox
+        const modal = document.getElementById('mosaic-modal');
+        document.getElementById('modal-close').addEventListener('click', () => modal.classList.add('hidden'));
+        modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.add('hidden'); });
+
+        const pool2026 = [];
+        const seenPhotoIds = new Set();
+        for (const list of Object.values(athletePhotosDB)) {
+            for (const p of list) {
+                const aid = String(p.album_id || '');
+                const pid = String(p.id || '');
+                if (!ALBUMS_2026.has(aid) || !pid || seenPhotoIds.has(pid)) continue;
+                if (Number(p.sharpness || 0) < 400) continue;
+                const url = p.url || (p.server && p.secret ? `https://live.staticflickr.com/${p.server}/${pid}_${p.secret}_b.jpg` : '');
+                if (!url) continue;
+                seenPhotoIds.add(pid);
+                const am = ALBUMS_2026_META[aid] || { venue: '2026 Race', label: '2026' };
+                pool2026.push({
+                    id: pid,
+                    album_id: aid,
+                    caption: p.name || 'GLCL Runner',
+                    club: p.club || '',
+                    venue: am.venue,
+                    date_label: am.label,
+                    url,
+                    flickr_url: `https://www.flickr.com/photos/awv/${pid}/in/album-${aid}/`
+                });
+            }
+        }
+
+        const renderRandomMosaic = () => {
+            const shuffled = [...pool2026].sort(() => Math.random() - 0.5).slice(0, 24);
+            const grid = document.getElementById('mosaic-grid');
+            grid.innerHTML = shuffled.map((item, idx) => `
+                <button type="button" data-mosaic-idx="${idx}" class="break-inside-avoid mb-3 w-full group relative rounded-xl overflow-hidden bg-slate-900 border border-slate-800 hover:border-emerald-400/60 transition-all text-left block">
+                    <img src="${item.url}" alt="${item.caption}" loading="lazy" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent p-2.5">
+                        <div class="text-[11px] font-bold text-white truncate">${item.caption}</div>
+                        <div class="text-[9px] font-mono text-emerald-400 truncate">${item.venue} • ${item.date_label}</div>
+                    </div>
+                </button>`).join('');
+
+            grid.querySelectorAll('button').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const item = shuffled[Number(btn.dataset.mosaicIdx)];
+                    document.getElementById('modal-img').src = item.url;
+                    document.getElementById('modal-caption').textContent = item.caption;
+                    document.getElementById('modal-meta').textContent = `${item.club ? item.club + ' • ' : ''}${item.venue} (${item.date_label})`;
+                    document.getElementById('modal-flickr').href = item.flickr_url;
+                    const primaryName = (item.caption || '').trim().toLowerCase();
+                    const matched = allRunnersArr.find(r => r.name.toLowerCase() === primaryName);
+                    const wBtn = document.getElementById('modal-wrapped-btn');
+                    if (matched) {
+                        wBtn.classList.remove('hidden');
+                        wBtn.onclick = () => { modal.classList.add('hidden'); openWrapped(matched); };
+                    } else {
+                        wBtn.classList.add('hidden');
+                    }
+                    modal.classList.remove('hidden');
+                });
+            });
+        };
+
+        renderRandomMosaic();
+        document.getElementById('shuffle-mosaic-btn').addEventListener('click', renderRandomMosaic);
     });
     </script>
 </body>
