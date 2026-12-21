@@ -596,6 +596,9 @@
         const rivalries = [];
         for (const pg of pairGaps.values()) {
             if (pg.gaps.length >= 4) {
+                const r1 = runners.get(pg.u1);
+                const r2 = runners.get(pg.u2);
+                if (!r1 || !r2 || r1.club === r2.club) continue;
                 const avgGap = pg.gaps.reduce((s, g) => s + g, 0) / pg.gaps.length;
                 rivalries.push({ ...pg, avgGap });
             }
