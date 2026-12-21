@@ -467,13 +467,17 @@
                     if (fn) firstNameCounts.set(fn, (firstNameCounts.get(fn) || 0) + 1);
                     runners.set(uid, {
                         uid, name: nm, club: cl, races: [], miles: 0, secs: 0,
-                        beatenTotal: 0, catPodiums: 0
+                        beatenTotal: 0, beatenSet: new Set(), catPodiums: 0
                     });
                 }
                 const rec = runners.get(uid);
                 rec.miles += mi;
                 if (sec) rec.secs += sec;
                 rec.beatenTotal += beaten;
+                for (let j = i + 1; j < n; j++) {
+                    const other = list[j];
+                    rec.beatenSet.add(`${other.name.trim().toLowerCase()}|${(other.club || '').trim().toLowerCase()}`);
+                }
                 if (r.cat_pos && r.cat_pos <= 3) rec.catPodiums++;
                 rec.races.push({
                     rk,
@@ -925,7 +929,7 @@
             const boxes = [
                 { val: `${rec.races.length} / ${totalRaces}`, lbl: '2026 RACES' },
                 { val: `${rec.miles.toFixed(1)} mi`, lbl: milesSub },
-                { val: `${rec.beatenTotal.toLocaleString()}`, lbl: 'RUNNERS OUTPACED' },
+                { val: `${rec.beatenSet.size.toLocaleString()}`, lbl: 'RUNNERS OUTPACED' },
                 { val: stats.fastestPace ? fmtPace(stats.fastestPace.pace) : `Pos #${stats.bestPct.pos}`, lbl: stats.fastestPace ? `BEST PACE (${stats.fastestPace.venue.toUpperCase()})` : 'BEST FINISH' }
             ];
 
@@ -1039,8 +1043,8 @@
                                 <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">On Course</div>
                             </div>
                             <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
-                                <div class="text-3xl font-black text-rose-400 font-mono">${activeRec.beatenTotal.toLocaleString()}</div>
-                                <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">Runners Outpaced</div>
+                                <div class="text-3xl font-black text-rose-400 font-mono">${activeRec.beatenSet.size.toLocaleString()}</div>
+                                <div class="text-[11px] font-mono text-slate-400 uppercase mt-1">Unique Runners Outpaced</div>
                             </div>
                         </div>
                         <button type="button" onclick="document.getElementById('deck-next').click()" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-sky-400 hover:text-sky-300 transition-colors">
