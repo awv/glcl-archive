@@ -262,6 +262,28 @@
         </div>
     </div>
 
+    <!-- WRAPPED CARD PHOTO PICKER MODAL -->
+    <div id="card-picker-modal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="relative max-w-2xl w-full glass-card rounded-2xl p-6 space-y-5 shadow-2xl">
+            <div class="flex items-start justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-sky-400">Customise Your Share Card</span>
+                    <h3 class="text-xl font-black text-white mt-0.5">Choose Your Card Background Photo</h3>
+                    <p class="text-xs text-slate-400 mt-1">Pick your favourite solo shot below, then click Download.</p>
+                </div>
+                <button id="card-picker-close" type="button" class="w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-slate-300 hover:text-white font-bold">✕</button>
+            </div>
+            <div id="card-picker-grid" class="grid grid-cols-3 sm:grid-cols-4 gap-2.5 max-h-[52vh] overflow-y-auto pr-1"></div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-800">
+                <div class="flex gap-2 text-xs font-mono">
+                    <button type="button" data-fmt="landscape" class="picker-fmt-btn px-3 py-1.5 rounded-lg bg-brand-500 text-white font-bold">Landscape (1200×630)</button>
+                    <button type="button" data-fmt="story" class="picker-fmt-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-700">Portrait (1080×1350)</button>
+                </div>
+                <button id="card-picker-download" type="button" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black uppercase tracking-wider">Download PNG Card</button>
+            </div>
+        </div>
+    </div>
+
     <div id="global-footer"></div>
 
     <script>
@@ -1109,10 +1131,65 @@
                         renderSlide();
                     });
                 });
-                document.getElementById('dl-story-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'story'));
-                document.getElementById('dl-land-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'landscape'));
+                document.getElementById('dl-story-btn').addEventListener('click', () => openCardPicker(activeRec, stats, 'story'));
+                document.getElementById('dl-land-btn').addEventListener('click', () => openCardPicker(activeRec, stats, 'landscape'));
             }
         };
+
+        const cardModal = document.getElementById('card-picker-modal');
+        let pickerFormat = 'landscape';
+        let pickerStats = null;
+        document.getElementById('card-picker-close').addEventListener('click', () => cardModal.classList.add('hidden'));
+        cardModal.addEventListener('click', (e) => { if (e.target === cardModal) cardModal.classList.add('hidden'); });
+
+        const syncPickerFormatBtns = () => {
+            document.querySelectorAll('.picker-fmt-btn').forEach(b => {
+                b.className = b.dataset.fmt === pickerFormat
+                    ? 'picker-fmt-btn px-3 py-1.5 rounded-lg bg-brand-500 text-white font-bold'
+                    : 'picker-fmt-btn px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 border border-slate-700';
+            });
+        };
+        document.querySelectorAll('.picker-fmt-btn').forEach(b => {
+            b.addEventListener('click', () => {
+                pickerFormat = b.dataset.fmt;
+                syncPickerFormatBtns();
+            });
+        });
+
+        const renderPickerGrid = () => {
+            const thumbs = (pickerStats?.photos || []).slice(0, 12);
+            const grid = document.getElementById('card-picker-grid');
+            grid.innerHTML = thumbs.map((p, idx) => `
+                <button type="button" data-pick-idx="${idx}" class="relative aspect-square rounded-xl overflow-hidden border-2 transition-all ${idx === selectedPhotoIdx ? 'border-sky-400 ring-2 ring-sky-400/50' : 'border-slate-800 hover:border-slate-600 opacity-80 hover:opacity-100'}">
+                    <img src="${p.url}" alt="" class="w-full h-full object-cover object-top">
+                    ${idx === selectedPhotoIdx ? '<span class="absolute top-1.5 right-1.5 px-1.5 py-0.5 rounded bg-sky-500 text-[9px] font-mono font-bold text-slate-950">SELECTED</span>' : ''}
+                </button>`).join('');
+            grid.querySelectorAll('button').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    selectedPhotoIdx = Number(btn.dataset.pickIdx);
+                    renderPickerGrid();
+                });
+            });
+        };
+
+        const openCardPicker = (rec, stats, fmt) => {
+            if (!stats.photos.length) {
+                downloadWrappedCard(rec, stats, fmt);
+                return;
+            }
+            pickerStats = stats;
+            pickerFormat = fmt;
+            syncPickerFormatBtns();
+            renderPickerGrid();
+            cardModal.classList.remove('hidden');
+        };
+
+        document.getElementById('card-picker-download').addEventListener('click', async () => {
+            if (!activeRec || !pickerStats) return;
+            await downloadWrappedCard(activeRec, pickerStats, pickerFormat);
+            cardModal.classList.add('hidden');
+            renderSlide();
+        });
 
         const openWrapped = (rec) => {
             activeRec = rec;
