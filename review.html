@@ -1240,6 +1240,20 @@
             activeSlide = (activeSlide + 1) % 4;
             renderSlide();
         });
+        // Mobile touch swipe support on Story Deck
+        let touchStartX = 0;
+        const deckStageEl = document.getElementById('deck-stage');
+        deckStageEl.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        deckStageEl.addEventListener('touchend', (e) => {
+            if (!activeRec) return;
+            const dx = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(dx) > 45) {
+                activeSlide = dx < 0 ? (activeSlide + 1) % 4 : (activeSlide + 3) % 4;
+                renderSlide();
+            }
+        }, { passive: true });
         document.getElementById('deck-copy-link').addEventListener('click', (e) => {
             if (!activeRec) return;
             const url = `${location.origin}${location.pathname}?runner=${encodeURIComponent(activeRec.name)}`;
