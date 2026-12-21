@@ -899,8 +899,8 @@
             ctx.font = `700 ${isStory ? 24 : 18}px system-ui, -apple-system, sans-serif`;
             ctx.fillText('GLCL ARCHIVE  •  2026 YEAR IN REVIEW', pad, pad + 18);
 
-            // Archetype pill (tighter vertical rhythm)
-            const pillY = pad + (isStory ? 60 : 48);
+            // Archetype pill (centered vertically between header and stat boxes on landscape)
+            const pillY = isStory ? (pad + 60) : 148;
             ctx.fillStyle = 'rgba(16, 185, 129, 0.22)';
             ctx.strokeStyle = '#10b981';
             ctx.lineWidth = 2;
@@ -913,13 +913,13 @@
             ctx.fillText(stats.archetype.toUpperCase(), pad + 18, pillY + 24);
 
             // Runner name & club tightly grouped below pill
-            const nameY = pillY + (isStory ? 116 : 98);
+            const nameY = pillY + (isStory ? 116 : 104);
             ctx.fillStyle = '#ffffff';
             ctx.font = `900 ${isStory ? 72 : 58}px system-ui, -apple-system, sans-serif`;
             ctx.fillText(rec.name.toUpperCase(), pad, nameY);
             ctx.fillStyle = '#cbd5e1';
             ctx.font = `600 ${isStory ? 30 : 24}px system-ui, -apple-system, sans-serif`;
-            ctx.fillText(rec.club, pad, nameY + (isStory ? 44 : 36));
+            ctx.fillText(rec.club, pad, nameY + (isStory ? 44 : 38));
 
             const milesSub = `${stats.xcMiles.toFixed(1)} XC • ${stats.roadMiles.toFixed(1)} ROAD`;
             const boxes = [
