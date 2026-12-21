@@ -683,11 +683,12 @@
                     </div>
                     <span class="text-xs font-mono font-bold text-emerald-400">+${c.gain.toFixed(1)} pts</span>
                 </div>
-                <div class="mt-2 h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
-                    <div class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 rounded-full" style="width:${Math.min(100, c.last.pct).toFixed(0)}%"></div>
+                <div class="mt-2 h-1.5 w-full bg-slate-900 rounded-full overflow-hidden relative">
+                    <div class="h-full bg-slate-700/60 rounded-l-full absolute left-0 top-0" style="width:${Math.max(0, c.first.pct).toFixed(1)}%"></div>
+                    <div class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 rounded-full absolute top-0" style="left:${Math.max(0, c.first.pct).toFixed(1)}%;width:${Math.max(2, c.gain).toFixed(1)}%"></div>
                 </div>
                 <div class="text-[11px] font-mono text-slate-400 mt-1.5">
-                    ${c.first.venue} (${c.first.pct.toFixed(0)}%ile) → ${c.last.venue} (${c.last.pct.toFixed(0)}%ile) • ${c.rec.races.length} races
+                    ${c.first.venue} (#${c.first.pos}/${c.first.n}) → ${c.last.venue} (#${c.last.pos}/${c.last.n}) • ${c.rec.races.length} races
                 </div>
             </button>`).join('');
 
