@@ -331,9 +331,17 @@
         );
 
         let athletePhotosDB = {};
+        let featuredPhotosDB = {};
+        let headersDB = {};
         try {
-            const resp = await fetch('assets/data/athlete_photos.json');
-            if (resp.ok) athletePhotosDB = await resp.json();
+            const [pResp, fResp, hResp] = await Promise.all([
+                fetch('assets/data/athlete_photos.json'),
+                fetch('assets/data/athlete_featured_photos.json'),
+                fetch('assets/data/athlete_headers.json')
+            ]);
+            if (pResp.ok) athletePhotosDB = await pResp.json();
+            if (fResp.ok) featuredPhotosDB = await fResp.json();
+            if (hResp.ok) headersDB = await hResp.json();
         } catch (_) {}
 
         const getRunner2026Photos = (name, club) => {
@@ -341,13 +349,24 @@
             const c = (club || '').trim().toLowerCase();
             const sorted = n.replace(/[,\.]/g, '').split(/\s+/).filter(Boolean).sort().join(' ');
             const list = athletePhotosDB[n] || athletePhotosDB[`${n}|${c}`] || athletePhotosDB[sorted] || [];
+            const feat = headersDB[`${n}|${c}`] || headersDB[n] || featuredPhotosDB[`${n}|${c}`] || featuredPhotosDB[n] || featuredPhotosDB[sorted] || null;
+            const featId = feat ? String(feat.photoId || feat.id || '') : '';
+
             const mapped = list.map(p => ({
                 ...p,
                 is2026: ALBUMS_2026.has(String(p.album_id)),
+                isFeatured: featId && String(p.id) === featId,
                 url: p.url || (p.server && p.id && p.secret ? `https://live.staticflickr.com/${p.server}/${p.id}_${p.secret}_b.jpg` : ''),
                 flickrUrl: `https://www.flickr.com/photos/awv/${p.id}/in/album-${p.album_id}/`
             })).filter(p => p.url);
-            mapped.sort((a, b) => (b.is2026 ? 1 : 0) - (a.is2026 ? 1 : 0) || (b.sharpness || 0) - (a.sharpness || 0));
+            if (feat && feat.url && !mapped.some(p => String(p.id) === featId)) {
+                mapped.unshift({ id: featId, url: feat.url, is2026: false, isFeatured: true, sharpness: 999, flickrUrl: feat.url });
+            }
+            mapped.sort((a, b) =>
+                (b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0) ||
+                (b.is2026 ? 1 : 0) - (a.is2026 ? 1 : 0) ||
+                (b.sharpness || 0) - (a.sharpness || 0)
+            );
             return mapped;
         };
 
@@ -727,6 +746,7 @@
         // ==========================================
         let activeRec = null;
         let activeSlide = 0;
+        let selectedPhotoIdx = 0;
 
         const computeWrappedStats = (rec) => {
             const sorted = [...rec.races].sort((a, b) => a.order - b.order);
@@ -783,7 +803,7 @@
             ctx.fillRect(0, 0, w, h);
 
             // Photo backdrop (positioned toward right on landscape so left text stays crisp)
-            const heroPhoto = stats.photos[0];
+            const heroPhoto = stats.photos[selectedPhotoIdx] || stats.photos[0];
             if (heroPhoto && heroPhoto.url) {
                 try {
                     const img = new Image();
@@ -938,7 +958,7 @@
             }));
 
             const stage = document.getElementById('deck-stage');
-            const heroPhoto = stats.photos[0];
+            const heroPhoto = stats.photos[selectedPhotoIdx] || stats.photos[0];
             const backdropHtml = heroPhoto ? `<img src="${heroPhoto.url}" alt="" class="absolute inset-0 w-full h-full object-cover object-top opacity-25 blur-[2px]">` : '';
 
             if (activeSlide === 0) {
@@ -1061,13 +1081,14 @@
                         </div>
                     </div>`;
             } else {
-                const strip = stats.photos.slice(0, 6);
+                const strip = stats.photos.slice(0, 8);
                 stage.innerHTML = `
                     <div class="p-6 md:p-10 space-y-6 slide-enter">
                         <div class="flex flex-wrap items-center justify-between gap-4">
                             <div>
                                 <span class="text-[11px] font-mono uppercase tracking-widest text-emerald-400">Slide 4 / 4 • Share Your Year</span>
                                 <h3 class="text-2xl md:text-3xl font-black text-white mt-1">Download Your 2026 Wrapped Card</h3>
+                                ${strip.length ? `<p class="text-xs text-slate-400 mt-1">Click any photo below to choose the background for your card.</p>` : ''}
                             </div>
                             <div class="flex flex-wrap gap-2">
                                 <button id="dl-land-btn" type="button" class="px-4 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-white text-xs font-black uppercase tracking-wider">Download Share Card (1200×630)</button>
@@ -1075,13 +1096,19 @@
                             </div>
                         </div>
                         ${strip.length ? `
-                            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5">
-                                ${strip.map(p => `
-                                    <a href="${p.flickrUrl}" target="_blank" rel="noopener" class="aspect-square rounded-xl overflow-hidden border border-slate-800 hover:border-sky-400 transition-all">
+                            <div id="slide4-photo-picker" class="grid grid-cols-4 sm:grid-cols-8 gap-2.5">
+                                ${strip.map((p, idx) => `
+                                    <button type="button" data-photo-idx="${idx}" class="aspect-square rounded-xl overflow-hidden border-2 transition-all ${idx === selectedPhotoIdx ? 'border-sky-400 ring-2 ring-sky-400/40 scale-[1.03]' : 'border-slate-800 hover:border-slate-600 opacity-75 hover:opacity-100'}">
                                         <img src="${p.url}" alt="" class="w-full h-full object-cover object-top">
-                                    </a>`).join('')}
+                                    </button>`).join('')}
                             </div>` : `<p class="text-sm text-slate-400">No tagged photos found yet—your downloadable stats card is ready above!</p>`}
                     </div>`;
+                document.querySelectorAll('#slide4-photo-picker button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        selectedPhotoIdx = Number(btn.dataset.photoIdx);
+                        renderSlide();
+                    });
+                });
                 document.getElementById('dl-story-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'story'));
                 document.getElementById('dl-land-btn').addEventListener('click', () => downloadWrappedCard(activeRec, stats, 'landscape'));
             }
@@ -1090,6 +1117,7 @@
         const openWrapped = (rec) => {
             activeRec = rec;
             activeSlide = 0;
+            selectedPhotoIdx = 0;
             document.getElementById('wrapped-search').value = rec.name;
             document.getElementById('wrapped-suggestions').classList.add('hidden');
             document.getElementById('wrapped-deck').classList.remove('hidden');
