@@ -8535,5 +8535,15 @@
     "new_runner": "Nicola JUKES",
     "new_club": "Parc Bryn Bach RC",
     "reason": "Race 2 Rogerstone: wearing bib #8065 (recorded as #8060 in official results); co-runner Lauren Williams #1098"
+  },
+  "55443980266": {
+    "action": "manual_override",
+    "bib": "8056",
+    "fixture": "2025/2026 road R5",
+    "old_bib": "8058",
+    "old_runner": "Sam JONES",
+    "new_runner": "Beth JONES",
+    "new_club": "Parc Bryn Bach RC",
+    "reason": "Parc Bryn Bach Road 2026: arm partially covered 6 in #8056, misread as #8058 (Sam Jones)"
   }
 }
